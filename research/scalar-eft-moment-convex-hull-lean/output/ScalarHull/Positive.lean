@@ -33,9 +33,15 @@ theorem spectrum_rows (hl : 0 < ℓ) (j : ℕ) :
       (fun d => (H_legPositive hl j).weight_nonneg (2*d)) (H_even_hasSum hl j)
   exact h.mul (pow_nonneg (inv_pos.mpr (mass_pos hl j)).le 3)
 
+theorem scalar_zero (hl : 0 < ℓ) : scalar hl 0 = 5/3 := H_scalar hl
+
+theorem rows_zero (hl : 0 < ℓ) (j : ℕ) :
+    rows hl j 0 = ((mass ℓ j)⁻¹)^3 * (H ℓ j).coeff 0 - ((mass ℓ j)⁻¹)^3 * scalar hl j := by
+  rw [rows, ite_eq_left rfl, mul_sub]
+
 theorem rows_first (hl : 0 < ℓ) (n : ℕ) :
     rows hl 0 n = 1/3 * legendreCoefficient 2 n := by
-  simp only [rows, scalar, H_scalar hl, mass_zero, inv_one, one_pow, one_mul, H_first_row hl]
+  rw [rows, scalar_zero hl, mass_zero, inv_one, one_pow, one_mul, H_first_row hl]
 
 theorem scalar_summable (hl : 0 < ℓ) :
     Summable (fun j => ((mass ℓ j)⁻¹)^3 * scalar hl j) := by
@@ -44,7 +50,7 @@ theorem scalar_summable (hl : 0 < ℓ) :
       ((H_legPositive hl j).weight_nonneg _)) ?_ (H_summable hl)
   intro j
   have hv := (spectrum_rows hl j).zero_nonneg
-  simp only [rows, ite_eq_left (rfl : (0 : ℕ) = 0), mul_sub] at hv
+  rw [rows_zero] at hv
   exact sub_nonneg.mp hv
 
 theorem rows_total (hl : 0 < ℓ) :
@@ -62,8 +68,8 @@ theorem rows_total (hl : 0 < ℓ) :
       have h := ha.le_tsum 0 (fun j _ =>
         mul_nonneg (pow_nonneg (inv_pos.mpr (mass_pos hl j)).le _)
           ((H_legPositive hl j).weight_nonneg _))
-      simpa only [mass_zero, inv_one, one_pow, one_mul, scalar, H_scalar hl] using h
-    simp only [rows, ite_eq_left (rfl : (0 : ℕ) = 0), mul_sub]
+      simpa only [mass_zero, inv_one, one_pow, one_mul, scalar_zero hl] using h
+    simp only [rows_zero]
     rw [(H_summable hl).tsum_sub ha]
     exact sub_le_sub le_rfl h0
 

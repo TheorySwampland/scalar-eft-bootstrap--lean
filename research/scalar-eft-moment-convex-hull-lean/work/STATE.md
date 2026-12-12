@@ -75,4 +75,8 @@
 
 04:29:59 UTC。锁版 Comparator 对原题否证返回 accepted，默认 Lean 内核、陈述比较和公理检查通过。见[验收说明与限制](verification.md)、[原始判断](audit/comparator.json)、[主源码散列](audit/solution.sha256)、[导出记录](audit/export.json)和[操作记录](audit/acceptance.log)。本次使用受信的已编对象，解答单独导出，macOS 环境未启用沙箱。未运行整套重放或额外内核。
 
-补充正在核验 TriangleApplyBound、TriangleApply，随后核验 StringPair、Positive、Inclusion、Supplement 和 SupplementAudit。补充只依赖原题方向，未引入主目标的导入图。
+补充正在核验 TriangleApplyBound、TriangleApply，随后核验 StringPair、Positive、Inclusion、Supplement 和 SupplementAudit。Supplement 导入 Solution，Solution 的导入图不含补充分支。
+
+## 独立正权与反向包含
+
+04:36 UTC。有限修正的交换对称性、逐阶极限和标量扣除均已通过。Positive 初次合成有三处零阶化简失败，改为单列 scalar_zero 与 rows_zero。Positive 和 Inclusion 都在清除弃用名称后无告警复编通过。证明对每个有限阈值的严格下界 (μ+2)/(4μ+2)，并且同一个原始标记对在 1<μ≤2 时可达 9/20 以上。反向包含不需最优点存在。待核其余的 Supplement、SupplementAudit，尤其第二层再扣除 3/40 和严格包含的合成。主验收源文件与摘要复查无变化。

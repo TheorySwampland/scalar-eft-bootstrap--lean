@@ -17,7 +17,7 @@ theorem feasible_mix {g h : Coefficients} {p q : Measure SpectralPoint}
     Feasible (a • g + b • h) (ENNReal.ofReal a • p + ENNReal.ofReal b • q) := by
   refine ⟨?_, ?_, ?_⟩
   · simp only [Pi.add_apply, Pi.smul_apply, smul_eq_mul, hp.1, hq.1, mul_one, hab]
-  · rw [Measure.add_apply, Measure.smul_apply, Measure.smul_apply, hp.2.1, hq.2.1,
+  · rw [add_apply, smul_apply, smul_apply, hp.2.1, hq.2.1,
       smul_eq_mul, smul_eq_mul, mul_one, mul_one, ← ENNReal.ofReal_add ha hb, hab,
       ENNReal.ofReal_one]
   intro k n hk hn

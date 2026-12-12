@@ -5,7 +5,7 @@ import re
 import json
 
 from project import OUT, THEOREM, UNIT, data, digest, guard_statement, require, source_closure
-from accept import EXPORT, RECEIPT, check_build, targets
+from accept import EXPORT, HEADER, RECEIPT, check_build, check_header, targets
 
 AUDIT = UNIT / "work/audit"
 CACHE = UNIT / "draft/.cache/replay/output"
@@ -45,6 +45,7 @@ def comparator(report, cached):
         expected = "skipped" if cached else "success"
         require(facts[k]["judgement"] == expected, f"Unexpected {k}, expected {expected}")
     if cached:
+        check_header(HEADER.read_bytes())
         receipt = data(RECEIPT)
         require(receipt["command"] == ["lake","env","leanexport","Solution","--",*targets()],
                 "Unexpected exporter arguments")
@@ -52,6 +53,8 @@ def comparator(report, cached):
         names.extend(["lean-toolchain", "lakefile.toml", "lake-manifest.json", "comparator.json"])
         require(receipt["sources"] == {p:digest(OUT/p) for p in names}, "Changed export inputs")
         if EXPORT.is_file():
+            with EXPORT.open("rb") as f:
+                require(HEADER.read_bytes() == f.readline(), "Changed export header")
             require(receipt["sha256"] == digest(EXPORT), "Changed export file")
         print(f"Solution exported separately, {receipt['bytes']} bytes, sha256 {receipt['sha256']}")
     kernels = facts["kernel_reports"]

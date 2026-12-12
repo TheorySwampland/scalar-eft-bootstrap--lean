@@ -16,6 +16,8 @@ from replay import COPY, copy_sources, date, run
 EVIDENCE = UNIT / "work/audit"
 EXPORT = UNIT / "draft/.cache/Solution.export"
 RECEIPT = EVIDENCE / "export.json"
+HEADER = EVIDENCE / "export-header.json"
+LEAN_COMMIT = "0b77e12952ad39077d80d8bd6b66d601f225c321"
 
 # Lean v4.37.0-rc1, src/lean/lake/Lake/CLI/Check.lean
 # builtinTargets, primitiveTargets and compareIt. The config includes Quot.sound.
@@ -50,11 +52,23 @@ def check_build(supplement=False):
     return checked
 
 
+def check_header(line):
+    meta = json.loads(line)["meta"]
+    require(meta["lean"]["githash"] == LEAN_COMMIT, "Unexpected Lean compiler commit")
+    require((OUT/"lean-toolchain").read_text().strip() == "leanprover/lean4:v"+meta["lean"]["version"],
+            "Export version and project toolchain differ")
+    require(meta["exporter"]["name"] == "lean4export", "Unexpected exporter")
+
+
 def export():
     sources = check_build()
     args = ["lake", "env", "leanexport", "Solution", "--", *targets()]
     run(args, EXPORT, cwd=OUT)
     require(EXPORT.stat().st_size > 0, "Empty solution export")
+    with EXPORT.open("rb") as f:
+        line = f.readline()
+    check_header(line)
+    HEADER.write_bytes(line)
     require(check_build() == sources, "Sources changed during export")
     info = {"utc":date(), "command":args, "sources":sources,
             "bytes":EXPORT.stat().st_size, "sha256":digest(EXPORT)}

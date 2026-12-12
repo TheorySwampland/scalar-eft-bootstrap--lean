@@ -101,7 +101,7 @@ $$
 G=\int f(t)^2\,dp,\qquad E=\int l_1(t)^2\,dp.
 $$
 
-由 $A(2k+2,0)=2\int t^k\,dp$，两者均为非负、连续的有限坐标线性型。三质量面由 $G=0$ 切出。在带附加矩的闭包里定义
+由 $A(2k+2,0)=2\int t^k\,dp$，两者均为非负、连续的有限坐标线性型。[Exposure.lean](../output/ScalarHull/Exposure.lean) 为使用整数系数，分别取 `defect` $=1296G$ 和 `marker` $=576E$。三质量面由 $G=0$ 切出。在带附加矩的闭包里定义
 
 $$
 H_i(n)=\int l_i(t)^2 z^nv_n\,dp.
@@ -209,7 +209,9 @@ $$
 \left(\frac1{i-s}+\frac1{i+s+u}\right).
 $$
 
-取系数并除以 $N$ 得 F3 的 $T_{1/i,H_i}$，其中 $H_i(n)=[u^n](R_i-r_{i0})/(Ni^3)$。$A(2,0)=2$ 给出 F1 的 $g_{1,0}=1$。因此见证在原始可行集内，$G=0$。
+取系数并除以 $N$ 得 F3 的 $T_{1/i,H_i}$，其中 $H_i(n)=[u^n]\bigl(R_i-r_{i0}\bigr)/(Ni^3)$。$A(2,0)=2$ 给出 F1 的 $g_{1,0}=1$。因此见证在原始可行集内，$G=0$。
+
+[Rational.lean](../output/ScalarHull/Rational.lean) 中 `rationalSeries` 按双留数展开。`pair` 计入六个有序通道对，因此两个对角项分别乘 $1/2$ 与 $D/2$。`rational_rows` 对任意标量扣除量 $a,b,c$ 和归一化参数 $N$ 给出同一系数向量的全部行等式。这条代数恒等式本身不要求 $N>0$。验证概率测度时必须另取 $a=r_{10},b=r_{20},c=r_{30}$ 并证明 $N>0$。
 
 ## 违反凸约束
 
@@ -221,4 +223,4 @@ W=-\frac{(3+3)(4+3)(5+3)}{8N}
 =-\frac{28}{2187N}.
 $$
 
-取 $0<\varepsilon<16/(729(K+1))$ 即得 $W<-KE$，矛盾。这里 $D$ 及归一化 $N$ 可随 $\varepsilon$ 改变，最后比较中同一 $N>0$ 从两边消去。
+这是 `rowTest_rational` 的计算。取 $0<\varepsilon<16/(729(K+1))$ 即得 $W<-KE$，矛盾。这里 $D$ 及归一化 $N$ 可随 $\varepsilon$ 改变，最后比较中同一 $N>0$ 从两边消去。

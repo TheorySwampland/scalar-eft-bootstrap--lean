@@ -1,0 +1,32 @@
+legendreCoefficient_eq_choose : ∀ (j n : ℕ),
+  ResearchAtlas.Atlas0102ScalarEftMomentConvexHull.legendreCoefficient j n = ↑(j.choose n) * ↑((j + n).choose n)
+'ScalarHull.legendreCoefficient_eq_choose' depends on axioms: [propext, Classical.choice, Quot.sound]
+@integral_moment_eq_disp : ∀ {p : MeasureTheory.Measure ResearchAtlas.Atlas0102ScalarEftMomentConvexHull.SpectralPoint},
+  (∀ (n : ℕ), MeasureTheory.Integrable (wave n) p) →
+    ∀ (r n : ℕ),
+      2 ≤ r →
+        MeasureTheory.Integrable (ResearchAtlas.Atlas0102ScalarEftMomentConvexHull.moment (r + n) n) p ∧
+          ∫ (x : ResearchAtlas.Atlas0102ScalarEftMomentConvexHull.SpectralPoint),
+              ResearchAtlas.Atlas0102ScalarEftMomentConvexHull.moment (r + n) n x ∂p =
+            disp (mixed p) r n
+'ScalarHull.integral_moment_eq_disp' depends on axioms: [propext, Classical.choice, Quot.sound]
+coeffGrid_symm : ∀ (g : ResearchAtlas.Atlas0102ScalarEftMomentConvexHull.Coefficients) (r n : ℕ),
+  coeffGrid g r n = coeffGrid g n r
+'ScalarHull.coeffGrid_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+coeffGrid_scaleMass : ∀ (t : ℝ) (g : ResearchAtlas.Atlas0102ScalarEftMomentConvexHull.Coefficients) (r n : ℕ),
+  coeffGrid (ResearchAtlas.Atlas0102ScalarEftMomentConvexHull.scaleMass t g) r n = t ^ (2 - ↑(r + n)) * coeffGrid g r n
+'ScalarHull.coeffGrid_scaleMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+@light_two_eq_zero : ∀ {a : Grid} {x y z : ℕ → ℝ},
+  (∀ (r n : ℕ), 2 ≤ r → a r n = pole 1 x r n + pole (1 / 2) y r n + pole (1 / 3) z r n) →
+    (∀ (r n : ℕ), 2 ≤ r → 2 ≤ n → a r n = a n r) → (∀ (n : ℕ), 3 ≤ n → x n = 0) → x 2 = 0
+'ScalarHull.light_two_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+@test_eq_rowTest : ∀ {a : Grid} {x y z : ℕ → ℝ},
+  (∀ (r n : ℕ), 2 ≤ r → a r n = pole 1 x r n + pole (1 / 2) y r n + pole (1 / 3) z r n) →
+    (∀ (r n : ℕ), 2 ≤ r → 2 ≤ n → a r n = a n r) → test a = rowTest y
+'ScalarHull.test_eq_rowTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+@test_nonneg : ∀ {a : Grid} {x y z : ℕ → ℝ},
+  (∀ (r n : ℕ), 2 ≤ r → a r n = pole 1 x r n + pole (1 / 2) y r n + pole (1 / 3) z r n) →
+    (∀ (r n : ℕ), 2 ≤ r → 2 ≤ n → a r n = a n r) → (∀ (n : ℕ), x n = 0) → (∀ (n : ℕ), 0 ≤ z n) → 0 ≤ test a
+'ScalarHull.test_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+continuous_test : Continuous test
+'ScalarHull.continuous_test' depends on axioms: [propext, Classical.choice, Quot.sound]

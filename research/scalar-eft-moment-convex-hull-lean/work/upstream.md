@@ -14,3 +14,7 @@
 * [PaperLib](https://github.com/google-deepmind/formal-papers/blob/6fbdced1be1cb1154052f19f5ca64052e32dc819/PaperLib/Analysis/OrthogonalPolynomials/LegendreBinomial.lean) 的二项式公式与四维阶乘式一致，原环境 Lean 4.36.0。乘积模块另需张量、Jacobi 等依赖。优先沿 TauCeti 与 mathlib 已有的同一多项式定义接入。
 * [SecondKind](https://github.com/TauCetiProject/TauCeti/blob/e0c9948c9a026d0ec4127fb1b9869c43aac2c83c/TauCeti/Analysis/SpecialFunctions/Legendre/SecondKind.lean)为 Heine 积分。[lean-DLMF](https://github.com/bjbraams/lean-DLMF/tree/6f0bc49410a9759d879c784235b5f5af2c80f52a/DLMF/Legendre) 的整数阶 Neumann 积分和椭圆展开由 #61 跟进。本题可直接对角变量偶幂展开，避开第二类函数的支和归一化。
 * [UniformIntegrable](https://github.com/TauCetiProject/TauCeti/blob/e0c9948c9a026d0ec4127fb1b9869c43aac2c83c/TauCeti/MeasureTheory/Measure/FiniteMeasure/UniformIntegrable.lean)要求有限测度弱收敛及统一高阶界。[Milman](https://github.com/bjbraams/lean-LCS/blob/d2a9c3112132820d7d1bf2fbc340a9db3cd6213a/LocallyConvexSpaces/Milman.lean)可作用于闭凸包紧的情形。三质量路线改用非负混合矩坐标与面上的线性不等式，省去谱测度弱极限的唯一性与极点证明。
+
+## 本地复用
+
+用 e0c9948c 的 Git 归档递归解析 `TauCeti.RingTheory.Polynomial.ShiftedLegendre.Linearization` 的静态导入，原样保留 27 个 .lean 文件。无需 TauCeti 独立构建目录。锁定环境已逐个编过。#61 复用相同基础，另行处理实区间正交和第二类函数。这里继续以实数正系数与绝对可积性为目标。

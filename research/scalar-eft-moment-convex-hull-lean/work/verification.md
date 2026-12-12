@@ -62,4 +62,22 @@ completedHull_strict : completedHull ⊂ coefficientBody
 
 2026-12-12 04:19 UTC 主入口编译成功。04:23 UTC 从最终独立模块导入 Solution 的[审计文件](../output/Audit.lean)无警告通过。[原始输出](audit/Audit.txt)第 1–16 行给出实际类型、证明和公理，第 17–58 行给出谱、各阶可行性、联合闭包和完整生成集，第 80–89 行给出分离定理的前提与结论。45 项公理检查均只使用标准集合。最终定理实际使用 `propext`、`Classical.choice`、`Quot.sound`。两个 Tau Ceti 入口的传递公理也是这三项。
 
-未将原始 Challenge 的占位导入解答或补充入口。Comparator 和独立正权审计尚待完成。
+### Comparator
+
+2026-12-12 04:29:59 UTC，[原始 JSON](audit/comparator.json)的判断为 **accepted**。只比较一个目标，即上面的原题否证。[命令与时间](audit/acceptance.log)涵盖审计、解答导出和比较三项。耗时包括资源排队。
+
+| 检查 | 实际结果 |
+| --- | --- |
+| 源码和依赖 | [主源码清单](audit/solution.sha256)含 53 个模块及 5 项核验输入。原始定义及挑战与锁定 Git 对象一致。 |
+| 解答构建 | 本单元用锁版 Lean 单线程增量编译。没有全量重放 mathlib 或全部本地模块。 |
+| 解答导出 | [工具链标识](audit/export-header.json)给出 Lean 4.37.0-rc1，Git `0b77e12952ad39077d80d8bd6b66d601f225c321`，lean4export 3.1.0。[导出记录](audit/export.json)含命令、源码散列以及 272,352,303 字节导出文件的 SHA-256。 |
+| 挑战构建和导出 | Comparator 在独立源码副本上自行完成，均为 `success`。唯一的占位告警来自原始挑战模板。该模块没有被 Solution 或 Supplement 导入。 |
+| 陈述、公理、内核 | `compare_statements`、`check_axioms`、`Lean default` 均为 `success`。没有运行可选外部内核。 |
+
+本机为 macOS。命令用 `--solution-from-export` 读取单独导出的解答，故报告中 Comparator 自己的 `build_solution` 和 `export_solution` 均为 `skipped`。显式使用 `--inadvisably-no-sandbox`，报告为 `sandboxed: false`。此次结果依赖受信任的本机工具链、源码和缓存，未做隔离环境下的从零重建。导出文件留在可再生缓存内，版本库保存其来源和摘要。在单元根目录运行 `uv run --no-project work/evidence.py --cached` 可核对归档记录与当前源码。这一脚本不运行内核。重新验证证明的命令见 [README](../output/README.md)。
+
+**Verification scope.** The pinned comparator accepted the exact negation with its default kernel. It built and exported the original challenge and checked the separately exported solution. The local run used a trusted incremental cache without sandboxing. The independent results on the two clauses are outside this comparator target.
+
+### 独立分支
+
+正权、原始反例和严格包含的最后核验正在进行。

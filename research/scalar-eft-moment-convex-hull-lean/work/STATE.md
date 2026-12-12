@@ -1,6 +1,6 @@
 # 当前状态
 
-目标为 [ENTRY.md](../ENTRY.md) 的精确否证。完整否证已分文件编译。主审计、独立正权和 Comparator 的实际状态见末节。
+目标为 [ENTRY.md](../ENTRY.md) 的精确否证。原题的完整否证已通过分文件编译、公理审计和锁版 Comparator。独立正权的实际状态见末节。
 
 ## 2026-12-12 UTC
 
@@ -69,3 +69,10 @@
 ## 主审计
 
 04:23 UTC。[Audit.txt](audit/Audit.txt) 确认原题否证、完整量词与所有 45 项传递公理检查。最终定理只依赖 propext、Classical.choice、Quot.sound。主证明源版本为 `4550d2f`，其 Solution 与核心证明自 `d4b88d5` 后未变。正在单独导出锁定声明的证明依赖，随后运行 Comparator。补充入口不作为比较目标。
+
+
+## Comparator 原题验收
+
+04:29:59 UTC。锁版 Comparator 对原题否证返回 accepted，默认 Lean 内核、陈述比较和公理检查通过。见[验收说明与限制](verification.md)、[原始判断](audit/comparator.json)、[主源码散列](audit/solution.sha256)、[导出记录](audit/export.json)和[操作记录](audit/acceptance.log)。本次使用受信的已编对象，解答单独导出，macOS 环境未启用沙箱。未运行整套重放或额外内核。
+
+补充正在核验 TriangleApplyBound、TriangleApply，随后核验 StringPair、Positive、Inclusion、Supplement 和 SupplementAudit。补充只依赖原题方向，未引入主目标的导入图。

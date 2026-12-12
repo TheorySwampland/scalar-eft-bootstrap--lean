@@ -46,3 +46,10 @@
 
 * 全套重放仍暂停。独立验收脚本按 v4.37.0-rc1 的 Lake 核对 26 个内核基础目标、4 个商类型声明、目标定理与三个允许公理。重建只需保留固定输入和版本化源码。启动验收前先检查 [增量说明](../output/README.md) 及当前队列要求。
 * [三质量稿](three-mass.md) 已将极限步骤更新为实际的连续不等式与开覆盖证明。取整数归一化的 G、B 后，W 的负值及 B 的上界始终使用同一个正数 N。
+
+
+## 补充声明
+
+04:08 UTC。已补写同一凸组合测度的可行性、生成集经完整闭凸包后仍包含于系数体的证明以及严格包含的合成式。正权的单位间距分支另取第二层标量贡献 3/40，给出拟定的下界 360/719。主要与补充声明见[验收范围](verification.md)。这次新增的推导尚待编译。
+
+当前主路径仍为 25 模块 3,451 行，补充共 23 模块 2,730 行。Exposure 分文件通过，Scale 在唯一队列等待。尚待验收的主模块为 Scale、Compact、Feasibility、Hull、Witness、Solution。补充模块为 Tower、TriangleApplyBound 的最后整理、TriangleApply、StringPair、Positive、Inclusion、Supplement。主声明和正权分别用 Audit 与 SupplementAudit 检查，不将后者计入 Comparator。

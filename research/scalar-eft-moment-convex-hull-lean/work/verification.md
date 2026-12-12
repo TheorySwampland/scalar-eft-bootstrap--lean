@@ -1,0 +1,63 @@
+# Atlas #102 的验收范围
+
+[原题](../input/comparator/problem/0102-scalar-eft-moment-convex-hull/statement.md) · [锁定定义](../output/ResearchAtlas/Atlas0102ScalarEftMomentConvexHull/Definition.lean) · [证明索引](../output/Guide.md) · [当前核验状态](STATE.md)
+
+## 原题声明
+
+[Solution](../output/Solution.lean) 在原命名空间内声明
+
+```lean
+ResearchAtlas.Atlas0102ScalarEftMomentConvexHull.Refutation.not_scalar_moment_hull_exhaustion :
+  ¬ ResearchAtlas.Atlas0102ScalarEftMomentConvexHull.MomentHullConjecture
+```
+
+没有显式或隐式参数、类型类参数或外部假设。展开 `MomentHullConjecture` 后，否定号下的完整命题是
+
+```lean
+(∀ μ : ℝ, 1 < μ → 0 < optimalWeight μ) ∧
+coefficientBody = closure (convexHull ℝ
+  {g | ∃ μ : ℝ, 1 < μ ∧ ∃ factor : ℝ, 1 ≤ factor ∧
+    ∃ e ∈ limitingMaximizers μ, g = scaleMass factor e})
+```
+
+* `Coefficients` 是全体满足 $2m+3n\ge2$ 的非负整数指标上的实函数，带乘积拓扑。系数的线性关系由原定义逐项计算。
+* `SpectralPoint` 是 `ℕ × Set.Ici (1 : ℝ)`，第一个分量 $i$ 编码自旋 $2(i+1)$。对给定系数向量 $g$，同一正 Borel 测度 $p$ 的总量为一，且 $g_{1,0}=1$。对每个 $k\ge2$ 和 $0\le q\le k-2$，`Feasible g p` 同时要求 `Integrable (moment k q) p` 与完整积分等式。系数体是这些原始可行向量的闭包。
+* `thresholdSet μ` 中的概率测度为孤立的单位质量平方自旋二原子加同一个余量。标记权 $b\in[0,1]$，余量在 $y<\mu$ 上为零。最优权取自原始标记对的实权上确界。`limitingMaximizers μ` 要求 $(g,b)$ 在这些对的联合闭包里，且 $b=\beta_\mu$。
+* `ScalarHull.generators` 抄录等号右侧的集合。`ScalarHull.completedHull` 按原顺序取凸包再取闭包。Lean 以定义相等直接使用它们。没有添加生成元的存在性、极值可达性、谱的有限性或额外的拓扑假设。
+
+## 条件与独立结论
+
+[Witness](../output/ScalarHull/Witness.lean) 的可复用结果有一个显式前提。
+
+```lean
+ScalarHull.counterexample_of_pos (hb : 0 < optimalWeight 2) :
+  ∃ (g : Coefficients) (p : Measure SpectralPoint), Feasible g p ∧ g ∉ completedHull
+```
+
+反设原命题后，第一款在 $\mu=2$ 时就是这个前提。第二款与上式矛盾。因此原题的否证不依赖单独的正权证明。
+
+[Positive](../output/ScalarHull/Positive.lean) 和 [Supplement](../output/Supplement.lean) 将以下声明分开，各自的参数如下。命名空间为 `ScalarHull`。验证情况以本页末节及实际审计输出为准。
+
+```lean
+optimalWeight_lower (μ : ℝ) (hμ : 1 < μ) :
+  (μ + 2) / (4 * μ + 2) < optimalWeight μ
+optimalWeight_pos (μ : ℝ) (hμ : 1 < μ) : 0 < optimalWeight μ
+optimalWeight_gt_quarter (μ : ℝ) (hμ : 1 < μ) : 1/4 < optimalWeight μ
+optimalWeight_gt_two_fifths (μ : ℝ) (hμ : 1 < μ) (hu : μ ≤ 2) :
+  2/5 < optimalWeight μ
+VS.raw_threshold_two_refined :
+  ∃ z ∈ thresholdSet 2, 360/719 ≤ (z.2 : ℝ)
+optimalWeight_gt_half (μ : ℝ) (hu : μ ≤ 2) : 1/2 < optimalWeight μ
+counterexample :
+  ∃ (g : Coefficients) (p : Measure SpectralPoint), Feasible g p ∧ g ∉ completedHull
+exhaustion_fails : coefficientBody ≠ completedHull
+completedHull_strict : completedHull ⊂ coefficientBody
+```
+
+其中 $\mu\le2$ 时的下界由同一原始标记对给出。原题的物理范围为 $1<\mu\le2$。三质量证明没有断言原稿式 (4) 中特定的二质量系数向量就是这里的反例。对正权也没有断言达到上确界、大间隙极限或最优向量收敛。
+
+## 核验记录
+
+锁定输入来自 `research-atlas-comparator@72201c4d1bb22ac9b06ba920b9ca0e5daf6e3c9b`。[project.py](project.py) 对照定义、原始 Refutation、输入清单、九个 Lake 包的版本与许可，以及上游文件散列。复现方式见 [README](../output/README.md)。
+
+当前[合并校验记录](audit/combined.txt)给出原题实际类型与标准三公理。分文件审计和 Comparator 尚待完成。未将原始 Challenge 的占位导入解答或补充入口。

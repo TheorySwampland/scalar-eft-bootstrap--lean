@@ -27,7 +27,12 @@ def require(ok, message):
 
 
 def digest(p):
-    return hashlib.sha256(p.read_bytes()).hexdigest()
+    # The comparator export can be much larger than all project sources combined.
+    h = hashlib.sha256()
+    with p.open("rb") as handle:
+        for chunk in iter(lambda: handle.read(1 << 20), b""):
+            h.update(chunk)
+    return h.hexdigest()
 
 
 def data(p):

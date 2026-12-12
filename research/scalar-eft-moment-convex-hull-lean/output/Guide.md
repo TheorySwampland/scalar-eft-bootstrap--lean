@@ -1,16 +1,16 @@
 # Atlas 0102 · 证明索引和复用界面
 
-[锁定定义](ResearchAtlas/Atlas0102ScalarEftMomentConvexHull/Definition.lean) · [题面](../input/comparator/problem/0102-scalar-eft-moment-convex-hull/statement.md) · [原稿](../input/manuscript/output/result.md) · [核验状态](../work/STATE.md)
+[锁定定义](ResearchAtlas/Atlas0102ScalarEftMomentConvexHull/Definition.lean) · [题面](../input/comparator/problem/0102-scalar-eft-moment-convex-hull/statement.md) · [原稿](../input/manuscript/output/result.md) · [声明与核验](../work/verification.md) · [进度](../work/STATE.md)
 
 ## 结论与证明分支
 
 原题是一个合取命题。第一款要求每个有限实阈值 $\mu>1$ 的最优标记权 $\beta_\mu$ 都为正。第二款声称完整的系数体由所有阈值的极限最优点经有限质量缩放、有限凸组合与逐系数闭包生成。
 
 * [Solution](Solution.lean) 保留原命名空间和原定理名。反设合取命题后只取第一款在 $\mu=2$ 处的实例。三质量族随即反驳第二款。此证明不依赖另一条正权分支。
-* [Supplement](Supplement.lean) 将正权分支接回三质量族，分别表述原始可行反例及穷尽等式的失败。使用正权分支的显式严格下界 $\beta_\mu>(\mu+2)/(4\mu+2)$。其推论包括任意有限阈值的 $\beta_\mu>1/4$ 和 $1<\mu\le 2$ 时的 $\beta_\mu>2/5$。同一单位间距的见证还给出后一范围内的 $\beta_\mu\ge9/20$。
+* [Supplement](Supplement.lean) 将正权分支接回三质量族，分别表述原始可行反例及穷尽等式的失败。[Inclusion](ScalarHull/Inclusion.lean) 还给出反向包含，合成后得到严格包含。使用正权分支的显式严格下界 $\beta_\mu>(\mu+2)/(4\mu+2)$。其推论包括任意有限阈值的 $\beta_\mu>1/4$ 和 $1<\mu\le 2$ 时的 $\beta_\mu>2/5$。单位间距见证依次给出后一范围内的 $\beta_\mu\ge9/20$ 和 $\beta_\mu\ge360/719>1/2$。
 * 这里的三质量族替代原稿式 (1)–(6) 中的二质量极点。原稿中 $M=100$ 的特定数值、极点唯一性、$\mu\to\infty$ 的上界和所有最优点的端点收敛都未包含在上述声明中。
 
-**English summary.** The comparator theorem negates the conjunction. Its proof uses threshold-two positivity solely as a consequence of assuming that conjunction. The independent tower construction gives a strict lower bound at every finite threshold. Combining the two arguments yields one raw feasible vector outside the full closed convex hull. The three-shell construction changes the witness used in the manuscript while preserving the problem, its topology and every quantifier. The claims concern the formal class of positive moments in four dimensions.
+**English summary.** The comparator theorem negates the conjunction. Its proof uses threshold-two positivity solely as a consequence of assuming that conjunction. The independent tower construction gives a strict lower bound at every finite threshold. Combining the two arguments yields one raw feasible vector outside the full closed convex hull. Convexity of the raw projection and continuity of the mass scaling prove the reverse inclusion. The three-shell construction changes the witness used in the manuscript while preserving the problem, its topology and every quantifier. The claims concern the formal class of positive moments in four dimensions.
 
 ## 坐标约定
 
@@ -65,5 +65,7 @@ This inequality is continuous in the pair $(g,b)$ at fixed threshold and scaling
 For $\ell=1/(\mu-1)$ use the masses $y_j=1+j/\ell$ of the [positive witness](../input/manuscript/work/positive-witness.md). Write $r_j=R_j(0)$ and $M_\ell=\sum_j2r_j/y_j$. The strict inequality $2r_{j+1}/y_{j+1}<r_j-r_{j+1}$ bounds the tail. Retaining the first difference exactly gives $M_\ell<3-2\ell/(1+3\ell)$. Removing the scalar at the first level alone discards $5/3$. The surviving isolated spin-two residue is $1/3$. Therefore the normalized mark is greater than $(1+3\ell)/(4+6\ell)=(\mu+2)/(4\mu+2)$.
 
 At $\ell=1$, [StringWeightOne](ScalarHull/StringWeightOne.lean) bounds $M_1$ by $65/27$. After scalar subtraction the total is at most $20/27$, so the same raw pair has weight at least $9/20$ for every $1<\mu\le2$.
+
+A second scalar subtraction sharpens the bound. For an even quartic $f$ the scalar coefficient is $(57 f(0)+34 f(1)-f(2))/90$. The amplified second residue at unit spacing is $f(x)=(3x^2+x^4)/2$. Its scalar $3/5$ contributes $3/40$ after the mass factor. Hence the remaining total is at most $65/27-5/3-3/40=719/1080$, and the very same marked point has weight at least $360/719>1/2$.
 
 完整展开、有限和修正与替代路线见 [string](../work/string.md) 和 [telescoping](../work/telescoping.md)。这些资料中的附带端点论证不属于本题定理的依赖。

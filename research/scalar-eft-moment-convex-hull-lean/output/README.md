@@ -1,13 +1,13 @@
 # Scalar EFT moment hull · Atlas 0102
 
-[Guide and manuscript map](Guide.md) · [Unit status](../work/STATE.md) · [Pinned statement](../input/comparator/problem/0102-scalar-eft-moment-convex-hull/statement.md) · [Source and license](notice/README.md)
+[Guide and manuscript map](Guide.md) · [Statement and verification](../work/verification.md) · [Unit status](../work/STATE.md) · [Pinned statement](../input/comparator/problem/0102-scalar-eft-moment-convex-hull/statement.md) · [Source and license](notice/README.md)
 
 ## Entry
 
 | Target | Scope |
 | --- | --- |
 | [Solution](Solution.lean) | Exact Refutation challenge. It assumes the conjunction, uses the threshold-two instance of its first clause and derives a contradiction to its second clause. |
-| [Supplement](Supplement.lean) | Independent proof of the positive-weight clause and a raw counterexample to the exhaustion equality. |
+| [Supplement](Supplement.lean) | Independent positive-weight theorem, raw counterexample, strict inclusion and a sharper threshold-two estimate. |
 | [Audit](Audit.lean) | Main type, the common predicate and transitive axioms. |
 | [SupplementAudit](SupplementAudit.lean) | Additional types and transitive axioms of the tower and its corollaries. |
 

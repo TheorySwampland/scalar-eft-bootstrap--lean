@@ -3,6 +3,11 @@ import Supplement
 open ScalarHull
 open ScalarHull.VS
 
+#check @optimalWeight_gt_half
+#check @VS.raw_threshold_two_refined
+#check @feasible_mix
+#check @scaled_joint_mem
+#check @completedHull_strict
 #check @counterexample
 #check @exhaustion_fails
 #check @optimalWeight_pos
@@ -62,3 +67,12 @@ open ScalarHull.VS
 #print axioms optimalWeight_pos
 #print axioms counterexample
 #print axioms exhaustion_fails
+#print axioms LegPositive.scalar_four
+#print axioms VS.scalar_second
+#print axioms VS.raw_threshold_two_refined
+#print axioms optimalWeight_gt_half
+#print axioms feasible_mix
+#print axioms body_convex
+#print axioms scaled_joint_mem
+#print axioms completedHull_subset
+#print axioms completedHull_strict

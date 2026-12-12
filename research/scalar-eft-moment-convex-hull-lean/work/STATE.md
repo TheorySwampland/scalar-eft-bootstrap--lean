@@ -23,3 +23,10 @@
 * [Invariant](../output/ScalarHull/Invariant.lean)、[InvariantLimit](../output/ScalarHull/InvariantLimit.lean) 已编，实现形式交叉级数和逐阶极限到题面系数的转换。实测该组声明仅依赖标准三公理。[Interpolation](../output/ScalarHull/Interpolation.lean) 已把三质量递推接到符号检验。
 * [正权推导](string.md) 采用对称双留数矩阵与离散 Gram 递推。独立的[矩形求和路线](telescoping.md)只保留为数学资料。已编 Gram、Level、Correction、StringWeight 等模块，尚需核验有限插值、极限合成及归一化。
 * 所有待连接的入口保存在 output。主证明接续点为 Exposure、Compact、Scale、Hull、Feasibility、Witness，再到 Solution。当前等待共享队列的合并校调，尚未运行整题与 Comparator。以本单元文件锁串行排进 analysis.lock。
+
+## 核验准备
+
+03:35 UTC。已将全部 28 个原稿文件逐一与 `79d253f` 的 Git 对象比对，一致。已运行[原数值证书](audit/manuscript.txt)，仅核对原稿式 (4) 的有理运算。主证明使用三质量族，不依赖这一计算。新编过的 `StringWeightAll` 证明一切正间距的严格前向总量界。
+
+* [project.py](project.py) 核对输入、9 个 Lake 提交、许可与导入范围。[replay.py](replay.py) 已从独立源码副本启动锁版增量构建准备，每次取得分析队列后只增加至多两个项目模块。原始 Lean 检查和独立重建进同一单元锁。已协同错峰。
+* 主干目录为 [output](../output/README.md)。[Guide](../output/Guide.md) 列出与原稿的对应及替代步骤。正式入口 [Solution](../output/Solution.lean) 和 [Supplement](../output/Supplement.lean) 的声明已写，尚待整链编译。不要将手稿、待编文件或中间审计当作整题结果。

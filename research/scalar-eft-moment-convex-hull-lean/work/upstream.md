@@ -25,3 +25,7 @@
 * [Mathlib 的移位 Legendre 多项式](https://github.com/leanprover-community/mathlib4/blob/31ce06eaadf4a200c0e1407c5f10953cf606b8f8/Mathlib/RingTheory/Polynomial/ShiftedLegendre.lean) 已给出精确系数。直接对 `coeff_shiftedLegendre` 和题面阶乘式作等价转换。查阅的 [PaperLib 幂展开](https://github.com/google-deepmind/formal-papers/blob/6fbdced1be1cb1154052f19f5ca64052e32dc819/PaperLib/Analysis/SpecialFunctions/SphericalHarmonics/LegendrePowerExpansion.lean) 包含复幂函数及另一组球谐依赖。这里的非负幂展开只需乘积公式和次数奇偶性。
 * [几何级数](../output/ScalarHull/Geometric.lean) 从 `hasSum_choose_mul_geometric_of_norm_lt_one` 取正负比值的偶部。[原子测度](../output/ScalarHull/Atom.lean)复用 `integrable_sum_dirac`、`integral_sum_measure`，可数层使用 `integrable_sum_measure` 和 `hasSum_integral_measure`。[传播子](../output/ScalarHull/Propagator.lean) 使用 `PowerSeries.mk_one_mul_one_sub_eq_one` 和 `mk_one_pow_eq_mk_choose_add`。本地证明负责将这些等式接入 (F2)–(F3) 的符号、质量幂与截断下标。
 * 新近论文、Atlas 原问题、两篇正权文献与形式化题录按题名、声明名及关键词另查。与反例同样用到角变量幂展开的 [Infrared Consistency and the Uniqueness of String Amplitudes](https://arxiv.org/abs/2610.02124) 讨论引力等情形的唯一性。其一质量几何展开不含这里的三质量面检验和最优联合闭包。未据此主张文献优先权。
+
+## 版本快照
+
+2026-12-12 03:29 UTC 直接查询公开仓库的 HEAD，见[七个提交](audit/upstream.tsv)。OpenAI、Anthropic、DeepMind、TauCeti、lean-DLMF 与原 Atlas 的远端提交与本轮筛查一致。题面私有仓也在本轮直接核过 HEAD。检索采用题名、完整声明名、二次扣除、正权、Legendre 和 Virasoro–Shapiro 等词，并追踪 [Berman–Elvang–Geiser–Lin](https://arxiv.org/abs/2412.13368) 的近作。外部振幅文献不能取代正式题面的正测度要求。解答保留原有量词，形式级数与可行性之间的转换在项目内证明。

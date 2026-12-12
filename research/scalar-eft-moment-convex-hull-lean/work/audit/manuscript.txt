@@ -1,0 +1,5 @@
+Exact rational certificates passed.
+Delta = 2.48533469306333e-05
+b_IST = 0.959789451673193
+b_mix = 0.914543320550916
+b_mix(100) = 0.311321776945188 < 2/5

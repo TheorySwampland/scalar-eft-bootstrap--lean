@@ -1,0 +1,33 @@
+[[review]]
+by = "ai"
+reviewer = "gpt-6.2-astra ultra"
+date = 2026-11-26
+scope = ["Main"]
+verdict = "pass"
+note = "Checked (F1)–(F7) term by term, including the factorial angular coefficients, one common normalized measure over positive even spins, and absolute integrability. The optimum is taken before the marked joint closure. Finite mass scaling, convex hull and coefficientwise closure occur in the required order."
+
+[[review]]
+by = "ai"
+reviewer = "gpt-6.2-astra ultra"
+date = 2026-11-26
+scope = ["Refutation"]
+verdict = "pass"
+note = "The negation refers to exactly the same conjunction as Main, preserving both refutation routes. The pinned manuscript claims a two-mass counterexample to exhaustion, with the positive-weight condition retained. Its pending proof status is reported separately from Lean verification."
+
+[[review]]
+by = "ai"
+reviewer = "gpt-6.2-astra ultra"
+date = 2026-11-26
+scope = ["Main"]
+fingerprint = "b5bb99aa5f76e850"
+verdict = "pass"
+note = "The explicit index and measure-space types and rewritten inequalities identify the same admissible crossing degrees and the same normalized coordinate. The renamed affirmative statement still uses the common predicate with the optimal slice taken after joint closure."
+
+[[review]]
+by = "ai"
+reviewer = "gpt-6.2-astra ultra"
+date = 2026-11-26
+scope = ["Refutation"]
+fingerprint = "d4a13fef6907729e"
+verdict = "pass"
+note = "The renamed negative challenge is precisely the negation of the same MomentHullConjecture. The change of index proofs leaves the feasibility and exhaustion clauses in the proposed counterexample unchanged."

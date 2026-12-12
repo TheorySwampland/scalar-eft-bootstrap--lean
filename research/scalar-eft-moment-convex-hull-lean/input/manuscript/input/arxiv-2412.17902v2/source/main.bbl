@@ -1,0 +1,313 @@
+
+\providecommand{\href}[2]{#2}\begingroup\raggedright\begin{thebibliography}{100}
+
+\bibitem{Eden:1966dnq}
+R.J.~Eden, P.V.~Landshoff, D.I.~Olive and J.C.~Polkinghorne, \emph{{The Analytic S-matrix}}, Cambridge Univ. Press, Cambridge, UK (1966).
+
+\bibitem{chew1966analytic}
+G.~Chew, \emph{The Analytic S-matrix: A Basis for Nuclear Democracy}, W. A. Benjamin (1966).
+
+\bibitem{Cappelli:2012cto}
+A.~Cappelli, E.~Castellani, F.~Colomo and P.~Di~Vecchia, eds., \emph{{The Birth of String Theory}}, Cambridge Univ. Press, Cambridge, UK (2012).
+
+\bibitem{Dixon:1996wi}
+L.J.~Dixon, \emph{{Calculating scattering amplitudes efficiently}},  in \emph{{Theoretical Advanced Study Institute in Elementary Particle Physics (TASI 95): QCD and Beyond}}, pp.~539--584, 1, 1996 [\href{https://arxiv.org/abs/hep-ph/9601359}{{\ttfamily hep-ph/9601359}}].
+
+\bibitem{Elvang:2013cua}
+H.~Elvang and Y.-t.~Huang, \emph{{Scattering Amplitudes}},  \href{https://arxiv.org/abs/1308.1697}{{\ttfamily 1308.1697}}.
+
+\bibitem{Paulos:2016fap}
+M.F.~Paulos, J.~Penedones, J.~Toledo, B.C.~van Rees and P.~Vieira, \emph{{The S-matrix bootstrap~I: QFT in AdS}}, \href{https://doi.org/10.1007/JHEP11(2017)133}{\emph{JHEP} {\bfseries 11} (2017) 133} [\href{https://arxiv.org/abs/1607.06109}{{\ttfamily 1607.06109}}].
+
+\bibitem{Paulos:2016but}
+M.F.~Paulos, J.~Penedones, J.~Toledo, B.C.~van Rees and P.~Vieira, \emph{{The S-matrix bootstrap~II: two dimensional amplitudes}}, \href{https://doi.org/10.1007/JHEP11(2017)143}{\emph{JHEP} {\bfseries 11} (2017) 143} [\href{https://arxiv.org/abs/1607.06110}{{\ttfamily 1607.06110}}].
+
+\bibitem{Paulos:2017fhb}
+M.F.~Paulos, J.~Penedones, J.~Toledo, B.C.~van Rees and P.~Vieira, \emph{{The S-matrix bootstrap~III: higher dimensional amplitudes}}, \href{https://doi.org/10.1007/JHEP12(2019)040}{\emph{JHEP} {\bfseries 12} (2019) 040} [\href{https://arxiv.org/abs/1708.06765}{{\ttfamily 1708.06765}}].
+
+\bibitem{Correia:2020xtr}
+M.~Correia, A.~Sever and A.~Zhiboedov, \emph{{An analytical toolkit for the S-matrix bootstrap}}, \href{https://doi.org/10.1007/JHEP03(2021)013}{\emph{JHEP} {\bfseries 03} (2021) 013} [\href{https://arxiv.org/abs/2006.08221}{{\ttfamily 2006.08221}}].
+
+\bibitem{Caron-Huot:2020cmc}
+S.~Caron-Huot and V.~Van~Duong, \emph{{Extremal Effective Field Theories}}, \href{https://doi.org/10.1007/JHEP05(2021)280}{\emph{JHEP} {\bfseries 05} (2021) 280} [\href{https://arxiv.org/abs/2011.02957}{{\ttfamily 2011.02957}}].
+
+\bibitem{Arkani-Hamed:2020blm}
+N.~Arkani-Hamed, T.-C.~Huang and Y.-t.~Huang, \emph{{The EFT-Hedron}}, \href{https://doi.org/10.1007/JHEP05(2021)259}{\emph{JHEP} {\bfseries 05} (2021) 259} [\href{https://arxiv.org/abs/2012.15849}{{\ttfamily 2012.15849}}].
+
+\bibitem{deRham:2017avq}
+C.~de~Rham, S.~Melville, A.J.~Tolley and S.-Y.~Zhou, \emph{{Positivity bounds for scalar field theories}}, \href{https://doi.org/10.1103/PhysRevD.96.081702}{\emph{Phys. Rev. D} {\bfseries 96} (2017) 081702} [\href{https://arxiv.org/abs/1702.06134}{{\ttfamily 1702.06134}}].
+
+\bibitem{Tolley:2020gtv}
+A.J.~Tolley, Z.-Y.~Wang and S.-Y.~Zhou, \emph{{New positivity bounds from full crossing symmetry}}, \href{https://doi.org/10.1007/JHEP05(2021)255}{\emph{JHEP} {\bfseries 05} (2021) 255} [\href{https://arxiv.org/abs/2011.02400}{{\ttfamily 2011.02400}}].
+
+\bibitem{Bellazzini:2020cot}
+B.~Bellazzini, J.~Elias~Mir\'o, R.~Rattazzi, M.~Riembau and F.~Riva, \emph{{Positive moments for scattering amplitudes}}, \href{https://doi.org/10.1103/PhysRevD.104.036006}{\emph{Phys. Rev. D} {\bfseries 104} (2021) 036006} [\href{https://arxiv.org/abs/2011.00037}{{\ttfamily 2011.00037}}].
+
+\bibitem{Chiang:2021ziz}
+L.-Y.~Chiang, Y.-t.~Huang, W.~Li, L.~Rodina and H.-C.~Weng, \emph{{Into the EFT-hedron and UV constraints from IR consistency}}, \href{https://doi.org/10.1007/JHEP03(2022)063}{\emph{JHEP} {\bfseries 03} (2022) 063} [\href{https://arxiv.org/abs/2105.02862}{{\ttfamily 2105.02862}}].
+
+\bibitem{Chiang:2022ltp}
+L.-Y.~Chiang, Y.-t.~Huang, L.~Rodina and H.-C.~Weng, \emph{{De-projecting the EFT-hedron}}, \href{https://doi.org/10.1007/JHEP05(2024)102}{\emph{JHEP} {\bfseries 05} (2024) 102} [\href{https://arxiv.org/abs/2204.07140}{{\ttfamily 2204.07140}}].
+
+\bibitem{Guerrieri:2021tak}
+A.~Guerrieri and A.~Sever, \emph{{Rigorous Bounds on the Analytic S-matrix}}, \href{https://doi.org/10.1103/PhysRevLett.127.251601}{\emph{Phys. Rev. Lett.} {\bfseries 127} (2021) 251601} [\href{https://arxiv.org/abs/2106.10257}{{\ttfamily 2106.10257}}].
+
+\bibitem{Bellazzini:2021oaj}
+B.~Bellazzini, M.~Riembau and F.~Riva, \emph{{IR side of positivity bounds}}, \href{https://doi.org/10.1103/PhysRevD.106.105008}{\emph{Phys. Rev. D} {\bfseries 106} (2022) 105008} [\href{https://arxiv.org/abs/2112.12561}{{\ttfamily 2112.12561}}].
+
+\bibitem{CarrilloGonzalez:2022fwg}
+M.~Carrillo~Gonzalez, C.~de~Rham, V.~Pozsgay and A.J.~Tolley, \emph{{Causal effective field theories}}, \href{https://doi.org/10.1103/PhysRevD.106.105018}{\emph{Phys. Rev. D} {\bfseries 106} (2022) 105018} [\href{https://arxiv.org/abs/2207.03491}{{\ttfamily 2207.03491}}].
+
+\bibitem{Acanfora:2023axz}
+F.~Acanfora, A.~Guerrieri, K.~H\"aring and D.~Karateev, \emph{{Bounds on scattering of neutral Goldstones}}, \href{https://doi.org/10.1007/JHEP03(2024)028}{\emph{JHEP} {\bfseries 03} (2024) 028} [\href{https://arxiv.org/abs/2310.06027}{{\ttfamily 2310.06027}}].
+
+\bibitem{McPeak:2023wmq}
+B.~McPeak, M.~Venuti and A.~Vichi, \emph{{Adding subtractions: comparing the impact of different Regge behaviors}},  \href{https://arxiv.org/abs/2310.06888}{{\ttfamily 2310.06888}}.
+
+\bibitem{Wan:2024eto}
+S.-L.~Wan and S.-Y.~Zhou, \emph{{Matrix moment approach to positivity bounds and UV reconstruction from IR}},  \href{https://arxiv.org/abs/2411.11964}{{\ttfamily 2411.11964}}.
+
+\bibitem{Berman:2024eid}
+J.~Berman, H.~Elvang, N.~Geiser and L.L.~Lin, \emph{{Bootstrapping Extremal Scalar Amplitudes With and Without Supersymmetry}},  \href{https://arxiv.org/abs/2412.13368}{{\ttfamily 2412.13368}}.
+
+\bibitem{Guerrieri:2020bto}
+A.L.~Guerrieri, J.~Penedones and P.~Vieira, \emph{{S-matrix bootstrap for effective field theories: massless pions}}, \href{https://doi.org/10.1007/JHEP06(2021)088}{\emph{JHEP} {\bfseries 06} (2021) 088} [\href{https://arxiv.org/abs/2011.02802}{{\ttfamily 2011.02802}}].
+
+\bibitem{He:2021eqn}
+Y.~He and M.~Kruczenski, \emph{{S-matrix bootstrap in $3+1$ dimensions: regularization and dual convex problem}}, \href{https://doi.org/10.1007/JHEP08(2021)125}{\emph{JHEP} {\bfseries 08} (2021) 125} [\href{https://arxiv.org/abs/2103.11484}{{\ttfamily 2103.11484}}].
+
+\bibitem{Fernandez:2022kzi}
+C.~Fernandez, A.~Pomarol, F.~Riva and F.~Sciotti, \emph{{Cornering large-$N_{c}$ QCD with positivity bounds}}, \href{https://doi.org/10.1007/JHEP06(2023)094}{\emph{JHEP} {\bfseries 06} (2023) 094} [\href{https://arxiv.org/abs/2211.12488}{{\ttfamily 2211.12488}}].
+
+\bibitem{Albert:2022oes}
+J.~Albert and L.~Rastelli, \emph{{Bootstrapping pions at large $N$}}, \href{https://doi.org/10.1007/JHEP08(2022)151}{\emph{JHEP} {\bfseries 08} (2022) 151} [\href{https://arxiv.org/abs/2203.11950}{{\ttfamily 2203.11950}}].
+
+\bibitem{Albert:2023jtd}
+J.~Albert and L.~Rastelli, \emph{{Bootstrapping pions at large $N$. Part II. Background gauge fields and the chiral anomaly}}, \href{https://doi.org/10.1007/JHEP09(2024)039}{\emph{JHEP} {\bfseries 09} (2024) 039} [\href{https://arxiv.org/abs/2307.01246}{{\ttfamily 2307.01246}}].
+
+\bibitem{Albert:2023seb}
+J.~Albert, J.~Henriksson, L.~Rastelli and A.~Vichi, \emph{{Bootstrapping mesons at large $N$: Regge trajectory from spin-$2$ maximization}}, \href{https://doi.org/10.1007/JHEP09(2024)172}{\emph{JHEP} {\bfseries 09} (2024) 172} [\href{https://arxiv.org/abs/2312.15013}{{\ttfamily 2312.15013}}].
+
+\bibitem{Li:2023qzs}
+Y.-Z.~Li, \emph{{Effective field theory bootstrap, large-$N$ \ensuremath{\chi}PT and holographic QCD}}, \href{https://doi.org/10.1007/JHEP01(2024)072}{\emph{JHEP} {\bfseries 01} (2024) 072} [\href{https://arxiv.org/abs/2310.09698}{{\ttfamily 2310.09698}}].
+
+\bibitem{Guerrieri:2024jkn}
+A.~Guerrieri, K.~H\"aring and N.~Su, \emph{{From data to the analytic S-matrix: A bootstrap fit of the pion scattering amplitude}},  \href{https://arxiv.org/abs/2410.23333}{{\ttfamily 2410.23333}}.
+
+\bibitem{Henriksson:2021ymi}
+J.~Henriksson, B.~McPeak, F.~Russo and A.~Vichi, \emph{{Rigorous bounds on light-by-light scattering}}, \href{https://doi.org/10.1007/JHEP06(2022)158}{\emph{JHEP} {\bfseries 06} (2022) 158} [\href{https://arxiv.org/abs/2107.13009}{{\ttfamily 2107.13009}}].
+
+\bibitem{Alberte:2021dnj}
+L.~Alberte, C.~de~Rham, S.~Jaitly and A.J.~Tolley, \emph{{Reverse Bootstrapping: IR Lessons for UV Physics}}, \href{https://doi.org/10.1103/PhysRevLett.128.051602}{\emph{Phys. Rev. Lett.} {\bfseries 128} (2022) 051602} [\href{https://arxiv.org/abs/2111.09226}{{\ttfamily 2111.09226}}].
+
+\bibitem{Hebbar:2020ukp}
+A.~Hebbar, D.~Karateev and J.~Penedones, \emph{{Spinning S-matrix bootstrap in $4d$}}, \href{https://doi.org/10.1007/JHEP01(2022)060}{\emph{JHEP} {\bfseries 01} (2022) 060} [\href{https://arxiv.org/abs/2011.11708}{{\ttfamily 2011.11708}}].
+
+\bibitem{Camanho:2014apa}
+X.O.~Camanho, J.D.~Edelstein, J.~Maldacena and A.~Zhiboedov, \emph{{Causality Constraints on Corrections to the Graviton Three-Point Coupling}}, \href{https://doi.org/10.1007/JHEP02(2016)020}{\emph{JHEP} {\bfseries 02} (2016) 020} [\href{https://arxiv.org/abs/1407.5597}{{\ttfamily 1407.5597}}].
+
+\bibitem{Caron-Huot:2021rmr}
+S.~Caron-Huot, D.~Mazac, L.~Rastelli and D.~Simmons-Duffin, \emph{{Sharp boundaries for the swampland}}, \href{https://doi.org/10.1007/JHEP07(2021)110}{\emph{JHEP} {\bfseries 07} (2021) 110} [\href{https://arxiv.org/abs/2102.08951}{{\ttfamily 2102.08951}}].
+
+\bibitem{Bern:2021ppb}
+Z.~Bern, D.~Kosmopoulos and A.~Zhiboedov, \emph{{Gravitational effective field theory islands, low-spin dominance, and the four-graviton amplitude}}, \href{https://doi.org/10.1088/1751-8121/ac0e51}{\emph{J. Phys. A} {\bfseries 54} (2021) 344002} [\href{https://arxiv.org/abs/2103.12728}{{\ttfamily 2103.12728}}].
+
+\bibitem{deRham:2021bll}
+C.~de~Rham, A.J.~Tolley and J.~Zhang, \emph{{Causality Constraints on Gravitational Effective Field Theories}}, \href{https://doi.org/10.1103/PhysRevLett.128.131102}{\emph{Phys. Rev. Lett.} {\bfseries 128} (2022) 131102} [\href{https://arxiv.org/abs/2112.05054}{{\ttfamily 2112.05054}}].
+
+\bibitem{Chiang:2022jep}
+L.-Y.~Chiang, Y.-t.~Huang, W.~Li, L.~Rodina and H.-C.~Weng, \emph{{(Non)-projective bounds on gravitational EFT}},  \href{https://arxiv.org/abs/2201.07177}{{\ttfamily 2201.07177}}.
+
+\bibitem{Haring:2022cyf}
+K.~H\"aring and A.~Zhiboedov, \emph{{Gravitational Regge bounds}}, \href{https://doi.org/10.21468/SciPostPhys.16.1.034}{\emph{SciPost Phys.} {\bfseries 16} (2024) 034} [\href{https://arxiv.org/abs/2202.08280}{{\ttfamily 2202.08280}}].
+
+\bibitem{deRham:2022gfe}
+C.~de~Rham, S.~Jaitly and A.J.~Tolley, \emph{{Constraints on Regge behavior from IR physics}}, \href{https://doi.org/10.1103/PhysRevD.108.046011}{\emph{Phys. Rev. D} {\bfseries 108} (2023) 046011} [\href{https://arxiv.org/abs/2212.04975}{{\ttfamily 2212.04975}}].
+
+\bibitem{Caron-Huot:2024lbf}
+S.~Caron-Huot and Y.-Z.~Li, \emph{{Gravity and a universal cutoff for field theory}},  \href{https://arxiv.org/abs/2408.06440}{{\ttfamily 2408.06440}}.
+
+\bibitem{Haring:2024wyz}
+K.~H\"aring and A.~Zhiboedov, \emph{{What is the graviton pole made of?}},  \href{https://arxiv.org/abs/2410.21499}{{\ttfamily 2410.21499}}.
+
+\bibitem{Hillman:2024ouy}
+A.~Hillman, Y.-t.~Huang, L.~Rodina and J.~Rumbutis, \emph{{Spectral Constraints on Theories of Colored Particles and Gravity}},  \href{https://arxiv.org/abs/2411.04857}{{\ttfamily 2411.04857}}.
+
+\bibitem{Caron-Huot:2016icg}
+S.~Caron-Huot, Z.~Komargodski, A.~Sever and A.~Zhiboedov, \emph{{Strings from Massive Higher Spins: The Asymptotic Uniqueness of the Veneziano Amplitude}}, \href{https://doi.org/10.1007/JHEP10(2017)026}{\emph{JHEP} {\bfseries 10} (2017) 026} [\href{https://arxiv.org/abs/1607.04253}{{\ttfamily 1607.04253}}].
+
+\bibitem{Huang:2020nqy}
+Y.-t.~Huang, J.-Y.~Liu, L.~Rodina and Y.~Wang, \emph{{Carving out the space of open-string S-matrix}}, \href{https://doi.org/10.1007/JHEP04(2021)195}{\emph{JHEP} {\bfseries 04} (2021) 195} [\href{https://arxiv.org/abs/2008.02293}{{\ttfamily 2008.02293}}].
+
+\bibitem{Guerrieri:2021ivu}
+A.~Guerrieri, J.~Penedones and P.~Vieira, \emph{{Where is String Theory in the Space of Scattering Amplitudes?}}, \href{https://doi.org/10.1103/PhysRevLett.127.081601}{\emph{Phys. Rev. Lett.} {\bfseries 127} (2021) 081601} [\href{https://arxiv.org/abs/2102.02847}{{\ttfamily 2102.02847}}].
+
+\bibitem{Chiang:2023quf}
+L.-Y.~Chiang, Y.-t.~Huang and H.-C.~Weng, \emph{{Bootstrapping string theory EFT}}, \href{https://doi.org/10.1007/JHEP05(2024)289}{\emph{JHEP} {\bfseries 05} (2024) 289} [\href{https://arxiv.org/abs/2310.10710}{{\ttfamily 2310.10710}}].
+
+\bibitem{Haring:2023zwu}
+K.~H\"aring and A.~Zhiboedov, \emph{{The stringy S-matrix bootstrap: maximal spin and superpolynomial softness}}, \href{https://doi.org/10.1007/JHEP10(2024)075}{\emph{JHEP} {\bfseries 10} (2024) 075} [\href{https://arxiv.org/abs/2311.13631}{{\ttfamily 2311.13631}}].
+
+\bibitem{Berman:2023jys}
+J.~Berman, H.~Elvang and A.~Herderschee, \emph{{Flattening of the EFT-hedron: supersymmetric positivity bounds and the search for string theory}}, \href{https://doi.org/10.1007/JHEP03(2024)021}{\emph{JHEP} {\bfseries 03} (2024) 021} [\href{https://arxiv.org/abs/2310.10729}{{\ttfamily 2310.10729}}].
+
+\bibitem{Berman:2024wyt}
+J.~Berman and H.~Elvang, \emph{{Corners and islands in the S-matrix bootstrap of the open superstring}}, \href{https://doi.org/10.1007/JHEP09(2024)076}{\emph{JHEP} {\bfseries 09} (2024) 076} [\href{https://arxiv.org/abs/2406.03543}{{\ttfamily 2406.03543}}].
+
+\bibitem{Albert:2024yap}
+J.~Albert, W.~Knop and L.~Rastelli, \emph{{Where is tree-level string theory?}},  \href{https://arxiv.org/abs/2406.12959}{{\ttfamily 2406.12959}}.
+
+\bibitem{Kruczenski:2022lot}
+M.~Kruczenski, J.~Penedones and B.C.~van Rees, \emph{{Snowmass White Paper: S-matrix Bootstrap}},  in \emph{{Snowmass 2021}}, 3, 2022 [\href{https://arxiv.org/abs/2203.02421}{{\ttfamily 2203.02421}}].
+
+\bibitem{deRham:2022hpx}
+C.~de~Rham, S.~Kundu, M.~Reece, A.J.~Tolley and S.-Y.~Zhou, \emph{{Snowmass White Paper: UV Constraints on IR Physics}},  in \emph{{Snowmass 2021}}, 3, 2022 [\href{https://arxiv.org/abs/2203.06805}{{\ttfamily 2203.06805}}].
+
+\bibitem{Simmons-Duffin:2015qma}
+D.~Simmons-Duffin, \emph{{A Semidefinite Program Solver for the Conformal Bootstrap}}, \href{https://doi.org/10.1007/JHEP06(2015)174}{\emph{JHEP} {\bfseries 06} (2015) 174} [\href{https://arxiv.org/abs/1502.02033}{{\ttfamily 1502.02033}}].
+
+\bibitem{Poland:2022qrs}
+D.~Poland and D.~Simmons-Duffin, \emph{{Snowmass White Paper: The Numerical Conformal Bootstrap}},  in \emph{{Snowmass 2021}}, 3, 2022 [\href{https://arxiv.org/abs/2203.08117}{{\ttfamily 2203.08117}}].
+
+\bibitem{Veneziano:1968yb}
+G.~Veneziano, \emph{{Construction of a crossing-symmetric, Regge-behaved amplitude for linearly rising trajectories}}, \href{https://doi.org/10.1007/BF02824451}{\emph{Nuovo Cim. A} {\bfseries 57} (1968) 190}.
+
+\bibitem{Virasoro:1969me}
+M.A.~Virasoro, \emph{{Alternative constructions of crossing-symmetric amplitudes with Regge behavior}}, \href{https://doi.org/10.1103/PhysRev.177.2309}{\emph{Phys. Rev.} {\bfseries 177} (1969) 2309}.
+
+\bibitem{Lovelace:1968kjy}
+C.~Lovelace, \emph{{A novel application of Regge trajectories}}, \href{https://doi.org/10.1016/0370-2693(68)90255-4}{\emph{Phys. Lett. B} {\bfseries 28} (1968) 264}.
+
+\bibitem{Shapiro:1969km}
+J.A.~Shapiro, \emph{{Narrow-resonance model with Regge behavior for $\pi\pi$ scattering}}, \href{https://doi.org/10.1103/PhysRev.179.1345}{\emph{Phys. Rev.} {\bfseries 179} (1969) 1345}.
+
+\bibitem{Shapiro:1970gy}
+J.A.~Shapiro, \emph{{Electrostatic analog for the Virasoro model}}, \href{https://doi.org/10.1016/0370-2693(70)90255-8}{\emph{Phys. Lett. B} {\bfseries 33} (1970) 361}.
+
+\bibitem{Coon:1969yw}
+D.D.~Coon, \emph{{Uniqueness of the Veneziano representation}}, \href{https://doi.org/10.1016/0370-2693(69)90106-3}{\emph{Phys. Lett. B} {\bfseries 29} (1969) 669}.
+
+\bibitem{Huang:2022mdb}
+Y.-t.~Huang and G.N.~Remmen, \emph{{UV-complete gravity amplitudes and the triple product}}, \href{https://doi.org/10.1103/PhysRevD.106.L021902}{\emph{Phys. Rev. D} {\bfseries 106} (2022) L021902} [\href{https://arxiv.org/abs/2203.00696}{{\ttfamily 2203.00696}}].
+
+\bibitem{Figueroa:2022onw}
+F.~Figueroa and P.~Tourkine, \emph{{Unitarity and Low-Energy Expansion of the Coon Amplitude}}, \href{https://doi.org/10.1103/PhysRevLett.129.121602}{\emph{Phys. Rev. Lett.} {\bfseries 129} (2022) 121602} [\href{https://arxiv.org/abs/2201.12331}{{\ttfamily 2201.12331}}].
+
+\bibitem{Geiser:2022exp}
+N.~Geiser and L.W.~Lindwasser, \emph{{Generalized Veneziano and Virasoro amplitudes}}, \href{https://doi.org/10.1007/JHEP04(2023)031}{\emph{JHEP} {\bfseries 04} (2023) 031} [\href{https://arxiv.org/abs/2210.14920}{{\ttfamily 2210.14920}}].
+
+\bibitem{Geiser:2022icl}
+N.~Geiser and L.W.~Lindwasser, \emph{{Properties of infinite product amplitudes: Veneziano, Virasoro, and Coon}}, \href{https://doi.org/10.1007/JHEP12(2022)112}{\emph{JHEP} {\bfseries 12} (2022) 112} [\href{https://arxiv.org/abs/2207.08855}{{\ttfamily 2207.08855}}].
+
+\bibitem{Cheung:2022mkw}
+C.~Cheung and G.N.~Remmen, \emph{{Veneziano variations: how unique are string amplitudes?}}, \href{https://doi.org/10.1007/JHEP01(2023)122}{\emph{JHEP} {\bfseries 01} (2023) 122} [\href{https://arxiv.org/abs/2210.12163}{{\ttfamily 2210.12163}}].
+
+\bibitem{Cheung:2023adk}
+C.~Cheung and G.N.~Remmen, \emph{{Stringy dynamics from an amplitudes bootstrap}}, \href{https://doi.org/10.1103/PhysRevD.108.026011}{\emph{Phys. Rev. D} {\bfseries 108} (2023) 026011} [\href{https://arxiv.org/abs/2302.12263}{{\ttfamily 2302.12263}}].
+
+\bibitem{Cheung:2023uwn}
+C.~Cheung and G.N.~Remmen, \emph{{Bespoke dual resonance}}, \href{https://doi.org/10.1103/PhysRevD.108.086009}{\emph{Phys. Rev. D} {\bfseries 108} (2023) 086009} [\href{https://arxiv.org/abs/2308.03833}{{\ttfamily 2308.03833}}].
+
+\bibitem{Cheung:2024uhn}
+C.~Cheung, A.~Hillman and G.N.~Remmen, \emph{{A Bootstrap Principle for the Spectrum and Scattering of Strings}},  \href{https://arxiv.org/abs/2406.02665}{{\ttfamily 2406.02665}}.
+
+\bibitem{Cheung:2024obl}
+C.~Cheung, A.~Hillman and G.N.~Remmen, \emph{{Uniqueness Criteria for the Virasoro-Shapiro Amplitude}},  \href{https://arxiv.org/abs/2408.03362}{{\ttfamily 2408.03362}}.
+
+\bibitem{Bjerrum-Bohr:2024wyw}
+N.E.J.~Bjerrum-Bohr and C.B.~Jepsen, \emph{{Scattering on the worldvolume: Amplitude relations in Brower-Goddard string models}}, \href{https://doi.org/10.1103/PhysRevD.110.L081902}{\emph{Phys. Rev. D} {\bfseries 110} (2024) L081902} [\href{https://arxiv.org/abs/2406.10176}{{\ttfamily 2406.10176}}].
+
+\bibitem{Maldacena:2022ckr}
+J.~Maldacena and G.N.~Remmen, \emph{{Accumulation-point amplitudes in string theory}}, \href{https://doi.org/10.1007/JHEP08(2022)152}{\emph{JHEP} {\bfseries 08} (2022) 152} [\href{https://arxiv.org/abs/2207.06426}{{\ttfamily 2207.06426}}].
+
+\bibitem{Wang:2024jhc}
+Y.-P.~Wang, \emph{{Triple Product Amplitude from Chiral String}},  \href{https://arxiv.org/abs/2409.11732}{{\ttfamily 2409.11732}}.
+
+\bibitem{Rigatos:2023asb}
+K.C.~Rigatos, \emph{{Positivity of the hypergeometric Veneziano amplitude}}, \href{https://doi.org/10.1103/PhysRevD.109.086008}{\emph{Phys. Rev. D} {\bfseries 109} (2024) 086008} [\href{https://arxiv.org/abs/2310.12207}{{\ttfamily 2310.12207}}].
+
+\bibitem{Rigatos:2024beq}
+K.C.~Rigatos and B.~Wang, \emph{{Coon unitarity via partial waves or: how I learned to stop worrying and love the harmonic numbers}},  \href{https://arxiv.org/abs/2401.13031}{{\ttfamily 2401.13031}}.
+
+\bibitem{Wang:2024wcc}
+B.~Wang, \emph{{Positivity of the hypergeometric Coon amplitude}}, \href{https://doi.org/10.1007/JHEP04(2024)143}{\emph{JHEP} {\bfseries 04} (2024) 143} [\href{https://arxiv.org/abs/2403.00906}{{\ttfamily 2403.00906}}].
+
+\bibitem{Bhardwaj:2022lbz}
+R.~Bhardwaj, S.~De, M.~Spradlin and A.~Volovich, \emph{{On unitarity of the Coon amplitude}}, \href{https://doi.org/10.1007/JHEP08(2023)082}{\emph{JHEP} {\bfseries 08} (2023) 082} [\href{https://arxiv.org/abs/2212.00764}{{\ttfamily 2212.00764}}].
+
+\bibitem{Bhardwaj:2024klc}
+R.~Bhardwaj, M.~Spradlin, A.~Volovich and H.-C.~Weng, \emph{{On Unitarity of Bespoke Amplitudes}},  \href{https://arxiv.org/abs/2406.04410}{{\ttfamily 2406.04410}}.
+
+\bibitem{Mansfield:2024wjc}
+G.~Mansfield and M.~Spradlin, \emph{{On Unitarity of the Hypergeometric Amplitude}},  \href{https://arxiv.org/abs/2409.09561}{{\ttfamily 2409.09561}}.
+
+\bibitem{Arkani-Hamed:2023jwn}
+N.~Arkani-Hamed, C.~Cheung, C.~Figueiredo and G.N.~Remmen, \emph{{Multiparticle Factorization and the Rigidity of String Theory}}, \href{https://doi.org/10.1103/PhysRevLett.132.091601}{\emph{Phys. Rev. Lett.} {\bfseries 132} (2024) 091601} [\href{https://arxiv.org/abs/2312.07652}{{\ttfamily 2312.07652}}].
+
+\bibitem{Geiser:2023qqq}
+N.~Geiser, \emph{{The Baker-Coon-Romans $N$-point amplitude and an exact field theory limit of the Coon amplitude}}, \href{https://doi.org/10.1007/JHEP10(2024)010}{\emph{JHEP} {\bfseries 10} (2024) 010} [\href{https://arxiv.org/abs/2311.04130}{{\ttfamily 2311.04130}}].
+
+\bibitem{ParticleDataGroup:2024cfk}
+{\scshape Particle Data Group} collaboration, \emph{{Review of particle physics}}, \href{https://doi.org/10.1103/PhysRevD.110.030001}{\emph{Phys. Rev. D} {\bfseries 110} (2024) 030001}.
+
+\bibitem{Chen:2021kfw}
+J.-K.~Chen, \emph{{Structure of the meson Regge trajectories}}, \href{https://doi.org/10.1140/epja/s10050-021-00502-y}{\emph{Eur. Phys. J. A} {\bfseries 57} (2021) 238} [\href{https://arxiv.org/abs/2102.07993}{{\ttfamily 2102.07993}}].
+
+\bibitem{Berman:2024kdh}
+J.~Berman, \emph{{Analytic Bounds on the Spectrum of Crossing Symmetric S-matrices}},  \href{https://arxiv.org/abs/2410.01914}{{\ttfamily 2410.01914}}.
+
+\bibitem{10.5555/26851}
+W.~Rudin, \emph{Real and Complex Analysis, 3rd ed.}, McGraw-Hill Professional, USA (1987).
+
+\bibitem{Chew:1957tf}
+G.F.~Chew, M.L.~Goldberger, F.E.~Low and Y.~Nambu, \emph{{Relativistic dispersion relation approach to photomeson production}}, \href{https://doi.org/10.1103/PhysRev.106.1345}{\emph{Phys. Rev.} {\bfseries 106} (1957) 1345}.
+
+\bibitem{Mandelstam:1958xc}
+S.~Mandelstam, \emph{{Determination of the pion-nucleon scattering amplitude from dispersion relations and unitarity. General theory}}, \href{https://doi.org/10.1103/PhysRev.112.1344}{\emph{Phys. Rev.} {\bfseries 112} (1958) 1344}.
+
+\bibitem{Jin:1964zza}
+Y.S.~Jin and A.~Martin, \emph{{Number of Subtractions in Fixed-Transfer Dispersion Relations}}, \href{https://doi.org/10.1103/PhysRev.135.B1375}{\emph{Phys. Rev.} {\bfseries 135} (1964) B1375}.
+
+\bibitem{Mizera:2021ujs}
+S.~Mizera, \emph{{Bounds on Crossing Symmetry}}, \href{https://doi.org/10.1103/PhysRevD.103.L081701}{\emph{Phys. Rev. D} {\bfseries 103} (2021) 081701} [\href{https://arxiv.org/abs/2101.08266}{{\ttfamily 2101.08266}}].
+
+\bibitem{Mizera:2021fap}
+S.~Mizera, \emph{{Crossing symmetry in the planar limit}}, \href{https://doi.org/10.1103/PhysRevD.104.045003}{\emph{Phys. Rev. D} {\bfseries 104} (2021) 045003} [\href{https://arxiv.org/abs/2104.12776}{{\ttfamily 2104.12776}}].
+
+\bibitem{Caron-Huot:2023ikn}
+S.~Caron-Huot, M.~Giroux, H.S.~Hannesdottir and S.~Mizera, \emph{{Crossing beyond scattering amplitudes}}, \href{https://doi.org/10.1007/JHEP04(2024)060}{\emph{JHEP} {\bfseries 04} (2024) 060} [\href{https://arxiv.org/abs/2310.12199}{{\ttfamily 2310.12199}}].
+
+\bibitem{Froissart:1961ux}
+M.~Froissart, \emph{{Asymptotic behavior and subtractions in the Mandelstam representation}}, \href{https://doi.org/10.1103/PhysRev.123.1053}{\emph{Phys. Rev.} {\bfseries 123} (1961) 1053}.
+
+\bibitem{Martin:1962rt}
+A.~Martin, \emph{{Unitarity and high-energy behavior of scattering amplitudes}}, \href{https://doi.org/10.1103/PhysRev.129.1432}{\emph{Phys. Rev.} {\bfseries 129} (1963) 1432}.
+
+\bibitem{Buoninfante:2024ibt}
+L.~Buoninfante, L.-Q.~Shao and A.~Tokareva, \emph{{Non-local positivity bounds: islands in Terra Incognita}},  \href{https://arxiv.org/abs/2412.08634}{{\ttfamily 2412.08634}}.
+
+\bibitem{Weinberg:1980kq}
+S.~Weinberg and E.~Witten, \emph{{Limits on Massless Particles}}, \href{https://doi.org/10.1016/0370-2693(80)90212-9}{\emph{Phys. Lett. B} {\bfseries 96} (1980) 59}.
+
+\bibitem{Vasiliev:1990en}
+M.A.~Vasiliev, \emph{{Consistent equation for interacting gauge fields of all spins in $3+1$ dimensions}}, \href{https://doi.org/10.1016/0370-2693(90)91400-6}{\emph{Phys. Lett. B} {\bfseries 243} (1990) 378}.
+
+\bibitem{Vasiliev:2003ev}
+M.A.~Vasiliev, \emph{{Nonlinear equations for symmetric massless higher spin fields in (A)dS$_{(d)}$}}, \href{https://doi.org/10.1016/S0370-2693(03)00872-4}{\emph{Phys. Lett. B} {\bfseries 567} (2003) 139} [\href{https://arxiv.org/abs/hep-th/0304049}{{\ttfamily hep-th/0304049}}].
+
+\bibitem{Arkani-Hamed:2022gsa}
+N.~Arkani-Hamed, L.~Eberhardt, Y.-t.~Huang and S.~Mizera, \emph{{On unitarity of tree-level string amplitudes}}, \href{https://doi.org/10.1007/JHEP02(2022)197}{\emph{JHEP} {\bfseries 02} (2022) 197} [\href{https://arxiv.org/abs/2201.11575}{{\ttfamily 2201.11575}}].
+
+\bibitem{Eckner:2024pqt}
+C.~Eckner, F.~Figueroa and P.~Tourkine, \emph{{On the number of Regge trajectories for dual amplitudes}},  \href{https://arxiv.org/abs/2405.21057}{{\ttfamily 2405.21057}}.
+
+\bibitem{Fitzpatrick:2012yx}
+A.L.~Fitzpatrick, J.~Kaplan, D.~Poland and D.~Simmons-Duffin, \emph{{The Analytic Bootstrap and AdS Superhorizon Locality}}, \href{https://doi.org/10.1007/JHEP12(2013)004}{\emph{JHEP} {\bfseries 12} (2013) 004} [\href{https://arxiv.org/abs/1212.3616}{{\ttfamily 1212.3616}}].
+
+\bibitem{Komargodski:2012ek}
+Z.~Komargodski and A.~Zhiboedov, \emph{{Convexity and Liberation at Large Spin}}, \href{https://doi.org/10.1007/JHEP11(2013)140}{\emph{JHEP} {\bfseries 11} (2013) 140} [\href{https://arxiv.org/abs/1212.4103}{{\ttfamily 1212.4103}}].
+
+\bibitem{vanRees:2024xkb}
+B.C.~van Rees, \emph{{Theorems for the Lightcone Bootstrap}},  \href{https://arxiv.org/abs/2412.06907}{{\ttfamily 2412.06907}}.
+
+\end{thebibliography}\endgroup

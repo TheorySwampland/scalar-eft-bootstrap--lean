@@ -1,0 +1,540 @@
+\documentclass[twocolumn,english,aps,prd,reprint,floatfix,notitlepage,footinbib,preprintnumbers,superscriptaddress]{revtex4-1}
+\pdfoutput=1
+% packages
+\usepackage{lmodern}
+\renewcommand{\ttdefault}{lmodern}
+\usepackage[T1]{fontenc}
+\usepackage[latin9]{inputenc}
+\usepackage{geometry}
+\geometry{verbose,tmargin=0.75in,bmargin=1in,lmargin=0.75in,rmargin=0.75in,columnsep=0.25in}
+\usepackage{subfigure,lmodern, amsmath,amssymb, graphicx, pifont, adjustbox, bm, xcolor}
+%\usepackage{floatrow}
+\usepackage{amsfonts}
+\usepackage{geometry}
+%\geometry{verbose,tmargin=1in,bmargin=1in,lmargin=1in,rmargin=1in,columnsep=0.25in}
+\usepackage{comment}
+\usepackage{mathtools}
+\usepackage{float}
+\usepackage{slashed}
+\usepackage{ragged2e}
+\usepackage{array}
+\usepackage{hhline}
+% spin symbols
+\newcommand{\updownarrows}{\mathbin\uparrow\hspace{-.3em}\downarrow}
+\newcommand{\downuparrows}{\mathbin\downarrow\hspace{-.3em}\uparrow}
+\renewcommand{\upuparrows}{\mathbin\uparrow\hspace{-.3em}\uparrow}
+\renewcommand{\downdownarrows}{\mathbin\downarrow\hspace{-.3em}\downarrow}
+\DeclarePairedDelimiter{\ceil}{\lceil}{\rceil}
+\DeclarePairedDelimiter\floor{\lfloor}{\rfloor}
+% bold applies to math too
+\makeatletter\g@addto@macro\bfseries{\boldmath}\makeatother
+
+\newcommand{\SigmaScaled}{\scalebox{1.3}{\raisebox{-0.35mm}{$\Sigma$}}}
+\newcommand{\PiScaled}{\scalebox{1.3}{\raisebox{-0.35mm}{$\Pi$}}}
+
+% hyperref
+\usepackage{stackengine}
+\usepackage{esint}
+\usepackage[unicode=true,pdfusetitle,
+ bookmarks=true,bookmarksnumbered=false,bookmarksopen=false,
+ breaklinks=false,pdfborder={0 0 1},backref=false,colorlinks=true]
+ {hyperref}
+\hypersetup{
+ pdfauthor={Clifford Cheung, Aaron Hillman, and Grant N. Remmen},
+ citecolor=black,linkcolor=black,urlcolor=black}
+\renewcommand{\tableautorefname}{table}
+\newcommand{\appendixref}[1]{\hyperref[#1]{appendix~\ref{#1}}}
+\def\equationautorefname~#1\null{eq.\,(#1)\null}
+\usepackage{breakurl}
+\usepackage{breakurl}
+\usepackage[hang,flushmargin]{footmisc} 
+\allowdisplaybreaks
+\makeatletter
+
+\usepackage{etoolbox}
+\apptocmd{\thebibliography}{\justifying\setlength{\leftskip}{7.4mm}}{}{} 
+ 
+ \usepackage{relsize}
+\usepackage{babel}
+
+\makeatletter
+\def\simgt{\mathrel{\lower2.5pt\vbox{\lineskip=0pt\baselineskip=0pt
+           \hbox{$>$}\hbox{$\sim$}}}}
+\def\simlt{\mathrel{\lower2.5pt\vbox{\lineskip=0pt\baselineskip=0pt
+           \hbox{$<$}\hbox{$\sim$}}}}
+\makeatother
+
+\usepackage{changepage}
+
+\newcommand{\be}{\begin{equation}}
+\newcommand{\ee}{\end{equation}}
+\newcommand{\bea}{\begin{eqnarray}}
+\newcommand{\eea}{\end{eqnarray}}
+\newcommand{\Fig}[1]{Fig.~\ref{#1}}
+\newcommand{\Tab}[1]{Table~\ref{#1}}
+\newcommand{\Eq}[1]{Eq.~(\ref{#1})}
+\newcommand{\Eqs}[2]{Eqs.~(\ref{#1}) and (\ref{#2})}
+\newcommand{\Sec}[1]{Sec.~\ref{#1}}
+\newcommand{\Secs}[2]{Secs.~\ref{#1} and \ref{#2}}
+\newcommand{\App}[1]{App.~\ref{#1}}
+\newcommand{\vev}[1]{\langle #1 \rangle}
+
+\newcommand{\smallbullet}{\raisebox{0.5mm}{{\tiny $\bullet$}}\;\;}
+
+\newcommand{\mPl}{m_{\rm Pl}}
+\newcommand{\LL}{\mathcal{L}}
+\newcommand{\OO}{\mathcal{O}}
+\newcommand{\BR}{\textrm{BR}}
+\newcommand{\sslash}[1]{\ensuremath\raisebox{-0.00cm}{{\small\slash}}\hspace{-0.21cm}#1\/}
+\newcommand{\dd}[1]{\frac{\partial}{\partial #1}}
+\newcommand{\rr}{r}
+\newcommand{\eq}[2]{\be\begin{aligned}#1 \label{#2}\end{aligned}\ee}
+% ======================================================================
+% Spinorsk
+\newcommand{\sk}[1]{ |#1] } 			% sqaure ket
+\newcommand{\ak}[1]{ |#1\rangle }		% angle ket
+\renewcommand{\sb}[1]{ [#1| }			% square bra
+\newcommand{\ab}[1]{ \langle#1| }		% angle bra
+
+% Brackets
+\newcommand{\SB}[1]{ [#1] }					% square bracket
+\newcommand{\AB}[1]{ \langle #1 \rangle }	% angle bracket
+\newcommand{\ASB}[1]{ \langle #1 ] }		% angle-square bracket
+\newcommand{\SAB}[1]{ [ #1 \rangle }		% square-angle bracket
+
+
+\newcommand{\mysec}[1]{\noindent {\bf #1.}---}
+\newcommand{\mysubsec}[1]{\noindent {\it #1.}---}
+
+
+\newcommand{\e}{\epsilon}
+\newcommand{\ce}{\varepsilon}
+
+\newcolumntype{P}[1]{>{\centering\arraybackslash}p{#1}}
+
+\def\msquare{\mathord{\scalerel*{\Box}{gX}}}
+
+	\definecolor{dartmouthgreen}{rgb}{0.05, 0.5, 0.06}
+
+\newcommand{\mm}{\mu}
+\newcommand{\xx}{\xi}
+\newcommand{\DD}{w}
+\newcommand{\CRZ}{\text{CRZ}}
+
+
+% ======================================================================
+
+
+\begin{document}
+
+\preprint{CALT-TH 2024-030}
+
+\title{Uniqueness Criteria for the Virasoro-Shapiro Amplitude}
+
+\author{Clifford Cheung}
+\affiliation{Walter Burke Institute for Theoretical Physics, California Institute of Technology, Pasadena, CA 91125}
+\author{Aaron Hillman}
+\affiliation{Walter Burke Institute for Theoretical Physics, California Institute of Technology, Pasadena, CA 91125}
+\author{Grant N. Remmen}
+\affiliation{Center for Cosmology and Particle Physics, Department of Physics, New York University, New York, NY 10003}
+    
+\begin{abstract}
+
+\noindent 
+The scattering amplitudes of string theory exhibit many extraordinary properties. But are they the unique mathematical objects to do so?  Recently, it has been shown how the spectrum and amplitudes of open string theory follow directly from the assumptions of faster than power-law falloff at high energies and a property dubbed level truncation.  At present there is no analogous principle for closed string scattering, which is famously rigid and naively impervious to modification.  In this paper we analytically bootstrap the spectrum and four-point amplitudes of the closed string---together with a parameterized space of deformations---from conditions on high-energy falloff and level truncation. While these deformations exhibit the same Regge scaling as pure gravity, in the tensionless limit they reproduce remarkable extremal amplitudes that have appeared in bottom-up studies of positivity. 
+\end{abstract}
+\maketitle 
+
+
+\mysec{Introduction}Is string theory the only game in town?  This question has generated much debate, but it is rarely interpreted as a bona fide scientific hypothesis to be evaluated as either true or false.  As it turns out, there is an approach that can attack this question with  mathematical precision, which is known as the bootstrap.  At a very basic level, the bootstrap works by constructing a function space for all possible observables and then constraining it with physical principles.   This is an inversion of the usual top-down logic: usually, one assumes a string theoretic framework, which then implies scattering amplitudes that exhibit numerous miraculous features like tame high-energy behavior, dual resonance, and more.  Instead, the bootstrap takes these features as input assumptions and asks whether string amplitudes are the unique solution to this set of constraints.
+
+%the  take the many miraculous physical pro
+%Can the scattering amplitudes of string theory be uniquely bootstrapped from some a set of simple mathematical principles, and if so, which ones?  
+
+The approach of the string bootstrap is very old but has enjoyed a resurgence of activity and genuine progress.  
+Historically, essentially all work on this subject has been devoted to the  Veneziano amplitude~\cite{Veneziano} of open string theory and its deformations.   
+While the seminal papers on this topic trace back more than half a century~\cite{Coon:1969yw,Gross:1969db,Mandelstam:1968czc}, recent efforts~\cite{Cheung:2022mkw,Cheung:2023adk,Cheung:2023uwn,Haring:2023zwu,Bhardwaj:2024klc,Maldacena:2022ckr,Bjerrum-Bohr:2024wyw,Bhardwaj:2023eus,Eckner:2024ggx,Eckner:2024pqt,Geiser:2022icl,Geiser:2022exp,Figueroa:2022onw,Chakravarty:2022vrp,Geiser:2023qqq,Jepsen:2023sia,Bhardwaj:2022lbz} have  identified a collection of Veneziano variations that reproduce many of its miraculous mathematical properties.
+
+Ironically, even though the raison d'\^{e}tre of string theory is to provide a theory of quantum gravity, much less is understood about whether closed string amplitudes are unique, or how to bootstrap them analytically.  The Virasoro-Shapiro (VS) amplitude~\cite{Virasoro,Shapiro},
+\eq{
+M_{\rm VS}(s,t) = - \frac{\Gamma(-s)\Gamma(-t)\Gamma(-u)}{\Gamma(1+s)\Gamma(1+t)\Gamma(1+u)},
+}{eq:MVS} 
+is the only definitively consistent ultraviolet completion of graviton scattering \footnote{Here we have stripped off the prefactor involving graviton polarizations and have chosen convenient units for the string tension.}.  Furthermore, it is very resistant to deformation~\cite{Cheung:2023adk,Geiser:2022icl,Geiser:2022exp,Chowdhury:2019kaq}, though numerical approaches to constructing graviton amplitudes have been fruitful~\cite{Guerrieri:2021ivu,Caron-Huot:2021rmr,Bern:2021ppb}.  In the analytic approach, however, the known deformations of VS either violate locality~\cite{Huang:2022mdb} or are constructed in terms of artificial ``satellite amplitudes,'' which are literally just sums over the original VS amplitude with shifted kinematic invariants~\cite{Arkani-Hamed:2020blm,Cheung:2023adk,Albert:2024yap}.
+To date, there is no bootstrap principle that elevates VS above these satellite amplitudes.
+Consequently, identifying {\it any set of bootstrap principles} that singles out the VS amplitude cuts to the heart of the question of whether string theory is the unique theory of quantum gravity.
+
+Recent work~\cite{Cheung:2024uhn} has identified a simple set of bootstrap principles that uniquely fix the Veneziano amplitude {\it without assuming} the spectrum of masses~\footnote{In contrast, Ref.~\cite{Caron-Huot:2016icg} showed that the open string amplitude was {\it asymptotically} unique under broad technical assumptions that have recently been shown to be violated in certain cases~\cite{Haring:2023zwu}. Alternatively, adding the strong assumption of string monodromy allows for the bootstrapping of Veneziano from dispersion relations~\cite{Berman:2023jys,Chiang:2023quf}. Historically, Coon~\cite{Coon:1969yw} bootstrapped the spectrum of his $q$-deformation of the Veneziano amplitude by requiring infinite product form of the bootstrap.}.  
+The assumptions of this bootstrap are dual resonance---i.e., a vanishing amplitude at high energies---and {\it level truncation}, which posits a sequence of values of the exchanged momentum at which the amplitude reduces to a rational function in the center-of-mass energy. 
+Dual resonance, level truncation, planar crossing symmetry, and superpolynomial softness~\cite{Haring:2023zwu} were then sufficient to uniquely construct the open string amplitude in Ref.~\cite{Cheung:2024uhn}.
+Relaxing the final condition yielded old and new deformations of Veneziano.
+Remarkably, this bootstrap is analytically solved without assuming the locations of mass poles and residue zeros, which are instead taken to be arbitrary. Unlike all previous analyses, the string spectrum is an output rather than an input of the bootstrap. 
+
+In this paper, we apply level truncation to the qualitatively different problem of bootstrapping the amplitude of the {\it closed string}.
+Our starting point is a tree-level~\footnote{Straightforward $\hbar$ counting is sufficient to show that any perturbative ultraviolet completion of gravity must be implemented by tree-level exchanges~\cite{Cheung:2016wjt}.}, fully permutation symmetric---i.e., nonplanar---amplitude ansatz exhibiting dual resonance, along with the appropriate generalization of level truncation.
+Again, the spectrum is not assumed.
+Solving this bootstrap problem yields a two-parameter family of deformations of the VS amplitude.  Notably, an output of the bootstrap is that the spectrum of massive states must be linear.
+After characterizing the ultraviolet behavior, we find that in certain parameter limits this bootstrapped amplitude exactly reproduces  extremal corners of the consistent space of couplings for the effective field theory (EFT) dictated by unitarity, analyticity, and causality~\cite{Caron-Huot:2020cmc}.
+We find regions of parameter space consistent with partial wave unitarity and construct planar analogues of these amplitudes.
+Finally, we show that invoking superpolynomial softness in addition to level truncation {\it uniquely} yields the VS amplitude.
+
+\medskip
+
+\mysec{Amplitude Bootstrap}Throughout, we use mostly-plus metric signature and define the Mandelstam variables as $s=-(p_1+p_2)^2$, $t = -(p_2+p_3)^2$, and $u=-(p_1+p_3)^2$, where the $p_i$ are the cyclically labeled external momenta.
+For an amplitude that vanishes in the Regge limit $\lim_{s\rightarrow \infty} M(s,t) = 0$
+for some values of $t$, analyticity implies the existence of a dual resonant representation,
+\be
+M(s,t)=\sum_{n=0}^{\infty}\left(\frac{1}{\mu(n)-s}+\frac{1}{\mu(n)-u}\right)R(n,t),\label{eq:DR}
+\ee
+where we allow poles in both the $s$ and $u$ channels.
+While symmetry in $s\leftrightarrow u$ is manifest in the ansatz, for full permutation invariance---and therefore $t$ channel poles---we must additionally enforce $s\leftrightarrow t$ crossing, which will nontrivially constrain the residue polynomials $R(n,t)$.
+
+\medskip
+
+\mysubsec{Level Truncation}The residues of the VS amplitude are
+\eq{
+R_{\rm VS}(n,t) \,{=} \!\left(\!\frac{\Gamma(t+n)}{\Gamma(1{+}n)\Gamma(1{+}t)}\!\right)^2 \!{=}\, \frac{1}{(n!)^2} \prod_{k=1}^{n-1}(t + k)^2
+}{}
+for massive states with $n\geq 1$, and they plainly exhibit level truncation: when $t=-k$, $R_{\rm VS}(n,t)\,{=}\,0$ for all positive integers $n\,{>}\,k$.
+When level truncation occurs, the dual resonant sum terminates at a finite number of terms, and the amplitude becomes a rational polynomial in $s$.
+Note, however, that $\partial_t M_{\rm VS}(s,t)$ {\it also exhibits level truncation} at $t=-k$, so $\partial_t R_{\rm VS}(n,t) = 0$ at $t=-k$ for all $n > k$.
+In fact, the VS amplitude vanishes at $t=-k$, though we will not take this strong assumption as an input for our bootstrap.
+
+Motivated by these observations, we take as a bootstrap assumption that both $M(s,t)$ and $\partial_t M(s,t)$ exhibit level truncation at an unknown nonrepeating sequence $t=\xi(k)$, at which they have poles in $s$  only up to level $n\,{=}\,k$~\footnote{A priori, one can make the more general assumption that $M(s,t)$ and $\partial_t M(s,t)$ each exhibit level truncation at distinct sequences, $t=\xi(k)$ and $t=\tilde \xi(k)$, respectively.  However, even in this case we can prove that enforcing these conditions implies that $\xi(k)=\tilde\xi(k)$.}.
+Level truncation of $M$ and $\partial_t M$ then implies the following squared form for the residue polynomials,\vspace{-1mm}
+\be
+R(n,t) = c(n) \prod_{k=1}^{n-1} (t-\xi(k))^2, \label{eq:Ransatz}\vspace{-1mm}
+\ee
+which is highly suggestive of the double copy~\cite{Bern:2008qj} familiar from gauge theory and gravity.  To summarize, level truncation and vanishing Regge behavior imply a bootstrap ansatz given by Eqs.~\eqref{eq:DR} and \eqref{eq:Ransatz}, which  depends on three unknown infinite sequences: $\mu(n)$, $\xi(n)$, and $c(n)$.
+
+\medskip
+
+\mysubsec{Low-Energy Matching}To match onto low-energy gravity, we set $\mu(0)\,{=}\,0$ and $R(0,t)= \rho^2/t^2$ for the level $n\,{=}\,0$ state. We then have graviton exchange $M = \rho^2/stu + \cdots$, where $\rho$ parameterizes the strength of Newton's constant relative to the first heavy state coupling in units of $\mu(1)$.
+We take massless external states, so $s+t+u=0$, choose mass units such that $\mu(1) = 1$, and scale the amplitude by a positive coupling to fix $c(1) = 1$.
+
+\medskip
+
+\mysubsec{Crossing Symmetry}At $(s,t) = (\xi(i),\xi(j))$, the dual resonant sum in Eq.~\eqref{eq:DR} truncates, with $n$ running from $0$ to $j$.
+At these kinematics, crossing symmetry,
+\be 
+M(\xi(i),\xi(j)) = M(\xi(j),\xi(i)),\label{eq:discretecrossing}
+\ee
+yields an algebraic constraint on a finite set of variables among the $\mu(n)$, $\xi(n)$, and $c(n)$ for each choice of integers $(i,j)$.
+
+These conditions define a complicated algebraic variety.
+By expanding $c$, $\mu$, and $\xi$ in small perturbations about the VS amplitude, we can then solve the system of nonlinear algebraic equations at first order in perturbations, reducing the problem to a set of linear algebraic equations that are trivially solved.  This exercise yields a family of solutions parameterized by a single variable $\lambda$.  Remarkably, we find that these solutions, given by
+\be 
+\mu(n) = \tfrac{n+\lambda-1}{\lambda},\, \xi(n) =- \tfrac{2n+\lambda-1}{2\lambda},\,
+c(n) = \tfrac{\lambda^{2n-2}}{\left(\frac{1+3\lambda}{2}\right)_{n-1}^2}\label{eq:sols}
+\ee
+for $n\geq 1$, where $(x)_n = \Gamma(x+n)/\Gamma(x)$ is the Pochhammer symbol, also solve the full nonlinear conditions in Eq.~\eqref{eq:discretecrossing}.  Furthermore, to verify that these solutions are unique, one can linearly perturb about the nonlinear solution above and verify that there are no additional solutions connected to it.
+That is, Eq.~\eqref{eq:sols} is the {\it only} solution to the crossing equations that is continuously connected to VS, and it is likely the only solution in general. 
+If we invoke the additional physical requirement that all odd angular momentum partial waves of the residue vanish, as required for the scattering of identical bosons, then we find that this solution is indeed unique.
+Throughout, we require $\lambda \geq 0$ in order to avoid the spinning tachyons that arise for negative $\lambda$~\cite{Arkani-Hamed:2003pdi,Cheng:2006us,Dubovsky:2006vk}.
+
+\medskip
+
+\mysec{Amplitudes}Inputting the solutions in Eq.~\eqref{eq:sols} into our dual resonant ansatz in Eqs.~\eqref{eq:DR} and \eqref{eq:Ransatz}, we have the residues for $n\geq 1$,
+\begin{equation}
+R(n,t)=\left(\frac{\left(\frac{1+\lambda}{2}+\lambda t\right)_{n-1}}{\left(\frac{1+3\lambda}{2}\right)_{n-1}}\right)^{2}\label{eq:Resfinal}
+\end{equation}
+and a closed-form expression for the amplitude,
+\be\hspace{-2mm}\vspace{2mm}
+\begin{aligned}
+&M(s,t) = \frac{\rho^2}{stu} \\&+\left(\frac{1}{1-s}\,{}_{4}F_{3}\left[\begin{smallmatrix}
+1,\lambda(1-s),\frac{1+\lambda}{2}+\lambda t,\frac{1+\lambda}{2}+\lambda t\\
+\frac{1+3\lambda}{2},\frac{1+3\lambda}{2},1+\lambda(1-s)
+\end{smallmatrix};1\right] + s\leftrightarrow u\right).\hspace{-2mm}
+\end{aligned} \label{eq:Mpre}
+\ee
+This amplitude can be put into an equivalent form that is manifestly permutation invariant,
+\begin{widetext}
+\be
+M(s,t) = \frac{\rho^2}{stu}+\frac{\Gamma(3\lambda+1)\Gamma(\lambda-\lambda s)\Gamma(\lambda -\lambda t)\Gamma(\lambda -\lambda u)}{3\Gamma(2\lambda +\lambda s)\Gamma(2\lambda +\lambda t)\Gamma(2\lambda + \lambda u)}\,_{5}F_{4}\left[\begin{smallmatrix}
+\lambda (1-s),\,\lambda (1-t),\,\lambda (1-u),\,3\lambda -1,\,\frac{3\lambda -1}{2}\\
+\lambda (2+s),\,\lambda (2+t),\,\lambda (2+u),\,\frac{3\lambda+1}{2}
+\end{smallmatrix};1\right].\label{eq:M}
+\ee
+\end{widetext}
+When $\lambda = \rho = 1$, the amplitude reduces to the VS amplitude in Eq.~\eqref{eq:MVS}.
+We can express Eq.~\eqref{eq:M} as an infinite satellite sum over affine transformed versions of the finite deformations of VS proposed in Refs.~\cite{Arkani-Hamed:2020blm,Cheung:2023adk},
+\be
+\begin{aligned}
+M &= \frac{\rho^2}{stu} + \sum_{k=0}^{\infty}\frac{\lambda(3\lambda-1)^2 \Gamma(3\lambda-1+k)}{(3\lambda-1+2k)k!} M_k \\
+M_k &=\frac{\Gamma(k{+}\lambda{-}\lambda s)\Gamma(k{+}\lambda {-}\lambda t)\Gamma(k{+}\lambda {-}\lambda u)}{\Gamma(k{+}2\lambda {+}\lambda s)\Gamma(k{+}2\lambda {+}\lambda t)\Gamma(k{+}2\lambda {+}\lambda u)}.
+\end{aligned}\label{eq:Msatellite}
+\ee
+In fact, to derive Eq.~\eqref{eq:M} from Eq.~\eqref{eq:Mpre}, it is useful to first use Eq.~\eqref{eq:Msatellite}, which has the required residues in our solution in Eq.~\eqref{eq:Resfinal}, and which in turn can be straightforwardly written as Eq.~\eqref{eq:M} using the definition of the generalized hypergeometric functions.
+
+\medskip
+
+\mysubsec{Kinematic Limits}We write the EFT expansion of $M$ at low energies as
+\be
+\begin{aligned}
+M =&\, \frac{\rho^2}{stu} + g_0 + g_2 (s^2 + t^2 + u^2)  \\&\hspace{6.38mm} + g_3 stu + g_4 (s^2 + t^2 + u^2)^2 + \cdots. 
+\end{aligned}
+\ee
+We can extract $g_{0}$ from the $O(s^{0})$ term in the expansion
+of the forward amplitude. Referring to the dual resonant form of the amplitude in Eq.~\eqref{eq:DR} and the residues in Eq.~\eqref{eq:Resfinal}, we observe that when $t=0$, we can perform the expansion in $s$ simply by expanding the propagators, from which
+we obtain
+\begin{equation}
+g_{0}=2\sum_{n=1}^{\infty}\frac{R(n,0)}{\mu(n)}.
+\end{equation}
+From the definition of the generalized hypergeometric functions, we immediately recognize
+\begin{equation}
+g_{0}=2\,_{4}F_{3}\left[\begin{smallmatrix}1,\lambda,\frac{1+\lambda}{2},\frac{1+\lambda}{2}\\
+1+\lambda,\frac{1+3\lambda}{2},\frac{1+3\lambda}{2}
+\end{smallmatrix};1\right].
+\end{equation}
+Similarly extracting the $O(s^{2})$ term in the propagator expansion
+of the forward amplitude in Eq.~\eqref{eq:DR}, we obtain $g_{2}$,
+\begin{equation}
+g_{2}=\sum_{n=1}^{\infty}\frac{R(n,0)}{\mu(n)^{3}}.
+\end{equation}
+Again from the definition of the generalized hypergeometric functions,
+we have
+\begin{equation}
+g_{2}=\,_{6}F_{5}\left[\begin{smallmatrix}1,\lambda,\lambda,\lambda,\frac{1+\lambda}{2},\frac{1+\lambda}{2}\\
+1+\lambda,1+\lambda,1+\lambda,\frac{1+3\lambda}{2},\frac{1+3\lambda}{2}
+\end{smallmatrix};1\right].
+\end{equation}
+We can analogously extract $g_{4}$ from the $O(s^{4})$ term in the
+forward amplitude in the dual resonant form of $M$,
+\begin{equation}
+g_{4}=\frac{1}{2}\sum_{n=1}^{\infty}\frac{R(n,0)}{\mu(n)^{5}}.
+\end{equation}
+Once more from the definition of the generalized hypergeometric functions,
+we immediately recognize
+\begin{equation}
+g_{4}=\frac{1}{2}\,_{8}F_{7}\left[\begin{smallmatrix}1,\lambda,\lambda,\lambda,\lambda,\lambda,\frac{1+\lambda}{2},\frac{1+\lambda}{2}\\
+1+\lambda,1+\lambda,1+\lambda,1+\lambda,1+\lambda,\frac{1+3\lambda}{2},\frac{1+3\lambda}{2}
+\end{smallmatrix};1\right].
+\end{equation}
+Extracting $g_{3}$ is more complicated. From the dual resonant form
+of the amplitude, we see that
+\begin{equation}
+\begin{aligned}
+g_{3}&=-\frac{1}{2}\lim_{s,t\rightarrow0}\partial_{t}\partial_{s}^{2}\left(M(s,t)-\frac{\rho^{2}}{stu}\right)\\&=\sum_{n=1}^{\infty}\frac{3}{\mu(n)^{4}}R(n,0)-\lim_{t\rightarrow0}\frac{{\rm d}}{{\rm d}t}\sum_{n=1}^{\infty}\frac{2}{\mu(n)^{3}}R(n,t).
+\end{aligned}
+\end{equation}
+That is,
+\begin{equation}
+\begin{aligned}
+g_{3}&= -2\lim_{t\rightarrow0}\frac{{\rm d}}{{\rm d}t}\sum_{n=0}^{\infty}\frac{(\lambda)_{n}^{3}}{(1+\lambda)_{n}^{3}\left(\frac{1+3\lambda}{2}\right)_{n}^{2}}\left(\tfrac{1+\lambda}{2}+\lambda t\right)_{n}^{2}\\&\qquad +3\sum_{n=0}^{\infty}\frac{(\lambda)_{n}^{4}\left(\frac{1+\lambda}{2}\right)_{n}^{2}}{(1+\lambda)_{n}^{4}\left(\frac{1+3\lambda}{2}\right)_{n}^{2}}.
+\end{aligned}
+\end{equation}
+Defining $\nu(t)=\lambda+2\lambda t$, we see that $\lim_{t\rightarrow0}\frac{{\rm d}}{{\rm d}t}=2\lim_{\nu\rightarrow\lambda}\frac{{\rm d}}{{\rm d}\log\nu}$,
+and so
+\begin{equation}
+\begin{aligned}
+g_{3}&=-4\left.\frac{{\rm d}}{{\rm d}\log\nu}\sum_{n=0}^{\infty}\frac{(\lambda)_{n}^{3}\left(\frac{1+\nu}{2}\right)_{n}^{2}}{(1+\lambda)_{n}^{3}\left(\frac{1+3\lambda}{2}\right)_{n}^{2}}\right|_{\nu=\lambda}\\&\qquad +3\sum_{n=0}^{\infty}\frac{(\lambda)_{n}^{4}\left(\frac{1+\lambda}{2}\right)_{n}^{2}}{(1+\lambda)_{n}^{4}\left(\frac{1+3\lambda}{2}\right)_{n}^{2}}.
+\end{aligned}
+\end{equation}
+From the definition of the generalized hypergeometric functions, we
+at last have
+\begin{equation}
+\begin{aligned}
+g_{3}&=\left.-4\frac{{\rm d}}{{\rm d}\log\nu}\,_{6}F_{5}\left[\begin{smallmatrix}1,\lambda,\lambda,\lambda,\frac{1+\nu}{2},\frac{1+\nu}{2}\\
+1+\lambda,1+\lambda,1+\lambda,\frac{1+3\lambda}{2},\frac{1+3\lambda}{2}
+\end{smallmatrix};1\right]\right|_{\nu=\lambda} \\&\qquad +3\,_{7}F_{6}\left[\begin{smallmatrix}1,\lambda,\lambda,\lambda,\lambda,\frac{1+\lambda}{2},\frac{1+\lambda}{2}\\
+1+\lambda,1+\lambda,1+\lambda,1+\lambda,\frac{1+3\lambda}{2},\frac{1+3\lambda}{2}
+\end{smallmatrix};1\right].
+\end{aligned}
+\end{equation}
+In summary, the Wilson coefficients are
+\be \hspace{-1mm}
+\begin{aligned}
+g_0 =& 2\,{}_4 F_3 \left[\begin{smallmatrix}1,\lambda,\frac{1+\lambda}{2},\frac{1+\lambda}{2} \\ 1+\lambda,\frac{1+3\lambda}{2},\frac{1+3\lambda}{2} \end{smallmatrix};1\right]\\
+g_2 =& \,{}_6 F_5 \left[\begin{smallmatrix}1,\lambda,\lambda,\lambda,\frac{1+\lambda}{2},\frac{1+\lambda}{2} \\ 1+\lambda,1+\lambda,1+\lambda,\frac{1+3\lambda}{2},\frac{1+3\lambda}{2} \end{smallmatrix};1\right] \\
+g_3 =& -4\left.\tfrac{{\rm d}}{{\rm d} \log \nu}{}_{6}F_{5}\left[\begin{smallmatrix}
+1,\lambda,\lambda,\lambda,\frac{1+\nu}{2},\frac{1+\nu}{2}\\
+1+\lambda,1+\lambda,1+\lambda,\frac{1+3\lambda}{2},\frac{1+3\lambda}{2}
+\end{smallmatrix};1\right]\right|_{\nu=\lambda} \\ & +3 \,{}_7 F_6 \left[\begin{smallmatrix}1,\lambda,\lambda,\lambda,\lambda,\frac{1+\lambda}{2},\frac{1+\lambda}{2} \\ 1+\lambda,1+\lambda,1+\lambda,1+\lambda,\frac{1+3\lambda}{2},\frac{1+3\lambda}{2} \end{smallmatrix};1\right]\\
+g_4 =& \frac{1}{2}\,{}_8 F_7 \left[\begin{smallmatrix}1,\lambda,\lambda,\lambda,\lambda,\lambda,\frac{1+\lambda}{2},\frac{1+\lambda}{2} \\ 1+\lambda,1+\lambda,1+\lambda,1+\lambda,1+\lambda,\frac{1+3\lambda}{2},\frac{1+3\lambda}{2} \end{smallmatrix};1\right].
+\end{aligned} 
+\ee
+
+The Regge limit of $M$ at large $s$ and fixed $t$ is
+\be
+M \sim s^{2J(s,t)} + \frac{1}{s^2}\left[-\frac{\rho^2}{t} + \frac{(3\lambda-1)^2}{4\lambda(1-\lambda+\lambda t)}\right]+\cdots,
+\label{eq:MRegge}
+\ee
+where $J(s,t) = \lambda(t-1)+\cdots$.
+The form of Eq.~\eqref{eq:MRegge} can be deduced semianalytically by computing the Regge limit at various choices of $t=\xi(k)$, where by construction the amplitude becomes a rational polynomial in $s$; the expression in Eq.~\eqref{eq:MRegge} can then be numerically verified to high precision for general values of $t$.
+When $t>\tfrac{\lambda-1}{\lambda}$, the amplitude is dominated by the $s^{2J(s,t)}$ term, while for $t<\tfrac{\lambda-1}{\lambda}$, $M\sim 1/s^2$, with 
+the spurious pole at $t=\tfrac{\lambda-1}{\lambda}$ indicating the transition.
+In the hard scattering limit, i.e., $|s|,|t|\rightarrow\infty$ with $t/s$ fixed,
+\be
+M  \sim e^{2\lambda B(s,t)} + \frac{1}{stu}\left[\rho^2-\left(\frac{3\lambda-1}{2\lambda}\right)^2\right]+\cdots,\label{eq:Mhard}
+\ee
+where $B(s,t) = -s\log s-t\log t-u\log u+\cdots$, and where the second or first term in Eq.~\eqref{eq:Mhard} dominates when the scattering angle defined by $\cos\theta=1+\tfrac{2t}{s}$ is physical---i.e., $\cos\theta \in [-1,1]$---or unphysical, respectively. 
+As for the Regge limit, we found the hard scattering limit in Eq.~\eqref{eq:Mhard} semianalytically, explicitly computing the hard scattering limit using various rational values of $\lambda$ and $t/s$ at which the hypergeometric function simplifies, deducing the pattern, and then numerically verifying Eq.~\eqref{eq:Mhard} for general $t/s$ and $\lambda$.
+
+To describe graviton scattering, we  dress $M$ with an additional factor of ${\cal R}^4$ that accounts for the external polarizations~\footnote{The graviton amplitude in general relativity is $8\pi G\,{\cal R}^4/stu$, where 
+the expression for ${\cal R}^4$  
+can be found in, e.g., Ref.~\cite{Arkani-Hamed:2022gsa}.}.  For generic $\rho$ and $\lambda$, the Regge limit of $M$ defined in Eq.~\eqref{eq:MRegge} scales as $s^2$  for $t<\tfrac{\lambda-1}{\lambda}$.   This saturates the causality bounds on gravitational Regge behavior~\cite{Arkani-Hamed:2020blm,CEMZ,Haring:2022cyf} and scales no better than graviton scattering in general relativity.  Hence, these variations of VS are not bona fide ultraviolet completions of gravity, though for the special choice of $\rho=\tfrac{3\lambda-1}{2\lambda}$ the hard scattering limit is improved over pure general relativity, scaling as $s^0$ rather than $s^1$.
+
+As another consistency check, let us study our amplitudes in the soft limit in which the momentum $q$ of a single external leg is taken to zero.  Since ${\cal R}^4 \sim O(q^2)$, the leading $1/stu \sim 1/q^3$ term in $M$ correctly yields the leading graviton soft theorem~\cite{Weinberg:1965nx,Weinberg:1964ew}.
+Meanwhile, there is no term at $O(1/q^2)$ in $M$, so the subleading graviton soft theorem holds as well, as required by unitarity, locality, and CPT invariance~\cite{Elvang:2016qvq}.  While the subsubleading graviton soft theorem is not universal, we find that the $O(1/q)$ term of $M$ is also zero, so this behavior is unchanged from general relativitiy.
+
+Of course, these amplitudes can also be interpreted as describing the scattering of indistinguishable scalars, independent of gravity.  In this case there are no polarization-dependent prefactors, but we should fix $\rho\,{=}\,0$ so that there are no nonlocal poles.  The resulting scalar amplitudes appear to be perfectly sensible, in line with the kinds of amplitudes constrained in Ref.~\cite{Caron-Huot:2020cmc}.
+In this case, the $O(1/s^2)$ behavior of the amplitude in the Regge limit is an improvement over the behavior of massive scalar exchange, which is remarkable given the presence of an infinite tower of massive spinning states. 
+
+
+\medskip
+
+\mysubsec{Positivity}As a necessary condition for unitarity, in particular the absence of ghosts, we must be able to expand the residues in partial waves, $R(n,t) = \sum_{\ell=0}^{2n-2} a_{n,\ell} G_\ell^{(D)}(\cos\theta)$,
+with all nonnegative coefficients $a_{n,\ell}$, where the $G_\ell^{(D)}$ are Gegenbauer polynomials describing spherical harmonics in $D$ spacetime dimensions.
+For the residues in Eq.~\eqref{eq:Resfinal}, with the help of identities in Ref.~\cite{Cheung:2022mkw}, we can compute the partial wave coefficients~\footnote{We find the partial wave coefficients for $R(n,t)$, describing the amplitude $M$, to be given by\vspace{-0.5mm}
+\begin{equation*}\hspace{7.5mm}
+\begin{aligned}
+a_{n,\ell}&=\tfrac{\left(1+\frac{2\ell}{D-3}\right)\Gamma\left(\frac{D-1}{2}\right)}{\left(\frac{1+3\lambda}{2}\right)_{n-1}^{2}}\SigmaScaled_{i=0}^{n-1}\SigmaScaled_{j=\ell}^{2n-2-i}\SigmaScaled_{k=0}^{\lfloor(j-\ell)/2\rfloor}a_{n,\ell}^{i,j,k}\\
+a_{n,\ell}^{i,j,k} &=
+\tfrac{(-1)^{i}(n-i)_i^2 S_{1}(2n-2-i,j)}{i!k!(j-\ell-2k)!}\tfrac{j!(2-n)^{j-\ell-2k}(n+\lambda-1)^{\ell+2k}}{2^{j+\ell+2k}\Gamma\left(\frac{D-1}{2}+\ell+k\right)},
+\end{aligned}
+\end{equation*}
+where $S_1$ are unsigned Stirling numbers of the first kind. For $n\,{=}\,2$, $(2-n)^{j-\ell-2k}$ should be replaced with $\delta_{2k+\ell,2}$.}.
+As for VS, $a_{n,\ell} = 0$ for $\ell$ odd.
+In $D=4$ dimensions, we find positivity for all $\lambda \geq 0$.
+When $D\geq 9$, positivity bounds $\lambda$ from below, as in Fig.~\ref{fig:positivity}.
+
+
+\bigskip
+
+\mysec{Extremal Limits}In addition to representing a generalized family of amplitudes containing the closed string, Eq.~\eqref{eq:M} exhibits extraordinary behavior in extreme parameter limits.
+In particular, when $\lambda\rightarrow 0$ the higher-spin states decouple, leaving us with gravity plus massive scalar exchange,
+\be
+M(s,t)\stackrel{\lambda\rightarrow 0}{\longrightarrow}\frac{\rho^2}{stu}+\frac{1}{1-s}+\frac{1}{1-t}+\frac{1}{1-u}\label{eq:scalar}.
+\ee
+While Eq.~\eqref{eq:scalar} is clearly not dual resonant on its own, since it does not vanish in the Regge limit, $M$ is still dual resonant for any $\lambda>0$; this is possible because the higher-spin poles that ensure dual resonance are pushed parametrically into the ultraviolet when $\lambda\rightarrow 0$.
+
+For $\lambda\rightarrow\infty$, the amplitudes takes the striking form, 
+\be
+M(s,t)\stackrel{\lambda\rightarrow\infty}{\longrightarrow}  \frac{\rho^2}{stu} + \frac{9}{4(1-s)(1-t)(1-u)}.\label{eq:stupole}
+\ee
+Here, the entire tower of string excitations has collapsed to a single resonance at $\mu=1$, whose residue is nonlocal.
+\begin{figure*}
+\begin{minipage}[t]{0.29\textwidth}
+\includegraphics[width=\textwidth]{positivityfinal.pdf}
+\vspace{-7mm}
+\caption{Values of the parameter $\lambda$ and spacetime dimension $D$ consistent with positivity, with nonnegativity of partial waves verified  through level $n\,{=}\,30$.
+Orange: $M$ in Eq.~\eqref{eq:M} and $A$ in Eq.~\eqref{eq:A} are both positive.
+Red: additional region where $M$ alone is positive.}\label{fig:positivity}
+\end{minipage}%
+\hfill
+\begin{minipage}[t]{0.67\textwidth}
+\includegraphics[width=\textwidth]{EFTfigure.pdf}
+\vspace{-7mm}
+\caption{Extremal EFT couplings (black dots) are generated  by the $stu$-pole amplitude, with scalar partial waves subtracted, and by the scalar exchange amplitude.
+The convex hull (blue) of these extremal amplitudes is generated by rescaling the mass. 
+The full space of EFT couplings consistent with unitarity~\cite{Caron-Huot:2020cmc} extends to the additional green region.
+Both extremal corners are generated by our amplitude $M$ in Eq.~\eqref{eq:M}, for $\lambda\,{\rightarrow}\,\infty$ in Eq.~\eqref{eq:stupole}, with $\ell\,{=}\,0$ states removed, and $\lambda\,{\rightarrow}\,0$ in Eq.~\eqref{eq:scalar}, respectively.
+At arbitrary $\lambda$, subtracting scalar partial waves from $M$ generates the red curve for different parameter values, exiting the blue region into the green sliver. 
+}\label{fig:EFT}
+\end{minipage}
+\end{figure*}
+
+These limits are remarkable, as they constitute the kinks in the parameter space of allowed EFT couplings determined in Ref.~\cite{Caron-Huot:2020cmc}. In the case of Eq.~\eqref{eq:stupole}---the so-called ``$stu$-pole'' amplitude---the scalar partial waves must be subtracted to realize the kink~\cite{Caron-Huot:2020cmc}. In particular, in the scalar-subtracted case, the $\lambda$ parameter interpolates between the ``higher-spin'' kink and the origin as $\lambda$ varies from $\infty$ to $0$, as shown in Fig.~\ref{fig:EFT}.  Even more notably, the trajectory in coefficient space exits the region analytically ruled in by the $stu$-pole and scalar exchange theories alone.  Perhaps an approach akin to the $\lambda$ deformation studied here could produce the boundary found with semidefinite programming, which has thus far eluded analytic understanding in the literature.
+
+
+The ${}_5 F_4$ hypergeometric function in $M$ is performing a nontrivial mathematical miracle here: dropping the ${}_5 F_4$ function in Eq.~\eqref{eq:M} by setting it to unity---in effect, considering the VS amplitude with shifted and rescaled gamma function arguments---leads to an ill-defined $\lambda\rightarrow\infty$ limit.
+The delicate structure of $M$, a consequence of level truncation, appears key to recovering Eq.~\eqref{eq:stupole}.
+
+
+\bigskip
+
+\mysec{Planar Analogue}Let us try to construct a planar version of our amplitude in Eq.~\eqref{eq:M}.
+That is, we might ask: does there exist a deformation of the Veneziano amplitude, rather than VS, with the spectrum given in Eq.~\eqref{eq:sols}?
+Motivated by string theory and the double copy, let us posit polynomial residues $\hat R(n,t)$ of degree $n-1$ for the planar amplitude, given by the square root of that of our gravity amplitude in Eq.~\eqref{eq:Resfinal}, so that $\hat R(0,t) = \rho/t$ and
+\be
+\hat R(n,t) = \frac{\left(\frac{1+\lambda}{2}+\lambda t\right)_{n-1}}{\left(\frac{1+3\lambda}{2}\right)_{n-1}} = \sqrt{R(n,t)}.\label{eq:resplanar}
+\ee
+
+\medskip
+\mysubsec{Amplitudes and Extremal Limits}Starting with the dual resonant sum,
+\be 
+A(s,t) = \sum_{n=0}^\infty \frac{\hat R(n,t)}{\mu(n) - s} 
+\ee
+we find via hypergeometric identities that the amplitude can be expressed in manifestly crossing symmetric form,
+\be 
+\hspace{-2mm}\begin{aligned}
+&A(s,t) =-\frac{\rho}{st}\\&+\frac{\lambda\Gamma(\lambda-\lambda s)\Gamma(\lambda -\lambda t)}{\Gamma(2\lambda -\lambda s-\lambda t)}\,_{3}F_{2}\left[\begin{smallmatrix}
+\lambda(1{-}s),\lambda(1{-}t),\frac{3\lambda{-}1}{2}\\
+\lambda(2{-}s{-}t),\frac{3\lambda{+}1}{2}
+\end{smallmatrix};1\right].\label{eq:A}
+\end{aligned}\hspace{-2mm}
+\ee
+Remarkably---and unlike the deformation of VS we found in Eq.~\eqref{eq:M}---we recognize this object.
+It is a variation on the hypergeometric amplitude discovered in Ref.~\cite{Cheung:2023adk}, with the Mandelstam variables shifted by $1$ and then rescaled by $\lambda$, the massless pole added back in, and the hypergeometric $r$ parameter set to $\tfrac{3\lambda-1}{2}$.
+Like $M$ in Eq.~\eqref{eq:M}, $A$ reduces to either scalar exchange or an infinite tower of spins in extreme limits of~$\lambda$,
+\eq{
+A &\stackrel{\lambda\rightarrow 0}{\longrightarrow} -\frac{\rho}{st} + \frac{1}{1-s} + \frac{1}{1-t}\\
+A&\stackrel{\lambda\rightarrow\infty}{\longrightarrow} -\frac{\rho}{st} + \frac{3}{2(1-s)(1-t)},
+}{eq:planarscalarpole}
+while for $\lambda=\rho=1$, we obtain the superstring version of the Veneziano amplitude,
+\be
+A\stackrel{\lambda=\rho=1}{\longrightarrow}  -\frac{\Gamma(-s)\Gamma(-t)}{\Gamma(1-s-t)}.\label{eq:V}
+\ee
+
+\medskip
+
+\mysubsec{Positivity and Kinematic Limits}At low energies, $A$ has the EFT expansion,
+\be
+A = -\frac{\rho}{st} + {}_3 F_2 \left[\begin{smallmatrix}1,\lambda,\frac{1+\lambda}{2}\\ 1+\lambda,\frac{1+3\lambda}{2} \end{smallmatrix};1\right] + \cdots.
+\ee
+In superstring theory, the Veneziano amplitude in Eq.~\eqref{eq:V} is dressed with a kinematic prefactor ${\cal F}^4$ containing polarization data.
+Taking one leg soft, ${\cal F}^4 \sim O(q)$, while $A$ is dominated by $1/st \sim 1/q^2$, so the leading gluon soft theorem is unchanged from Yang-Mills theory~\cite{Weinberg:1965nx,Weinberg:1964ew}.
+The $O(1/q)$ part of $A$ is zero, so the subleading soft theorem---which in any case is not universal~\cite{Elvang:2016qvq}---is also unchanged.  The  first deviation in the soft behavior appears at $O(q^0)$ in $A$, which is subsubleading in the soft limit.
+
+At high energies, $A(s,t)$ behaves like 
+\be 
+\begin{aligned}
+A_{\rm Regge} &\sim s^{J(s,t)} + \frac{1}{s}\left[-\frac{\rho}{t} + \frac{3\lambda-1}{2(1-\lambda+\lambda t)}\right]+\cdots \\
+A_{\rm hard} &\sim e^{\lambda B(s,t)} + \frac{1}{st}\left(-\rho+\frac{3\lambda-1}{2\lambda}\right)+\cdots
+\end{aligned}
+\ee
+where $J(s,t)$ and $B(s,t)$ are as in Eqs.~\eqref{eq:MRegge} and \eqref{eq:Mhard}.
+As in Eq.~\eqref{eq:Msatellite}, we can write $A$ as an infinite satellite sum over Veneziano amplitudes with rescaled momenta,
+\be
+A = -\frac{\rho}{st} {+} \sum_{k=0}^\infty \frac{\lambda(3\lambda{-}1)\Gamma(k{+}\lambda {-}\lambda s)\Gamma(k{+}\lambda {-} \lambda t)}{(3\lambda{-}1{+}2k)k!\Gamma(k{+}2\lambda{-}\lambda s{-}\lambda t)}.
+\ee
+Expanding the residue $\hat R(n,t)$ in partial waves as $\sum_{\ell=0}^{n-1} \hat a_{n,\ell} G_\ell^{(D)}(\cos\theta)$~\footnote{We find the partial wave coefficients for $\hat R(n,t)$, describing the amplitude $A$, to be given by\vspace{-0.5mm}
+\begin{equation*}\hspace{7.5mm}
+\begin{aligned}
+\hat a_{n,\ell}  &=\tfrac{\left(1+\frac{2\ell}{D-3}\right)\Gamma\left(\frac{D-1}{2}\right)}{\left(\frac{1+3\lambda}{2}\right)_{n-1}}\SigmaScaled_{j=\ell}^{n-1}\SigmaScaled_{k=0}^{\lfloor(j-\ell)/2\rfloor} \hat a_{n,\ell}^{j,k} \\
+\hat a_{n,\ell}^{j,k}&=\tfrac{S_{1}(n-1,j)}{k!(j-\ell-2k)!}\tfrac{j!(2-n)^{j-\ell-2k}(n+\lambda -1)^{\ell+2k}}{2^{j+\ell+2k}\Gamma\left(\frac{D-1}{2}+\ell+k\right)}.
+\end{aligned}\vspace{-1.5mm}
+\end{equation*}
+For $n=2$, $(2-n)^{j-\ell-2k}$ should be replaced with $\delta_{\ell,1}$.},
+we find positivity in $D\,{=}\,4$ dimensions for all $\lambda \geq 0$. When $D\geq 5$, there is a minimum value of $\lambda$ for which $\hat a_{n,\ell} \geq 0$; see Fig.~\ref{fig:positivity}.
+
+Finally it is worth remarking that as required by Eq.~\eqref{eq:planarscalarpole}, the crossing symmetric sum $A(s,t)+A(t,u)+A(u,s)$ has the aforementioned extremal EFTs as its extreme limits in $\lambda$. Indeed, expanding at low energies, we obtain a curve that enters the green region of EFT coupling space in Fig.~\ref{fig:EFT}, very close to but distinct from that of the VS deformation $M$ for different values of $\lambda$. 
+
+\medskip
+
+\mysec{Discussion}In this paper, we have applied level truncation to the closed string.
+In Ref.~\cite{Cheung:2024uhn}, we showed that the Veneziano amplitude of the open string can be uniquely bootstrapped---including its spectrum---by demanding level truncation and {\it superpolynomial softness}~\cite{Haring:2023zwu}, the requirement that for any positive integer $k$ there exists some range of $t$ for which the amplitude falls off faster than $s^{-k}$ in the Regge limit.
+In the present paper, we bootstrapped the unique two-parameter family of permutation invariant, dual resonant amplitudes obeying level truncation with double zeros as in Eq.~\eqref{eq:Ransatz}, with the result given in Eq.~\eqref{eq:M}.  As before, the spectrum is an output of the calculation.
+From Eq.~\eqref{eq:MRegge}, we see that the only choice of parameters for which superpolynomial softness holds for a range of $t$ is $\lambda=\rho=1$.
+That is, the unique amplitude obeying level truncation of $M$ and $\partial_t M$, along with superpolynomial softness, is the VS amplitude.
+This is the first analytic bootstrap construction that uniquely produces the graviton scattering amplitude of string theory from physical constraints~\footnote{Analytic bootstraps have appeared that assume a product ansatz.  However, this is not a physical property of scattering, but rather just the form of the function.  In particular, a physical measurement cannot determine whether an amplitude is expressible in product form.}.
+
+The fact that the amplitude $M$ in Eq.~\eqref{eq:M} reproduces the extremal EFT amplitudes of Ref.~\cite{Caron-Huot:2020cmc} for extreme values of $\lambda$ makes it a compelling object for future study.
+Further, the amplitude $A$ in Eq.~\eqref{eq:A} may also represent an extremization from an EFT perspective, even at finite $\lambda$.
+In recent work~\cite{Berman:2024wyt}, a string-inspired bootstrap for the EFT coefficients of planar amplitudes was investigated, and it was found that a spectrum precisely of the form in Eq.~\eqref{eq:sols}---with massless external states and a linear spectrum with arbitrary slope---numerically extremizes the coefficients, which was conjectured to correspond to some unknown ``corner theory'' amplitude.
+We also note that the the planar versions of the extremal amplitudes, which our $A$ produces for extreme $\lambda$ in Eq.~\eqref{eq:planarscalarpole}, occupy kinks in the allowed EFT parameter space~\cite{Haring:2023zwu}.
+We leave an analysis of the relations between our amplitudes and positivity to future work.
+Other compelling avenues for further investigation include generalizing our results to higher-point scattering and investigating amplitudes with modified versions of level truncation such as those in Ref.~\cite{Bjerrum-Bohr:2024wyw}. 
+The question of the physical justification for level truncation itself, which has proven so powerful in uniquely bootstrapping the string, remains open.
+
+\bigskip
+\vspace{-1mm}
+
+\noindent {\it Acknowledgments:} 
+We thank Andrea Guerrieri for useful discussions. 
+ C.C. and A.H. are supported by the Department of Energy (Grant No.~DE-SC0011632) and by the Walter Burke Institute for Theoretical Physics.
+G.N.R. is supported by the James Arthur Postdoctoral Fellowship at New York University.
+
+\bibliographystyle{utphys-modified}
+\bibliography{VS}
+
+\end{document}

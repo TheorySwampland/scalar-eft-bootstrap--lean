@@ -1,0 +1,8 @@
+/output/.lake/
+/draft/.cache/
+*.olean
+*.olean.*
+*.ilean
+*.ir
+*.pyc
+__pycache__/

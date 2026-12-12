@@ -1,0 +1,24 @@
+name = "scalar_hull"
+version = "0.1.0"
+defaultTargets = ["ScalarHull"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "31ce06eaadf4a200c0e1407c5f10953cf606b8f8"
+
+[[lean_lib]]
+name = "ResearchAtlas"
+globs = ["ResearchAtlas.+"]
+leanOptions.autoImplicit = false
+leanOptions.relaxedAutoImplicit = false
+
+[[lean_lib]]
+name = "TauCeti"
+globs = ["TauCeti.+"]
+
+[[lean_lib]]
+name = "ScalarHull"
+globs = ["ScalarHull.+"]
+leanOptions.autoImplicit = false
+leanOptions.relaxedAutoImplicit = false

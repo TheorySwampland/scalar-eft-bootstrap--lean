@@ -1,0 +1,17 @@
+# 102. Scalar EFT moment-hull exhaustion
+
+[Source](source/entry.md) · [Lean](../../lean/ResearchAtlas/Atlas0102ScalarEftMomentConvexHull/Challenge.lean) · [Review](review.toml)
+
+Both Lean challenges use the same predicate for the admitted scalar EFT moment conjecture. Its negation is recorded separately because a later manuscript proposes a two-mass counterexample to exhaustion. [Atlas entry](source/entry.md) · [Formulation record, (F1)–(F7)](source/scalar-eft-convex-hull-refinement-2026-10-22.md) · [Proposed disproof](https://github.com/ACACIA0047/scalar-eft-bootstrap/blob/79d253f57801382f00cafb432f64fbcdd1f82468/research/scalar-eft-moment-convex-hull/output/result.md)
+
+## Main
+
+* Claim: For every real second mass-squared threshold $\mu>1$, the supremum $\beta_\mu$ of the feasible weight of the isolated unit-mass-squared spin-two atom is positive. In the product space of all real coefficients $g_{m,n}$ with $2m+3n\ge2$, the closure of the raw feasible coefficient vectors equals the closed convex hull of all $S_\lambda e$, for $\mu>1$, $1\le\lambda<\infty$ and $e\in E_\mu$. The set $E_\mu$ is the slice at weight $\beta_\mu$ of the joint closure of feasible marked pairs $(g,b)$. A scaling multiplies coordinate $(m,n)$ by $\lambda^{2-(2m+3n)}$.
+* Reading order: [Challenge.lean](../../lean/ResearchAtlas/Atlas0102ScalarEftMomentConvexHull/Challenge.lean) · [Definition.lean](../../lean/ResearchAtlas/Atlas0102ScalarEftMomentConvexHull/Definition.lean). Open `MomentHullConjecture`, then `Feasible`. The same probability measure must integrate every signed kernel absolutely for $k\ge2$, $0\le q\le k-2$, and each integral must equal the coefficient of $s^{k-q}u^q$ in the full homogeneous crossing polynomial. Check `crossingCoefficient`, `legendreCoefficient`, `angularKernel` and `moment` against (F1)–(F3). Next compare `coefficientBody`, `thresholdSet`, `optimalWeight`, `limitingMaximizers` and `scaleMass` with (F4)–(F7). The remainder gives zero mass below $\mu$. The supremum is taken on raw pairs, the optimal slice after joint closure, and the final closure after finite convex combinations.
+* Deviation: The coefficient of $u^q$ is extracted after setting $s=1$ because every term of the selected polynomial is homogeneous of degree $k$. A single Borel measure on $\mathbb N\times[1,\infty)$ represents the family of measures indexed by $j=2(i+1)$. Restriction to each discrete spin gives the original family, and integrability on their disjoint union is precisely the summed absolute-integrability requirement.
+
+## Refutation
+
+* Claim: The conjunction in (CH-M-rem) is false. The proposed disproof supplies a raw feasible coefficient vector with mass-squared support $\{1,100\}$ and separates it from the closed hull of all scaled limiting maximizers. Its claimed failure is in exhaustion.
+* Reading order: [Challenge.lean](../../lean/ResearchAtlas/Atlas0102ScalarEftMomentConvexHull/Refutation/Challenge.lean) · [Definition.lean](../../lean/ResearchAtlas/Atlas0102ScalarEftMomentConvexHull/Definition.lean). The challenge negates the same `MomentHullConjecture` used by Main. The report gives the two-mass measure and argues exclusion even after coefficientwise closure. [Proposed disproof](https://github.com/ACACIA0047/scalar-eft-bootstrap/blob/79d253f57801382f00cafb432f64fbcdd1f82468/research/scalar-eft-moment-convex-hull/output/result.md)
+* Deviation: The Atlas lists failure of either clause as a refutation. The Lean negation allows both routes. The specific two-mass representation belongs to the proposed argument.

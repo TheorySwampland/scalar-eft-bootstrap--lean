@@ -1,0 +1,148 @@
+\begin{figure}
+\centering
+
+\begin{tikzpicture}
+    \clip (-5,-1) rectangle (5,3);
+
+    \draw[fill=gray!20, color=gray!20]
+         (-5.0,-1.0) --
+         ( 5.0,-1.0) --
+         ( 5.0, 3.0) --
+         (-5.0, 3.0) -- cycle;
+    
+    \coordinate (m0) at ( 0.0, 0.0);
+    \coordinate (m1) at ( 1.4, 0.0);
+    \coordinate (mn) at ( 2.7, 0.0);
+    \coordinate (mL) at ( 4.0, 0.0);
+
+    \coordinate (u)  at (-0.6, 0.0);
+    \coordinate (u0) at ($-1*(u)-(m0)$);
+
+    \node at ( 4.5, 0.5) {$\scriptstyle\Re(s)$};
+    \node at (-0.6, 2.6) {$\scriptstyle\Im(s)$};
+
+    \coordinate (xr) at ( 0.3, 0.0);
+    \coordinate (yr) at ( 0.0, 0.2);
+    
+    \draw     (-5.0, 0.0)   -- ($(m1)+(xr)$);
+    \draw     ($(mn)-(xr)$) -- ($(mn)+(xr)$);
+    \draw[->] ($(mL)-(xr)$) -- ( 5.0, 0.0);
+    
+    \draw[->] ( 0.0, 0.0)   -- ( 0.0, 3.0);
+
+    \draw (m0) -- ($(m0)-(yr)$);
+    \draw (m1) -- ($(m1)-(yr)$);
+    \draw (mn) -- ($(mn)-(yr)$);
+    \draw (mL) -- ($(mL)-(yr)$);
+    \draw (u0) -- ($(u0)-(yr)$);
+    
+    \node at ($(m0)-2.5*(yr)$) {$\scriptstyle 0 \mathstrut$};
+    \node at ($(m1)-2.5*(yr)$) {$\scriptstyle ^{\phantom{2}} m_1^2$};
+    \node at ($(mn)-2.5*(yr)$) {$\scriptstyle ^{\phantom{2}} m_n^2$};
+    \node at ($(mL)-2.5*(yr)$) {$\scriptstyle ^{\phantom{2}} \Lambda_{\phantom{n}}^2$};
+
+    \node at ($(u0)-2.5*(yr)$) {$\scriptstyle -u \phantom{-}$};
+
+    \node at ($0.5*(mn)+0.5*(m1)$) {$\cdots$};
+    \node at ($0.5*(mL)+0.5*(mn)$) {$\cdots$};
+
+    \filldraw[color=red] (m0) circle (2pt);
+    \filldraw[color=red] (m1) circle (2pt);
+    \filldraw[color=red] (mn) circle (2pt);
+    \filldraw[color=red] (mL) circle (1pt);
+
+    \draw[color=red, very thick, decorate,
+          decoration={zigzag, amplitude=2pt, segment length=5pt}]
+        (mL) -- ( 4.95, 0.0);   
+
+    \node[fill=white] at (3.8,2.5) {$A^{(su)}(s,u)$};
+    
+\end{tikzpicture}
+\\ \medskip
+\begin{tikzpicture}
+    \clip (-5,-1) rectangle (5,3);
+
+    \draw[fill=gray!20, color=gray!20]
+         (-5.0,-1.0) --
+         ( 5.0,-1.0) --
+         ( 5.0, 3.0) --
+         (-5.0, 3.0) -- cycle;
+    
+    \coordinate (m0) at ( 0.0, 0.0);
+    \coordinate (m1) at ( 1.4, 0.0);
+    \coordinate (mn) at ( 2.7, 0.0);
+    \coordinate (mL) at ( 4.0, 0.0);
+
+    \coordinate (u)  at (-0.6, 0.0);
+
+    \coordinate (u0) at ($-1*(u)-(m0)$);
+    \coordinate (u1) at ($-1*(u)-(m1)$);
+    \coordinate (un) at ($-1*(u)-(mn)$);
+    \coordinate (uL) at ($-1*(u)-(mL)$);
+
+    \node at ( 4.5, 0.5) {$\scriptstyle\Re(s)$};
+    \node at (-0.6, 2.6) {$\scriptstyle\Im(s)$};
+
+    \coordinate (xr) at ( 0.3, 0.0);
+    \coordinate (yr) at ( 0.0, 0.2);
+    
+    \draw     (-5.0, 0.0)   -- ($(uL)+(xr)$);
+    \draw     ($(un)-(xr)$) -- ($(un)+(xr)$);
+    \draw     ($(u1)-(xr)$) -- ($(m1)+(xr)$);
+    \draw     ($(mn)-(xr)$) -- ($(mn)+(xr)$);
+    \draw[->] ($(mL)-(xr)$) -- ( 5.0, 0.0);
+    
+    \draw[->] ( 0.0, 0.0)   -- ( 0.0, 3.0);
+
+    \draw (m0) -- ($(m0)-(yr)$);
+    \draw (m1) -- ($(m1)-(yr)$);
+    \draw (mn) -- ($(mn)-(yr)$);
+    \draw (mL) -- ($(mL)-(yr)$);
+
+    \draw (u0) -- ($(u0)-(yr)$);
+    \draw (u1) -- ($(u1)-(yr)$);
+    \draw (un) -- ($(un)-(yr)$);
+    \draw (uL) -- ($(uL)-(yr)$);
+    
+    \node at ($(m0)-2.5*(yr)$) {$\scriptstyle 0 \mathstrut$};
+    \node at ($(m1)-2.5*(yr)$) {$\scriptstyle ^{\phantom{2}} m_1^2$};
+    \node at ($(mn)-2.5*(yr)$) {$\scriptstyle ^{\phantom{2}} m_n^2$};
+    \node at ($(mL)-2.5*(yr)$) {$\scriptstyle ^{\phantom{2}} \Lambda_{\phantom{n}}^2$};
+
+    \node at ($(u0)-2.5*(yr)$) {$\scriptstyle -u \phantom{-}$};
+    \node at ($(u1)-2.5*(yr)$) {$\scriptstyle -u-m_1^2 \,\,$};
+    \node at ($(un)-2.5*(yr)$) {$\scriptstyle -u-m_n^2 \,\,$};
+    \node at ($(uL)-2.5*(yr)$) {$\scriptstyle -u-\Lambda_{\phantom{n}}^2 \,\,$};
+
+    \node at ($0.5*(mn)+0.5*(m1)$) {$\cdots$};
+    \node at ($0.5*(mL)+0.5*(mn)$) {$\cdots$};
+
+    \node at ($0.5*(un)+0.5*(u1)$) {$\cdots$};
+    \node at ($0.5*(uL)+0.5*(un)$) {$\cdots$};
+
+    \filldraw[color=red] (m0) circle (2pt);
+    \filldraw[color=red] (m1) circle (2pt);
+    \filldraw[color=red] (mn) circle (2pt);
+    \filldraw[color=red] (mL) circle (1pt);
+
+    \filldraw[color=red] (u0) circle (2pt);
+    \filldraw[color=red] (u1) circle (2pt);
+    \filldraw[color=red] (un) circle (2pt);
+    \filldraw[color=red] (uL) circle (1pt);
+
+    \draw[color=red, very thick, decorate,
+          decoration={zigzag, amplitude=2pt, segment length=5pt}]
+        (mL) -- ( 4.95, 0.0);   
+        
+    \draw[color=red, very thick, decorate,
+          decoration={zigzag, amplitude=2pt, segment length=5pt}]
+        (uL) -- (-5.0, 0.0);   
+
+    \node[fill=white] at (3.8,2.5) {$A^{(stu)}(s,u)$};
+    
+\end{tikzpicture}
+
+\caption{The analytic structure of the amplitudes $A^{(su)}(s,u)$ and $A^{(stu)}(s,u)$ for complex $s$ and fixed $u < 0$ (assuming weak coupling analyticity). Isolated red dots indicate simple poles in $s$, and the red zig-zag lines indicate poles or branch cuts.}
+\label{fig:analyticity}
+
+\end{figure}

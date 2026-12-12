@@ -1,0 +1,14 @@
+formalization = { value = "Drafted" }
+
+[[statement]]
+name = "Main"
+declaration = "scalar_moment_hull_exhaustion"
+literature = { value = "Proposed refutation", note = "The Atlas marked the exact moment assertion uncertain. A later research report proposes an explicit two-mass counterexample to exhaustion.", ref = ["https://github.com/yuriever/theoretical-physics-research-atlas/blob/c239c9dc470205da00724fa3d3b5600855714993/research/problems/102-scalar-eft-moment-convex-hull.md", "https://github.com/ACACIA0047/scalar-eft-bootstrap/blob/79d253f57801382f00cafb432f64fbcdd1f82468/research/scalar-eft-moment-convex-hull/output/result.md"], date = 2026-11-26 }
+lean_proof = { value = "None", note = "No Lean proof of the affirmative moment assertion was identified." }
+
+[[statement]]
+name = "Refutation"
+declaration = "not_scalar_moment_hull_exhaustion"
+origin = { value = "Source", note = "The Atlas well-posedness audit gives the two counterexample routes to (CH-M-rem)." }
+literature = { value = "Proposed proof", note = "The research report claims failure of the hull equality while retaining positive optimal weight at each finite threshold. Its argument awaits independent mathematical review.", ref = ["https://github.com/ACACIA0047/scalar-eft-bootstrap/blob/79d253f57801382f00cafb432f64fbcdd1f82468/research/scalar-eft-moment-convex-hull/output/result.md"], date = 2026-11-26 }
+lean_proof = { value = "None", note = "The proposed refutation is a mathematical write-up with a rational-arithmetic certificate." }

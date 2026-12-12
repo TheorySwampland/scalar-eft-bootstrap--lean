@@ -1,6 +1,6 @@
 # 当前状态
 
-目标为 [ENTRY.md](../ENTRY.md) 的精确否证。当前没有整题核验结论。
+目标为 [ENTRY.md](../ENTRY.md) 的精确否证。完整否证已通过合并文件检查。分文件交付、独立正权和 Comparator 的实际状态见末节。
 
 ## 2026-12-12 UTC
 
@@ -30,3 +30,12 @@
 
 * [project.py](project.py) 核对输入、9 个 Lake 提交、许可与导入范围。[replay.py](replay.py) 已从独立源码副本启动锁版增量构建准备，每次取得分析队列后只增加至多两个项目模块。原始 Lean 检查和独立重建进同一单元锁。已协同错峰。
 * 主干目录为 [output](../output/README.md)。[Guide](../output/Guide.md) 列出与原稿的对应及替代步骤。正式入口 [Solution](../output/Solution.lean) 和 [Supplement](../output/Supplement.lean) 的声明已写，尚待整链编译。不要将手稿、待编文件或中间审计当作整题结果。
+
+
+## 合并文件核验
+
+03:50 UTC。在已编依赖上合并 Exposure、Compact、Scale、Hull、Feasibility、Rational、Witness、Tower 和 Solution 的声明进行一次校验。[实际输出](audit/combined.txt)显示原题否证与三条关键引理只依赖标准三公理。这个校验覆盖了主证明的全部逻辑，尚未检查最终分文件的导入和附加正权分支。当前项目主路径新增 25 模块 3,451 行，另有正权等 22 模块 2,581 行，不含上游、原始输入或审计文件。
+
+03:51 UTC 按 Owner 降优先指令停止未启动的旧排队项。已结束的独立重建仅包括锁定 Definition 和 Core，[记录](audit/rebuild.log)中的 5,391 个 Lake 作业包含共享缓存命中。其余重放暂停。后续只做交付所需的少量缺失模块和验收，每条实际命令使用共用的 ising.lock、nice 12 和单线程，保留单元内唯一队列。阶段计时均含排队，账号用量不归算本项。
+
+正式分文件检查从 [check.py](check.py) 和 [accept.py](accept.py) 接续。后者分开运行审计、导出和原版 Comparator。导出仅取现有增量环境的 Solution，在独立源副本上由 Comparator 自行编译并导出原始 Challenge。macOS 上显式关闭沙箱。完成前不得将已编模块或合并核验记作 Comparator 验收。

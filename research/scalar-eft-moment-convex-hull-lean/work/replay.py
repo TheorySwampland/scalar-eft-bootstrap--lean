@@ -22,7 +22,7 @@ OUT = ROOT / "output"
 PARENT = ROOT / "draft/.cache/replay"
 COPY = PARENT / "output"
 LOCAL = OUT / ".lake/hull.lock"
-GLOBAL = Path("/Users/Reiko/Project/Research/research-discussion/zoo/resource/analysis.lock")
+GLOBAL = Path("/Users/Reiko/Project/Research/research-discussion/zoo/resource/ising.lock")
 os.environ["LEAN_NUM_THREADS"] = "1"
 
 
@@ -55,20 +55,20 @@ def copy_sources():
             shutil.copy2(overrides, dst)
 
 
-def run(args, json_name=None):
+def run(args, json_name=None, *, cwd=COPY):
     with LOCAL.open("a") as lock:
         fcntl.flock(lock, fcntl.LOCK_EX)
         print(date(), " ".join(args), flush=True)
         start = time.monotonic()
         if GLOBAL.parent.is_dir() and Path("/usr/bin/lockf").is_file():
             args = ["/usr/bin/lockf", "-k", str(GLOBAL),
-                    "/usr/bin/env", "LEAN_NUM_THREADS=1", *args]
+                    "/usr/bin/nice", "-n", "12", "/usr/bin/env", "LEAN_NUM_THREADS=1", *args]
         if json_name:
             file = (ROOT/"work/audit"/json_name).open("w")
         else:
             file = None
         try:
-            result = subprocess.run(args, cwd=COPY, stdout=file)
+            result = subprocess.run(args, cwd=cwd, stdout=file)
         finally:
             if file:
                 file.close()

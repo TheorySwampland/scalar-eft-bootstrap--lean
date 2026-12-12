@@ -1,6 +1,8 @@
 name = "scalar_hull"
 version = "0.1.0"
-defaultTargets = ["ScalarHull"]
+defaultTargets = ["Solution"]
+leanOptions.autoImplicit = false
+leanOptions.relaxedAutoImplicit = false
 
 [[require]]
 name = "mathlib"
@@ -9,16 +11,24 @@ rev = "31ce06eaadf4a200c0e1407c5f10953cf606b8f8"
 
 [[lean_lib]]
 name = "ResearchAtlas"
-globs = ["ResearchAtlas.+"]
-leanOptions.autoImplicit = false
-leanOptions.relaxedAutoImplicit = false
+roots = ["ResearchAtlas.Atlas0102ScalarEftMomentConvexHull.Definition"]
 
 [[lean_lib]]
 name = "TauCeti"
 globs = ["TauCeti.+"]
+leanOptions.autoImplicit = true
+leanOptions.relaxedAutoImplicit = true
 
 [[lean_lib]]
 name = "ScalarHull"
 globs = ["ScalarHull.+"]
-leanOptions.autoImplicit = false
-leanOptions.relaxedAutoImplicit = false
+
+[[lean_lib]]
+name = "Solution"
+
+[[lean_lib]]
+name = "Supplement"
+
+[[lean_lib]]
+name = "Challenge"
+srcDir = "../input/comparator/lean/ResearchAtlas/Atlas0102ScalarEftMomentConvexHull/Refutation"

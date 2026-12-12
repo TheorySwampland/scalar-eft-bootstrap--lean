@@ -1,0 +1,9 @@
+Checking ../draft/.cache/main.lean
+ResearchAtlas.Atlas0102ScalarEftMomentConvexHull.Refutation.not_scalar_moment_hull_exhaustion : ¬ResearchAtlas.Atlas0102ScalarEftMomentConvexHull.MomentHullConjecture
+'ResearchAtlas.Atlas0102ScalarEftMomentConvexHull.Refutation.not_scalar_moment_hull_exhaustion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ScalarHull.three_mass_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarHull.hull_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarHull.marked_of_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK ../draft/.cache/main.lean (168.5s)

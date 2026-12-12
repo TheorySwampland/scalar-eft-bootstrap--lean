@@ -20,7 +20,7 @@ RECEIPT = EVIDENCE / "export.json"
 # builtinTargets, primitiveTargets and compareIt. The config includes Quot.sound.
 BUILTIN = "Quot Quot.mk Quot.lift Quot.ind".split()
 PRIMITIVE = """Nat.add Nat.sub Nat.mul Nat.pow Nat.gcd Nat.div Nat.mod Nat.beq Nat.ble
-Nat.land Nat.lor Nat.lxor Nat.shiftLeft Nat.shiftRight String.ofList Char.ofNat
+Nat.land Nat.lor Nat.xor Nat.shiftLeft Nat.shiftRight String.ofList Char.ofNat
 List eagerReduce Nat String String.mk Char optParam autoParam semiOutParam outParam""".split()
 
 

@@ -9,8 +9,17 @@ open ResearchAtlas.Atlas0102ScalarEftMomentConvexHull.Refutation
 #print not_scalar_moment_hull_exhaustion
 #print axioms not_scalar_moment_hull_exhaustion
 #print MomentHullConjecture
+#print SpectralPoint
+#print Coefficients
+#print crossingCoefficient
+#print angularKernel
+#print moment
 #print Feasible
+#print coefficientBody
+#print thresholdSet
+#print optimalWeight
 #print limitingMaximizers
+#print scaleMass
 #print completedHull
 #print generators
 
@@ -21,6 +30,9 @@ open ResearchAtlas.Atlas0102ScalarEftMomentConvexHull.Refutation
 #check @grid_recur
 #check @test_nonneg_of_interpolation
 #check @compact_grid
+#check @compact_penalty
+#check @grid_far_test
+#check @marker_raised
 #check @feasible_scaleMass
 #check @feasible_three
 #check @three_atoms
@@ -69,6 +81,9 @@ open ResearchAtlas.Atlas0102ScalarEftMomentConvexHull.Refutation
 #print axioms rowTest_rational
 #print axioms feasible_scaleMass
 #print axioms compact_grid
+#print axioms compact_penalty
+#print axioms grid_far_test
+#print axioms marker_raised
 #print axioms grid_recur
 #print axioms test_eq_rowTest
 #print axioms light_two_eq_zero

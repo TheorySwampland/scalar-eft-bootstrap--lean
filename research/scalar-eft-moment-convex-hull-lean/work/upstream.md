@@ -29,3 +29,7 @@
 ## 版本快照
 
 2026-12-12 03:29 UTC 直接查询公开仓库的 HEAD，见[七个提交](audit/upstream.tsv)。OpenAI、Anthropic、DeepMind、TauCeti、lean-DLMF 与原 Atlas 的远端提交与本轮筛查一致。题面私有仓也在本轮直接核过 HEAD。检索采用题名、完整声明名、二次扣除、正权、Legendre 和 Virasoro–Shapiro 等词，并追踪 [Berman–Elvang–Geiser–Lin](https://arxiv.org/abs/2412.13368) 的近作。外部振幅文献不能取代正式题面的正测度要求。解答保留原有量词，形式级数与可行性之间的转换在项目内证明。
+
+## 有限截断先例
+
+稿件端另提示应对照 [Shao–Vichi 第 2 版](https://arxiv.org/abs/2607.27300v2) 式 (37)、(65)、(71) 和本单元 [StringPairWeight](../output/ScalarHull/StringPairWeight.lean) 的单位间距情形。其有限通道权与这里的符号模式有重叠。该对照由稿件端负责，未引入该文的代码或结论作为 Lean 依赖。三质量分离论证还需要可变的轻重耦合、完整的联合闭包与统一不等式。

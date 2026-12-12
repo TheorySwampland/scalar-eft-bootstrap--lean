@@ -103,5 +103,6 @@ if __name__ == "__main__":
         comparator("paranoid.json", False)
     if args.supplement:
         axioms("SupplementAudit", ["ScalarHull.counterexample", "ScalarHull.exhaustion_fails",
-                                  "ScalarHull.optimalWeight_lower", "ScalarHull.optimalWeight_pos"])
+                                  "ScalarHull.optimalWeight_lower", "ScalarHull.optimalWeight_pos",
+                                  "ScalarHull.completedHull_strict", "ScalarHull.optimalWeight_gt_half"])
     snapshot(args.supplement)

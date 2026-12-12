@@ -22,6 +22,12 @@ open ResearchAtlas.Atlas0102ScalarEftMomentConvexHull.Refutation
 #print scaleMass
 #print completedHull
 #print generators
+#print ScalarHull.Spectrum
+#print ScalarHull.LegPositive
+#print ScalarHull.UniformExpectation
+#print ScalarHull.mixed
+#print ScalarHull.wave
+#print ScalarHull.disp
 
 #check @counterexample_of_pos
 #check @exhaustion_fails_of_pos

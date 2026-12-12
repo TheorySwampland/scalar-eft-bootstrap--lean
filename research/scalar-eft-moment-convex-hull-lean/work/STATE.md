@@ -1,6 +1,6 @@
 # 当前状态
 
-目标为 [ENTRY.md](../ENTRY.md) 的精确否证。完整否证已通过合并文件检查。分文件交付、独立正权和 Comparator 的实际状态见末节。
+目标为 [ENTRY.md](../ENTRY.md) 的精确否证。完整否证已分文件编译。主审计、独立正权和 Comparator 的实际状态见末节。
 
 ## 2026-12-12 UTC
 
@@ -53,3 +53,14 @@
 04:08 UTC。已补写同一凸组合测度的可行性、生成集经完整闭凸包后仍包含于系数体的证明以及严格包含的合成式。正权的单位间距分支另取第二层标量贡献 3/40，给出拟定的下界 360/719。主要与补充声明见[验收范围](verification.md)。这次新增的推导尚待编译。
 
 当前主路径仍为 25 模块 3,451 行，补充共 23 模块 2,730 行。Exposure 分文件通过，Scale 在唯一队列等待。尚待验收的主模块为 Scale、Compact、Feasibility、Hull、Witness、Solution。补充模块为 Tower、TriangleApplyBound 的最后整理、TriangleApply、StringPair、Positive、Inclusion、Supplement。主声明和正权分别用 Audit 与 SupplementAudit 检查，不将后者计入 Comparator。
+
+## 分文件条件定理
+
+04:17 UTC。已实编 `ScalarHull.Witness` 的全部 52 个模块，包括 24 个本地模块、27 个原样 Tau Ceti 模块和锁版 Definition。最后两批依次为 Compact、Feasibility 和 Hull、Witness。直接目标 `counterexample_of_pos` 的唯一证明前提是阈值二的最优权为正。独立的反例及阈值权仍在另外的入口核验。已在[复用索引](../output/Guide.md)逐个链接 46 个 ScalarHull 模块。
+
+[命令记录](audit/incremental.log)前四行是从单元根运行 `uv run --no-project work/check.py ScalarHull/Exposure.lean ScalarHull/Scale.lean` 的结果（03:52–04:10 UTC）。其后是带 UTC 时间的短增量记录，均含排队时间。整套独立重放没有继续。
+
+
+## 主入口
+
+04:19 UTC。Solution 和 Tower 两个入口都已实编，见[增量记录](audit/incremental.log)。主路径 53 个模块在独立项目内逐项编过，含本地 25 个模块、原版定义和原样 Tau Ceti。复核时每个对象都晚于自身及传递导入的本地源码。正在核对 45 条公理记录。补充尚缺最后 6 项分文件核验。完整源码重放仍暂停。

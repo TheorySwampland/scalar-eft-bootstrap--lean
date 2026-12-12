@@ -1,0 +1,31 @@
+Checking ScalarHull/Exposure.lean
+OK ScalarHull/Exposure.lean (629.5s)
+Checking ScalarHull/Scale.lean
+OK ScalarHull/Scale.lean (469.6s)
+2026-12-12 04:10:27 UTC
+uv run --no-project work/check.py --pair ScalarHull/Compact.lean ScalarHull/Feasibility.lean
+Checking ScalarHull/Compact.lean
+OK ScalarHull/Compact.lean
+Checking ScalarHull/Feasibility.lean
+OK ScalarHull/Feasibility.lean
+Checked pair (202.8s including queue)
+2026-12-12 04:13:50 UTC
+exit 0
+2026-12-12 04:13:53 UTC
+uv run --no-project work/check.py --pair ScalarHull/Hull.lean ScalarHull/Witness.lean
+Checking ScalarHull/Hull.lean
+OK ScalarHull/Hull.lean
+Checking ScalarHull/Witness.lean
+OK ScalarHull/Witness.lean
+Checked pair (193.7s including queue)
+2026-12-12 04:17:07 UTC
+exit 0
+2026-12-12 04:17:09 UTC
+uv run --no-project work/check.py --pair Solution.lean ScalarHull/Tower.lean
+Checking Solution.lean
+OK Solution.lean
+Checking ScalarHull/Tower.lean
+OK ScalarHull/Tower.lean
+Checked pair (150.0s including queue)
+2026-12-12 04:19:40 UTC
+exit 0

@@ -6,11 +6,12 @@ Neither source file imports the other. No project-wide build is requested.
 """
 import argparse
 import json
+import os
 from pathlib import Path
 import sys
 
 from project import OUT, UNIT, data, digest, guard_statement, require, source_closure
-from replay import copy_sources, date, run
+from replay import COPY, copy_sources, date, run
 
 EVIDENCE = UNIT / "work/audit"
 EXPORT = UNIT / "draft/.cache/Solution.export"
@@ -66,7 +67,7 @@ def compare():
     require(receipt["sha256"] == digest(EXPORT), "Changed solution export")
     copy_sources()
     flags = ["--inadvisably-no-sandbox"] if sys.platform == "darwin" else []
-    run(["lake", "comparator", "--solution-from-export", str(EXPORT), *flags, "--json"],
+    run(["lake", "comparator", "--solution-from-export", os.path.relpath(EXPORT, COPY), *flags, "--json"],
         "comparator.json")
 
 

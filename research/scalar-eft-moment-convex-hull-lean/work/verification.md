@@ -11,7 +11,7 @@ ResearchAtlas.Atlas0102ScalarEftMomentConvexHull.Refutation.not_scalar_moment_hu
   ¬ ResearchAtlas.Atlas0102ScalarEftMomentConvexHull.MomentHullConjecture
 ```
 
-没有显式或隐式参数、类型类参数或外部假设。展开 `MomentHullConjecture` 后，否定号下的完整命题是
+没有显式或隐式参数、类型类参数或外部假设。下文短名在打开 `ResearchAtlas.Atlas0102ScalarEftMomentConvexHull` 和 `MeasureTheory` 后使用。展开 `MomentHullConjecture` 后，否定号下的完整命题是
 
 ```lean
 (∀ μ : ℝ, 1 < μ → 0 < optimalWeight μ) ∧

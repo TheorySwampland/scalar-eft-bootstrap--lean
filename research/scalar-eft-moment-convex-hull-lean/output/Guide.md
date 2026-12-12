@@ -48,7 +48,7 @@ If $R(u)$ is a residue, then $h_n=z^3[u^n]R(u)$ before normalization. This accou
 
 ## 分离原理
 
-We write $G$ for the integer normalization $G_*$ in the [three-mass derivation](../work/three-mass.md). The code takes $G=\int [(z^2-1)(4z^2-1)(9z^2-1)]^2\,dp$ and $B=576E=\int[(4z^2-1)(9z^2-1)]^2\,dp$. Both are linear combinations of forward coefficients and $B$ bounds the marked weight from below in the sense $B\ge b$ when the scaled mark lies at $z\ge 2/3$. On the face $G=0$, the test $W$ is the middle angular row paired with the weights $(1,9,13,-57,-86,120)$ at degrees 2 through 7. Although this test is finite, its sign uses all higher moments.
+We write $G$ for the integer normalization $G_*$ in the [three-mass derivation](../work/three-mass.md). The code takes $G=\int [(z^2-1)(4z^2-1)(9z^2-1)]^2\,dp$ and $B=576E=\int[(4z^2-1)(9z^2-1)]^2\,dp$. Both are linear combinations of forward coefficients and the marked weight gives the lower bound $B\ge b$ when the scaled mark lies at $z\ge 2/3$. On the face $G=0$, the test $W$ is the middle angular row paired with the weights $(1,9,13,-57,-86,120)$ at degrees 2 through 7. Although this test is finite, its sign uses all higher moments.
 
 The formalization uses a compactness argument before taking the convex hull. For the high-threshold or high-scaling group, $G=0$ implies $W\ge0$. For every tolerance $\eta>0$ compactness yields a single $L\ge0$ such that $W+LG\ge-\eta$ throughout that group. For the remaining group the mark controls the possibly negative $W$. A common $K\ge0$ gives
 
@@ -58,7 +58,7 @@ $$
 
 This inequality is continuous in the pair $(g,b)$ at fixed threshold and scaling. On the optimal joint slice the discrepancy vanishes. The remaining inequality defines a closed half-space in coefficient space, so it contains every finite convex combination and its closure. Setting $G=0$ and then removing $\eta$ gives $W+KB\ge0$.
 
-对任意这样的 $K$，取 $e=1/(100000(K+1))$。双留数矩阵的非零上三角元为 $C_{13}=e,C_{22}=1,C_{23}=-1,C_{33}=D$。重端靠 $e(3/5)^{2k+1}$ 控制足够大的 $k$，有限余项用同一个 $D$ 抵消。轻端 $B\le336e/N$，中间行 $W=-28/(2187N)$，所以 $W+KB<0$。两个量都取自同一个 $N>0$。无需知道达到最优权的原始测度。
+对任意这样的 $K$，取 $e=1/(100000(K+1))$。双留数矩阵的非零上三角元为 $C_{13}=e,C_{22}=1,C_{23}=-1,C_{33}=D$。重端靠 $e(3/5)^{2k+1}$ 控制足够大的 $k$，有限余项用同一个 $D$ 抵消。轻端 $B\le336e/N$，中间行 $W=-28/(2187N)$，所以 $W+KB<0$。两个量都取自同一个 $N>0$。无需知道达到最优权的原始测度。$K$ 来自紧性，$D$ 由有限多个不等式选取。反例是带存在性证明的参数族，未计算一组特定数值参数。
 
 ## 正权构造
 
@@ -69,3 +69,17 @@ At $\ell=1$, [StringWeightOne](ScalarHull/StringWeightOne.lean) bounds $M_1$ by 
 A second scalar subtraction sharpens the bound. For an even quartic $f$ the scalar coefficient is $(57 f(0)+34 f(1)-f(2))/90$. The amplified second residue at unit spacing is $f(x)=(3x^2+x^4)/2$. Its scalar $3/5$ contributes $3/40$ after the mass factor. Hence the remaining total is at most $65/27-5/3-3/40=719/1080$, and the very same marked point has weight at least $360/719>1/2$.
 
 完整展开、有限和修正与替代路线见 [string](../work/string.md) 和 [telescoping](../work/telescoping.md)。这些资料中的附带端点论证不属于本题定理的依赖。
+
+## 按用途选取最小入口
+
+Use `lake build +ScalarHull.Name` for one module, replacing `Name` with the file stem below. Each entry brings in its own imports. The two audit files display the actual parameters of the principal statements.
+
+| 所需结果 | 导入与依赖边界 |
+| --- | --- |
+| 给定一个可行测度，提取有符号矩和非负混合矩 | [Core](ScalarHull/Core.lean) 定义坐标。[Basic](ScalarHull/Basic.lean) 给出逐项积分转换。[BoundExpectation](ScalarHull/BoundExpectation.lean) 提供统一界的加法与比较，供 [Bound](ScalarHull/Bound.lean) 归纳使用。 |
+| 由非负自旋权构造测度 | 从 [Atom](ScalarHull/Atom.lean) 的单层 `Spectrum` 出发。三质量取 [AtomThree](ScalarHull/AtomThree.lean)，可数层取 [AtomSeries](ScalarHull/AtomSeries.lean)。后者的余量条件和各阶可和性足以使用 [Tower](ScalarHull/Tower.lean)，不必采用具体的弦谱。 |
+| 由偶幂展开给出全部偏波 | [GeometricSum](ScalarHull/GeometricSum.lean) 在非负双和中取一组对阶数独立的权。[Geometric](ScalarHull/Geometric.lean) 处理几何系数和可调重端。与 [Legendre](ScalarHull/Legendre.lean) 组合的入口是 [GeometricWave](ScalarHull/GeometricWave.lean)。 |
+| 从形式级数恢复齐次不变量 | [Series](ScalarHull/Series.lean) 只固定变量和核。[PropagatorSym](ScalarHull/PropagatorSym.lean) 消去分母并验证对称性。[InvariantLimit](ScalarHull/InvariantLimit.lean) 对每一齐次次数取有限维闭像，无需极限级数在共同开域解析。 |
+| 用具体留数验证有限修正的交叉 | [StringDef](ScalarHull/StringDef.lean) 定义层与修正因子。[StringPairDef](ScalarHull/StringPairDef.lean)、[StringPairAngle](ScalarHull/StringPairAngle.lean) 给出通道部分分式。[StringPairWeight](ScalarHull/StringPairWeight.lean) 证明交换两个层指标不改变权重。合成于 [StringPair](ScalarHull/StringPair.lean)。 |
+| 由截断过渡到所有阶 | [Level](ScalarHull/Level.lean) 控制未修正系数。[StringWeightDef](ScalarHull/StringWeightDef.lean) 和 [StringWeight](ScalarHull/StringWeight.lean) 控制正实点上的修正及尾项。[PropagatorQuad](ScalarHull/PropagatorQuad.lean) 和 [TriangleApplyBound](ScalarHull/TriangleApplyBound.lean) 把修正带回二次不变量的传播子系数。[Triangle](ScalarHull/Triangle.lean) 的极限定理可单独复用。 |
+| 证明权重与包含方向 | [StringWeightAll](ScalarHull/StringWeightAll.lean) 给出任意间距的严格总量界。[StringWeightOne](ScalarHull/StringWeightOne.lean) 的单位间距有理上界可独立编译。[Inclusion](ScalarHull/Inclusion.lean) 证明任意联合闭包标记点经缩放都留在系数体中，完全不使用正权见证。 |

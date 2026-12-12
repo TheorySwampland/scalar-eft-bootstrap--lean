@@ -2,7 +2,7 @@
 
 [Guide and manuscript map](Guide.md) · [Statement and verification](../work/verification.md) · [Unit status](../work/STATE.md) · [Pinned statement](../input/comparator/problem/0102-scalar-eft-moment-convex-hull/statement.md) · [Source and license](notice/README.md)
 
-The [pinned comparator report](../work/audit/comparator.json) accepts the original Refutation. The [Lean audit](../work/audit/Audit.txt) records its type and the three transitive axioms. The comparison used a separately exported incremental solution and the default Lean kernel, with the sandbox disabled on macOS. See [verification scope](../work/verification.md).
+The [pinned comparator report](../work/audit/comparator.json) accepts the original Refutation. The [Lean audit](../work/audit/Audit.txt) records its type and the three transitive axioms. The comparison used a separately exported incremental solution and the default Lean kernel, with the sandbox disabled on macOS. The [separate supplement audit](../work/audit/SupplementAudit.txt) confirms the positive-weight bound and strict inclusion. See [verification scope](../work/verification.md).
 
 ## Entry
 

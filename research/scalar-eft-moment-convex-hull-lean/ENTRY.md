@@ -10,7 +10,7 @@
 
 ### 已有材料
 
-[输入与版本](input/README.md)、[当前状态](work/STATE.md)、[上游查重](work/upstream.md)及[项目说明](output/README.md)。接续前先读当前状态。
+[输入与版本](input/README.md)、[当前状态](work/STATE.md)、[验收结果与范围](work/verification.md)、[上游查重](work/upstream.md)及[项目说明](output/README.md)。接续前先读当前状态。
 
 ### 资源和权限
 

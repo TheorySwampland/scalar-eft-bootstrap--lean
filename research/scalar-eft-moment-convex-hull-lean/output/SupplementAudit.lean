@@ -14,6 +14,9 @@ open ScalarHull.VS
 #check @optimalWeight_lower
 #check @optimalWeight_gt_quarter
 #check @optimalWeight_gt_two_fifths
+#check @VS.spectrum_rows
+#check @VS.rows_total
+#check @VS.raw_normalized
 #check @raw_threshold
 #check @raw_threshold_two
 #check @optimalWeight_near
@@ -57,6 +60,12 @@ open ScalarHull.VS
 #print axioms marked_atom_series
 #print axioms hasSum_pole_of_mixed
 #print axioms marked_of_rows
+#print axioms VS.spectrum_rows
+#print axioms VS.scalar_zero
+#print axioms VS.rows_zero
+#print axioms VS.rows_first
+#print axioms VS.scalar_summable
+#print axioms VS.rows_total
 #print axioms VS.raw_normalized
 #print axioms VS.raw_threshold
 #print axioms VS.raw_threshold_two

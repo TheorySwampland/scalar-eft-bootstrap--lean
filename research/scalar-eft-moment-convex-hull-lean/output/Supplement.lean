@@ -65,11 +65,10 @@ theorem raw_threshold_two_refined :
     refine le_trans ?_ (ha.sum_le_tsum (Finset.range 2) (fun j _ =>
       mul_nonneg (pow_nonneg (inv_pos.mpr (mass_pos hl j)).le _)
         ((H_legPositive hl j).weight_nonneg _)))
-    have h0 : scalar hl 0 = 5/3 := H_scalar hl
-    norm_num [Finset.sum_range_succ, h0, scalar_second hl, mass]
+    norm_num [Finset.sum_range_succ, scalar_zero hl, scalar_second hl, mass]
   have hp := (show (0:ℝ) < 1/3 by norm_num).trans_le (rows_total hl).1
   rw [he, le_div_iff₀ hp]
-  simp only [rows, ite_eq_left (rfl : (0 : ℕ) = 0), mul_sub]
+  simp only [rows_zero]
   rw [(H_summable hl).tsum_sub ha]
   linarith only [hpart, H_one_tsum_le]
 

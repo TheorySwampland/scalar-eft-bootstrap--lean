@@ -1,0 +1,168 @@
+optimalWeight_gt_half : ∀ μ ≤ 2, 1 / 2 < ResearchAtlas.Atlas0102ScalarEftMomentConvexHull.optimalWeight μ
+raw_threshold_two_refined : ∃ z ∈ ResearchAtlas.Atlas0102ScalarEftMomentConvexHull.thresholdSet 2, 360 / 719 ≤ ↑z.2
+@feasible_mix : ∀ {g h : ResearchAtlas.Atlas0102ScalarEftMomentConvexHull.Coefficients}
+  {p q : MeasureTheory.Measure ResearchAtlas.Atlas0102ScalarEftMomentConvexHull.SpectralPoint},
+  ResearchAtlas.Atlas0102ScalarEftMomentConvexHull.Feasible g p →
+    ResearchAtlas.Atlas0102ScalarEftMomentConvexHull.Feasible h q →
+      ∀ {a b : ℝ},
+        0 ≤ a →
+          0 ≤ b →
+            a + b = 1 →
+              ResearchAtlas.Atlas0102ScalarEftMomentConvexHull.Feasible (a • g + b • h)
+                (ENNReal.ofReal a • p + ENNReal.ofReal b • q)
+@scaled_joint_mem : ∀ {μ t : ℝ},
+  1 ≤ t →
+    ∀ z ∈ closure (ResearchAtlas.Atlas0102ScalarEftMomentConvexHull.thresholdSet μ),
+      ResearchAtlas.Atlas0102ScalarEftMomentConvexHull.scaleMass t z.1 ∈
+        ResearchAtlas.Atlas0102ScalarEftMomentConvexHull.coefficientBody
+completedHull_strict : completedHull ⊂ ResearchAtlas.Atlas0102ScalarEftMomentConvexHull.coefficientBody
+counterexample : ∃ g p, ResearchAtlas.Atlas0102ScalarEftMomentConvexHull.Feasible g p ∧ g ∉ completedHull
+exhaustion_fails : ResearchAtlas.Atlas0102ScalarEftMomentConvexHull.coefficientBody ≠ completedHull
+optimalWeight_pos : ∀ (μ : ℝ), 1 < μ → 0 < ResearchAtlas.Atlas0102ScalarEftMomentConvexHull.optimalWeight μ
+optimalWeight_lower : ∀ (μ : ℝ),
+  1 < μ → (μ + 2) / (4 * μ + 2) < ResearchAtlas.Atlas0102ScalarEftMomentConvexHull.optimalWeight μ
+optimalWeight_gt_quarter : ∀ (μ : ℝ), 1 < μ → 1 / 4 < ResearchAtlas.Atlas0102ScalarEftMomentConvexHull.optimalWeight μ
+optimalWeight_gt_two_fifths : ∀ (μ : ℝ),
+  1 < μ → μ ≤ 2 → 2 / 5 < ResearchAtlas.Atlas0102ScalarEftMomentConvexHull.optimalWeight μ
+@spectrum_rows : ∀ {ℓ : ℝ} (hl : 0 < ℓ) (j : ℕ), Spectrum (mass ℓ j)⁻¹ (rows hl j)
+@rows_total : ∀ {ℓ : ℝ} (hl : 0 < ℓ),
+  1 / 3 ≤ ∑' (j : ℕ), rows hl j 0 ∧ ∑' (j : ℕ), rows hl j 0 ≤ ∑' (j : ℕ), (mass ℓ j)⁻¹ ^ 3 * (H ℓ j).coeff 0 - 5 / 3
+@raw_normalized : ∀ {ℓ : ℝ} (hl : 0 < ℓ),
+  ∃ z ∈ ResearchAtlas.Atlas0102ScalarEftMomentConvexHull.thresholdSet (1 + 1 / ℓ),
+    ↑z.2 = 1 / 3 / ∑' (j : ℕ), rows hl j 0
+@raw_threshold : ∀ {ℓ : ℝ},
+  0 < ℓ →
+    ∃ z ∈ ResearchAtlas.Atlas0102ScalarEftMomentConvexHull.thresholdSet (1 + 1 / ℓ), (1 + 3 * ℓ) / (4 + 6 * ℓ) < ↑z.2
+raw_threshold_two : ∃ z ∈ ResearchAtlas.Atlas0102ScalarEftMomentConvexHull.thresholdSet 2, 9 / 20 ≤ ↑z.2
+optimalWeight_near : ∀ μ ≤ 2, 9 / 20 ≤ ResearchAtlas.Atlas0102ScalarEftMomentConvexHull.optimalWeight μ
+@marked_of_rows : ∀ {μ a : ℝ},
+  1 < μ →
+    0 < a →
+      ∀ {y : ℕ → ℝ} {h : Grid},
+        y 0 = 1 →
+          (∀ (j : ℕ), μ ≤ y (j + 1)) →
+            (∀ (n : ℕ), h 0 n = a * ResearchAtlas.Atlas0102ScalarEftMomentConvexHull.legendreCoefficient 2 n) →
+              (∀ (j : ℕ), Spectrum (y j)⁻¹ (h j)) →
+                (∀ (n : ℕ), Summable fun j => h j n) →
+                  ∀ {g : ResearchAtlas.Atlas0102ScalarEftMomentConvexHull.Coefficients},
+                    (∀ (r n : ℕ), 2 ≤ r → HasSum (fun j => pole (y j)⁻¹ (h j) r n) (coeffGrid g r n)) →
+                      ∃ z ∈ ResearchAtlas.Atlas0102ScalarEftMomentConvexHull.thresholdSet μ,
+                        ↑z.2 = a / ∑' (j : ℕ), h j 0
+marked_atom_series : ∀ (μ b : ℝ) (y : ℕ → ℝ) (h : Grid),
+  1 ≤ μ →
+    0 ≤ b →
+      y 0 = 1 →
+        (∀ (j : ℕ), μ ≤ y (j + 1)) →
+          (∀ (n : ℕ), h 0 n = b * ResearchAtlas.Atlas0102ScalarEftMomentConvexHull.legendreCoefficient 2 n) →
+            (∀ (j : ℕ), Spectrum (y (j + 1))⁻¹ (h (j + 1))) →
+              (∀ (n : ℕ), Summable fun j => h j n) →
+                ∃ r,
+                  r {x | ↑x.2 < μ} = 0 ∧
+                    have p :=
+                      ENNReal.ofReal b •
+                          MeasureTheory.Measure.dirac ResearchAtlas.Atlas0102ScalarEftMomentConvexHull.thresholdPoint +
+                        r;
+                    (∀ (n : ℕ), MeasureTheory.Integrable (wave n) p) ∧
+                      (∀ (d n : ℕ), HasSum (fun j => (y j)⁻¹ ^ d * h j n) (mixed p d n)) ∧
+                        p Set.univ = ENNReal.ofReal (∑' (j : ℕ), h j 0)
+@exists_subtracted : ∀ {ℓ : ℝ},
+  0 < ℓ →
+    (∀ (K : ℕ), SymSeries (finiteSeries ℓ K)) →
+      ∀ (a : ℕ → ℝ),
+        (Summable fun j => (mass ℓ j)⁻¹ ^ 3 * a j) →
+          ∃ g,
+            ∀ (r n : ℕ),
+              2 ≤ r →
+                HasSum
+                  (fun j =>
+                    pole (mass ℓ j)⁻¹ (fun k => (mass ℓ j)⁻¹ ^ 3 * ((H ℓ j).coeff k - if k = 0 then a j else 0)) r n)
+                  (coeffGrid g r n)
+@finiteSeries_limit : ∀ {ℓ : ℝ},
+  0 < ℓ →
+    ∀ (r n : ℕ),
+      2 ≤ r →
+        (Summable fun j => pole (mass ℓ j)⁻¹ (fun a => (mass ℓ j)⁻¹ ^ 3 * (H ℓ j).coeff a) r n) ∧
+          Filter.Tendsto (fun K => seriesCoeff (quad * finiteSeries ℓ K) r n) Filter.atTop
+            (nhds (∑' (j : ℕ), pole (mass ℓ j)⁻¹ (fun a => (mass ℓ j)⁻¹ ^ 3 * (H ℓ j).coeff a) r n))
+@sym_finiteSeries : ∀ {ℓ : ℝ}, 0 < ℓ → ∀ (K : ℕ), SymSeries (finiteSeries ℓ K)
+@H_even_hasSum : ∀ {ℓ : ℝ} (hl : 0 < ℓ) (j n : ℕ),
+  HasSum
+    (fun d =>
+      ⋯.weight (2 * d) *
+        ((mass ℓ j)⁻¹ ^ n * ResearchAtlas.Atlas0102ScalarEftMomentConvexHull.legendreCoefficient (2 * d) n))
+    ((H ℓ j).coeff n)
+@H_tsum_lt : ∀ {ℓ : ℝ}, 0 < ℓ → ∑' (j : ℕ), (mass ℓ j)⁻¹ ^ 3 * (H ℓ j).coeff 0 < 3 - 2 * ℓ / (1 + 3 * ℓ)
+Gram.angularRoot_legPositive : ∀ (n : ℕ) {ℓ : ℝ}, 0 ≤ ℓ → LegPositive n (Gram.angularRoot n ℓ)
+@triangle_limit : ∀ {r y : ℕ → ℝ} {e f : ℕ → ℕ → ℝ} {g : ℕ → ℝ} {A B C : ℝ},
+  (∀ (j : ℕ), 0 ≤ r j) →
+    Antitone r →
+      Filter.Tendsto r Filter.atTop (nhds 0) →
+        (∀ (j : ℕ), 1 ≤ y j) →
+          0 ≤ A →
+            (∀ (j : ℕ), ↑j ≤ A * y j) →
+              (Summable fun j => r j / y j) →
+                (∀ (K j : ℕ), 0 ≤ e K j) →
+                  0 < B →
+                    (∀ (K j : ℕ), 2 * j ≤ K → e K j ≤ B) →
+                      (∀ (K : ℕ), ∑ j ∈ Finset.range (K + 1), e K j ≤ B * (↑K + 1)) →
+                        (∀ (j : ℕ), Filter.Tendsto (fun K => f K j) Filter.atTop (nhds (g j))) →
+                          0 < C →
+                            (∀ (K j : ℕ), j ≤ K → |f K j| ≤ C * (r j / y j) * e K j) →
+                              Summable g ∧
+                                Filter.Tendsto (fun K => ∑ j ∈ Finset.range (K + 1), f K j) Filter.atTop
+                                  (nhds (∑' (j : ℕ), g j))
+'Polynomial.eval_nonneg_of_coeff_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarHull.Gram.gram_terminal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarHull.Gram.gram_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarHull.Gram.connect_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarHull.Gram.angularRoot_legPositive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarHull.VS.H_even_hasSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarHull.VS.H_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarHull.VS.H_first_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarHull.VS.H_spin_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarHull.VS.coeff_H_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarHull.VS.coeff_E_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarHull.VS.coeff_E_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarHull.VS.corr_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarHull.VS.summable_R' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarHull.VS.tendsto_R_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarHull.VS.H_one_tsum_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarHull.VS.H_tsum_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarHull.VS.pairWeight_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarHull.VS.R_mul_E_eq_pair_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarHull.VS.finiteSeries_eq_pair_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarHull.VS.sym_finiteSeries' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarHull.VS.seriesCoeff_quad_finiteSeries' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarHull.triangle_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarHull.exists_coefficients_of_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarHull.VS.finiteSeries_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarHull.VS.exists_subtracted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarHull.atom_series' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarHull.marked_atom_series' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarHull.hasSum_pole_of_mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarHull.marked_of_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarHull.VS.spectrum_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarHull.VS.scalar_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarHull.VS.rows_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarHull.VS.rows_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarHull.VS.scalar_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarHull.VS.rows_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarHull.VS.raw_normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarHull.VS.raw_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarHull.VS.raw_threshold_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarHull.optimalWeight_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarHull.optimalWeight_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarHull.optimalWeight_gt_quarter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarHull.optimalWeight_gt_two_fifths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarHull.optimalWeight_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarHull.counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarHull.exhaustion_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarHull.LegPositive.scalar_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarHull.VS.scalar_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarHull.VS.raw_threshold_two_refined' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarHull.optimalWeight_gt_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarHull.feasible_mix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarHull.body_convex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarHull.scaled_joint_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarHull.completedHull_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ScalarHull.completedHull_strict' depends on axioms: [propext, Classical.choice, Quot.sound]

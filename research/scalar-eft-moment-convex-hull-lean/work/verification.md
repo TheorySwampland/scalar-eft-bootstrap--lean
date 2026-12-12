@@ -47,6 +47,7 @@ optimalWeight_gt_two_fifths (μ : ℝ) (hμ : 1 < μ) (hu : μ ≤ 2) :
   2/5 < optimalWeight μ
 VS.raw_threshold_two_refined :
   ∃ z ∈ thresholdSet 2, 360/719 ≤ (z.2 : ℝ)
+optimalWeight_near (μ : ℝ) (hu : μ ≤ 2) : 9/20 ≤ optimalWeight μ
 optimalWeight_gt_half (μ : ℝ) (hu : μ ≤ 2) : 1/2 < optimalWeight μ
 counterexample :
   ∃ (g : Coefficients) (p : Measure SpectralPoint), Feasible g p ∧ g ∉ completedHull
@@ -80,4 +81,10 @@ completedHull_strict : completedHull ⊂ coefficientBody
 
 ### 独立分支
 
-正权、原始反例和严格包含的最后核验正在进行。
+04:36:40 UTC，[Supplement](../output/Supplement.lean) 编译成功。04:37:06 UTC，[补充审计](../output/SupplementAudit.lean)通过。[原始输出](audit/SupplementAudit.txt)第 1–2 行给出单位间距见证，第 3–17 行给出混合测度和任意联合闭包标记点的缩放结论，第 18–26 行给出严格包含、原始反例、全范围严格下界和原稿的正权结论。后续各行给出可复用定理的完整参数和传递公理。
+
+55 条补充声明的实际公理分别都是 `propext`、`Classical.choice`、`Quot.sound`。与主审计合计 100 个不同声明，全部只依赖这三项标准公理。补充入口的编译和审计独立于原题 Comparator 判断。其[增量记录](audit/positive.log)按时间保留了早期零阶化简报错、弃用提示及修正后的成功结果。最后一轮模块和审计均无警告。
+
+[联合源码清单](audit/supplement.sha256)涵盖主入口和补充入口的 76 个模块、两个审计文件及四个配置文件。在本单元执行 `uv run --no-project work/evidence.py --cached --supplement` 可复核全部归档。两个清单也可以在 output 中直接用 `shasum -a 256 -c ../work/audit/solution.sha256` 和 `shasum -a 256 -c ../work/audit/supplement.sha256` 核对。
+
+**Independent result.** A single raw feasible vector lies outside the entire completed hull. The hull is a proper subset of the coefficient body. Every finite gap $μ>1$ satisfies $β_μ>(μ+2)/(4μ+2)$. At gap two one raw pair has marked weight at least $360/719$, hence above one half. The same pair is admissible throughout $1<μ≤2$. No optimality of the witness or large-gap convergence is asserted.

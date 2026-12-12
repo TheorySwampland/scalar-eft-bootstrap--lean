@@ -1,0 +1,122 @@
+2026-12-12 04:30:07 UTC
+uv run --no-project work/check.py --pair ScalarHull/TriangleApplyBound.lean ScalarHull/TriangleApply.lean
+Checking ScalarHull/TriangleApplyBound.lean
+OK ScalarHull/TriangleApplyBound.lean
+Checking ScalarHull/TriangleApply.lean
+OK ScalarHull/TriangleApply.lean
+Checked pair (106.7s including queue)
+2026-12-12 04:31:53 UTC
+exit 0
+2026-12-12 04:31:56 UTC
+uv run --no-project work/check.py --pair ScalarHull/StringPair.lean ScalarHull/Positive.lean
+Checking ScalarHull/StringPair.lean
+OK ScalarHull/StringPair.lean
+Checking ScalarHull/Positive.lean
+ScalarHull/Positive.lean:37:51: error: unsolved goals
+ℓ : ℝ
+hl : 0 < ℓ
+n : ℕ
+⊢ ((H ℓ 0).coeff n - if n = 0 then ⋯.weight 0 else 0) = 1 / 3 * legendreCoefficient 2 n
+ScalarHull/Positive.lean:38:27: warning: This simp argument is unused:
+  H_scalar hl
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [rows, scalar, mass_zero, inv_one, one_pow, one_mul, H_first_row hl]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ScalarHull/Positive.lean:38:78: warning: This simp argument is unused:
+  H_first_row hl
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [rows, scalar, H_scalar hl, mass_zero, inv_one, one_pow, one_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ScalarHull/Positive.lean:47:19: warning: This simp argument is unused:
+  ite_eq_left (rfl : (0 : ℕ) = 0)
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [rows, mul_sub] at hv
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ScalarHull/Positive.lean:65:6: error: Type mismatch: After simplification, term
+  h
+ has type
+  ⋯.weight 0 ≤ ∑' (i : ℕ), (mass ℓ i)⁻¹ ^ 3 * ⋯.weight 0
+but is expected to have type
+  5 / 3 ≤ ∑' (j : ℕ), (mass ℓ j)⁻¹ ^ 3 * ⋯.weight 0
+ScalarHull/Positive.lean:67:8: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  ∑' (b : ℕ), ((mass ℓ b)⁻¹ ^ 3 * (H ℓ b).coeff 0 - (mass ℓ b)⁻¹ ^ 3 * scalar hl b)
+in the target expression
+  ∑' (j : ℕ), ((mass ℓ j)⁻¹ ^ 3 * (H ℓ j).coeff 0 - (mass ℓ j)⁻¹ ^ 3 * if True then scalar hl j else 0) ≤
+    ∑' (j : ℕ), (mass ℓ j)⁻¹ ^ 3 * (H ℓ j).coeff 0 - 5 / 3
+
+case right
+ℓ : ℝ
+hl : 0 < ℓ
+ha : Summable fun j => (mass ℓ j)⁻¹ ^ 3 * scalar hl j
+hs : Summable fun j => rows hl j 0
+h0 : 5 / 3 ≤ ∑' (j : ℕ), (mass ℓ j)⁻¹ ^ 3 * scalar hl j
+⊢ ∑' (j : ℕ), ((mass ℓ j)⁻¹ ^ 3 * (H ℓ j).coeff 0 - (mass ℓ j)⁻¹ ^ 3 * if True then scalar hl j else 0) ≤
+    ∑' (j : ℕ), (mass ℓ j)⁻¹ ^ 3 * (H ℓ j).coeff 0 - 5 / 3
+ScalarHull/Positive.lean:66:21: warning: This simp argument is unused:
+  ite_eq_left (rfl : (0 : ℕ) = 0)
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [rows, mul_sub]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+2026-12-12 04:33:04 UTC
+exit 1
+2026-12-12 04:33:32 UTC
+uv run --no-project work/check.py --pair ScalarHull/Positive.lean ScalarHull/Inclusion.lean
+Checking ScalarHull/Positive.lean
+ScalarHull/Positive.lean:40:12: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+OK ScalarHull/Positive.lean
+Checking ScalarHull/Inclusion.lean
+ScalarHull/Inclusion.lean:20:8: warning: `MeasureTheory.Measure.add_apply` has been deprecated: Use `add_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.add_apply` to `add_apply x`).
+
+Hint: Replace the deprecated name:
+  M̵e̵a̵s̵u̵r̵e̵.̵a̵d̵d̵_̵a̵p̵p̵l̵y̵a̲d̲d̲_̲a̲p̲p̲l̲y̲
+ScalarHull/Inclusion.lean:20:27: warning: `MeasureTheory.Measure.smul_apply` has been deprecated: Use `smul_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.smul_apply` to `smul_apply x`).
+
+Hint: Replace the deprecated name:
+  M̵e̵a̵s̵u̵r̵e̵.̵s̵m̵u̵l̵_̵a̵p̵p̵l̵y̵s̲m̲u̲l̲_̲a̲p̲p̲l̲y̲
+ScalarHull/Inclusion.lean:20:47: warning: `MeasureTheory.Measure.smul_apply` has been deprecated: Use `smul_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.smul_apply` to `smul_apply x`).
+
+Hint: Replace the deprecated name:
+  M̵e̵a̵s̵u̵r̵e̵.̵s̵m̵u̵l̵_̵a̵p̵p̵l̵y̵s̲m̲u̲l̲_̲a̲p̲p̲l̲y̲
+OK ScalarHull/Inclusion.lean
+Checked pair (87.1s including queue)
+2026-12-12 04:34:59 UTC
+exit 0
+2026-12-12 04:35:18 UTC
+uv run --no-project work/check.py --pair ScalarHull/Positive.lean ScalarHull/Inclusion.lean
+Checking ScalarHull/Positive.lean
+OK ScalarHull/Positive.lean
+Checking ScalarHull/Inclusion.lean
+OK ScalarHull/Inclusion.lean
+Checked pair (42.2s including queue)
+2026-12-12 04:36:00 UTC
+exit 0
+2026-12-12 04:36:04 UTC
+uv run --no-project work/check.py Supplement.lean
+Checking Supplement.lean
+OK Supplement.lean (36.7s)
+2026-12-12 04:36:40 UTC
+exit 0
+2026-12-12 04:36:43 UTC
+uv run --no-project work/accept.py SupplementAudit
+Original input, type header and Comparator configuration match.
+2026-12-12 04:36:43 UTC lake env lean -j1 -DautoImplicit=false -DrelaxedAutoImplicit=false SupplementAudit.lean
+2026-12-12 04:37:06 UTC exit 0 22.5s including queue
+2026-12-12 04:37:06 UTC
+exit 0

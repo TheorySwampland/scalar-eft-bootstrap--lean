@@ -64,3 +64,8 @@
 ## 主入口
 
 04:19 UTC。Solution 和 Tower 两个入口都已实编，见[增量记录](audit/incremental.log)。主路径 53 个模块在独立项目内逐项编过，含本地 25 个模块、原版定义和原样 Tau Ceti。复核时每个对象都晚于自身及传递导入的本地源码。正在核对 45 条公理记录。补充尚缺最后 6 项分文件核验。完整源码重放仍暂停。
+
+
+## 主审计
+
+04:23 UTC。[Audit.txt](audit/Audit.txt) 确认原题否证、完整量词与所有 45 项传递公理检查。最终定理只依赖 propext、Classical.choice、Quot.sound。主证明源版本为 `4550d2f`，其 Solution 与核心证明自 `d4b88d5` 后未变。正在单独导出锁定声明的证明依赖，随后运行 Comparator。补充入口不作为比较目标。

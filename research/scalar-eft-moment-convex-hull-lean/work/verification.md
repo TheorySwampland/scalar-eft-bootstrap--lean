@@ -60,4 +60,6 @@ completedHull_strict : completedHull ⊂ coefficientBody
 
 锁定输入来自 `research-atlas-comparator@72201c4d1bb22ac9b06ba920b9ca0e5daf6e3c9b`。[project.py](project.py) 对照定义、原始 Refutation、输入清单、九个 Lake 包的版本与许可，以及上游文件散列。复现方式见 [README](../output/README.md)。
 
-当前[合并校验记录](audit/combined.txt)给出原题实际类型与标准三公理。分文件审计和 Comparator 尚待完成。未将原始 Challenge 的占位导入解答或补充入口。
+2026-12-12 04:19 UTC 主入口编译成功。04:23 UTC 从最终独立模块导入 Solution 的[审计文件](../output/Audit.lean)无警告通过。[原始输出](audit/Audit.txt)第 1–16 行给出实际类型、证明和公理，第 17–58 行给出谱、各阶可行性、联合闭包和完整生成集，第 80–89 行给出分离定理的前提与结论。45 项公理检查均只使用标准集合。最终定理实际使用 `propext`、`Classical.choice`、`Quot.sound`。两个 Tau Ceti 入口的传递公理也是这三项。
+
+未将原始 Challenge 的占位导入解答或补充入口。Comparator 和独立正权审计尚待完成。

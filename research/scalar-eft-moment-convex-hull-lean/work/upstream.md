@@ -1,6 +1,6 @@
 # 查重与复用
 
-2026-12-12 UTC，先对照本机 [五份审阅与筛查快照](audit/screen.tsv)中的 `zoo/lean/review/solved-core.md`、`zoo/lean/review/{statement,upstream}.md` 和 `zoo/lean/screen/{core,upstream}.md`，再核对版本、源码及公开近作。以下判断限于已查记录。
+2026-12-12 UTC，先对照本机 [五份审阅与筛查快照](audit/screen.tsv)中的 `task/research-swarm/lean/review/solved-core.md`、`task/research-swarm/lean/review/{statement,upstream}.md` 和 `task/research-swarm/lean/screen/{core,upstream}.md`，再核对版本、源码及公开近作。以下判断限于已查记录。
 
 ## 范围
 

@@ -18,7 +18,7 @@ if not sys.argv[1:]:
 
 def shared(argv):
     # The local lock below admits only one process to the machine-wide queue.
-    queue = Path("/Users/Reiko/Project/Research/research-discussion/zoo/resource/ising.lock")
+    queue = Path.home() / "Project/Research/research-task/.state/lock/lean.lock"
     if queue.parent.is_dir() and Path("/usr/bin/lockf").is_file():
         return ["/usr/bin/lockf", "-k", str(queue), "/usr/bin/nice", "-n", "12", "/usr/bin/env", "LEAN_NUM_THREADS=1", *argv]
     return argv

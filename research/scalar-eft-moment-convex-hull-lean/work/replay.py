@@ -22,7 +22,7 @@ OUT = ROOT / "output"
 PARENT = ROOT / "draft/.cache/replay"
 COPY = PARENT / "output"
 LOCAL = OUT / ".lake/hull.lock"
-GLOBAL = Path("/Users/Reiko/Project/Research/research-discussion/zoo/resource/ising.lock")
+GLOBAL = Path.home() / "Project/Research/research-task/.state/lock/lean.lock"
 os.environ["LEAN_NUM_THREADS"] = "1"
 
 

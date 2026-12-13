@@ -68,7 +68,7 @@
 
 ## 主审计
 
-04:23 UTC。[Audit.txt](audit/Audit.txt) 确认原题否证、完整量词与所有 45 项传递公理检查。最终定理只依赖 propext、Classical.choice、Quot.sound。主证明源版本为 `4550d2f`，其 Solution 与核心证明自 `d4b88d5` 后未变。正在单独导出锁定声明的证明依赖，随后运行 Comparator。补充入口不作为比较目标。
+04:23 UTC。[Audit.txt](audit/Audit.txt) 确认原题否证、完整量词与所有 45 项传递公理检查。最终定理只依赖 propext、Classical.choice、Quot.sound。主证明源版本为 `af8b209`，其 Solution 与核心证明自 `cd748c3` 后未变。正在单独导出锁定声明的证明依赖，随后运行 Comparator。补充入口不作为比较目标。
 
 
 ## Comparator 原题验收

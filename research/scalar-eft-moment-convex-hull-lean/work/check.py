@@ -16,15 +16,8 @@ cache = Path(".lake/hull-env")
 if not sys.argv[1:]:
     raise SystemExit("uv run work/check.py ScalarHull/File.lean [../draft/probe.lean ...] or --lake ...")
 
-def shared(argv):
-    # The local lock below admits only one process to the machine-wide queue.
-    queue = Path.home() / "Project/Research/research-task/.state/lock/lean.lock"
-    if queue.parent.is_dir() and Path("/usr/bin/lockf").is_file():
-        return ["/usr/bin/lockf", "-k", str(queue), "/usr/bin/nice", "-n", "12", "/usr/bin/env", "LEAN_NUM_THREADS=1", *argv]
-    return argv
-
 def run(argv):
-    code = subprocess.call(shared(argv))
+    code = subprocess.call(argv)
     if code:
         raise SystemExit(code)
 
@@ -53,7 +46,7 @@ def check(source):
             return
         if not cache.exists() or any(Path(p).exists() and Path(p).stat().st_mtime > cache.stat().st_mtime
                 for p in ("lakefile.toml", "lake-manifest.json", "lean-toolchain", ".lake/package-overrides.json")):
-            cache.write_bytes(subprocess.check_output(shared(["lake", "env", "printenv", "LEAN_PATH"])))
+            cache.write_bytes(subprocess.check_output(["lake", "env", "printenv", "LEAN_PATH"]))
         os.environ["LEAN_PATH"] = cache.read_text().strip()
         if source == "--pair":
             # A single short step for two adjacent modules, always serial.

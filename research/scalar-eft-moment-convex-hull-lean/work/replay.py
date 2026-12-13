@@ -1,4 +1,4 @@
-"""Rebuild from a local source copy, releasing both locks after every one or two modules.
+"""Rebuild from a local source copy, releasing the local lock after every one or two modules.
 
 Prepare matching overrides with project.py --mathlib first. No project build
 products are copied. Passing the same targets again continues from the last
@@ -22,7 +22,6 @@ OUT = ROOT / "output"
 PARENT = ROOT / "draft/.cache/replay"
 COPY = PARENT / "output"
 LOCAL = OUT / ".lake/hull.lock"
-GLOBAL = Path.home() / "Project/Research/research-task/.state/lock/lean.lock"
 os.environ["LEAN_NUM_THREADS"] = "1"
 
 
@@ -60,9 +59,6 @@ def run(args, json_name=None, *, cwd=COPY):
         fcntl.flock(lock, fcntl.LOCK_EX)
         print(date(), " ".join(args), flush=True)
         start = time.monotonic()
-        if GLOBAL.parent.is_dir() and Path("/usr/bin/lockf").is_file():
-            args = ["/usr/bin/lockf", "-k", str(GLOBAL),
-                    "/usr/bin/nice", "-n", "12", "/usr/bin/env", "LEAN_NUM_THREADS=1", *args]
         if json_name:
             file = (ROOT/"work/audit"/json_name).open("w")
         else:

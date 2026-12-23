@@ -9,3 +9,7 @@ Files pinned by recorded hashes, patches and raw records in this repository keep
 Files whose SHA-256 or Git blob hash is recorded elsewhere keep their original bytes, so some of their relative links no longer open:
 
 * Copies under `input/` keep the links of their originals. Read such a link from the folder of the original, which the `README.md` or the manifest of that input names.
+
+## Removed paper copies
+
+On 2026-12-18 copies of papers under `research/scalar-eft-moment-convex-hull-lean/input/` were replaced with source notes. The checksum list [`input/SHA256`](research/scalar-eft-moment-convex-hull-lean/input/SHA256) is unchanged and still records them, so 16 of its entries do not match the current files. They match commit [`39c9acc35509`](https://github.com/TheorySwampland/scalar-eft-bootstrap--lean/tree/39c9acc35509d7d5d1cef11cafb81458492e7b43/research/scalar-eft-moment-convex-hull-lean/input).

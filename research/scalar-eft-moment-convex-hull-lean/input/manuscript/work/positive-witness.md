@@ -14,8 +14,8 @@ The useful operation is to multiply a positive, crossing-symmetric zero-subtract
 
 ## Source
 
-* Cheung, Hillman and Remmen, [*Uniqueness Criteria for the Virasoro-Shapiro Amplitude*, arXiv:2408.03362v2](https://arxiv.org/html/2408.03362v2), equations (2), (6)–(9), give the crossing identity and residue family used below. The local source is [arxiv-2408.03362v2.tex](reference/arxiv-2408.03362v2.tex), obtained from `https://arxiv.org/src/2408.03362v2`. Its internal filename was `VS_bootstrap_v3.tex`; the downloaded arXiv version is v2.
-* Mansfield and Spradlin, [*On Unitarity of the Hypergeometric Amplitude*, arXiv:2409.09561v2](https://arxiv.org/abs/2409.09561v2), Theorem 7 in the subsection “Even Coefficients,” supplies an all-level positivity theorem. The local source is [arxiv-2409.09561v2.tex](reference/arxiv-2409.09561v2.tex), obtained from `https://arxiv.org/src/2409.09561v2`; the theorem's source label is `theorem6` because a preceding conjecture shares its counter.
+* Cheung, Hillman and Remmen, [*Uniqueness Criteria for the Virasoro-Shapiro Amplitude*, arXiv:2408.03362v2](https://arxiv.org/html/2408.03362v2), equations (2), (6)–(9), give the crossing identity and residue family used below. The local source is [arxiv-2408.03362v2.tex](reference/README.md), obtained from `https://arxiv.org/src/2408.03362v2`. Its internal filename was `VS_bootstrap_v3.tex`; the downloaded arXiv version is v2.
+* Mansfield and Spradlin, [*On Unitarity of the Hypergeometric Amplitude*, arXiv:2409.09561v2](https://arxiv.org/abs/2409.09561v2), Theorem 7 in the subsection “Even Coefficients,” supplies an all-level positivity theorem. The local source is [arxiv-2409.09561v2.tex](reference/README.md), obtained from `https://arxiv.org/src/2409.09561v2`; the theorem's source label is `theorem6` because a preceding conjecture shares its counter.
 
 The first paper's Figure 1 only checks positivity through level 30. Its numerical observation alone is not used as an all-level certificate. The second paper's theorem, with the explicit parameter substitution below, closes that issue. The original unit input files have not been changed.
 

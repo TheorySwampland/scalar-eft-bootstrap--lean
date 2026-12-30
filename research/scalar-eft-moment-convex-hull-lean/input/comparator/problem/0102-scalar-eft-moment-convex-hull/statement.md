@@ -2,7 +2,7 @@
 
 [Source](source/entry.md) · [Lean](../../lean/ResearchAtlas/Atlas0102ScalarEftMomentConvexHull/Challenge.lean) · [Review](review.toml)
 
-Both Lean challenges use the same predicate for the admitted scalar EFT moment conjecture. Its negation is recorded separately because a later manuscript proposes a two-mass counterexample to exhaustion. [Atlas entry](source/entry.md) · [Formulation record, (F1)–(F7)](source/scalar-eft-convex-hull-refinement-2026-10-22.md) · [Proposed disproof](https://github.com/ACACIA0047/scalar-eft-bootstrap/blob/79d253f57801382f00cafb432f64fbcdd1f82468/research/scalar-eft-moment-convex-hull/output/result.md)
+Both Lean challenges use the same predicate for the admitted scalar EFT moment conjecture. Its negation is recorded separately because a later manuscript proposes a two-mass counterexample to exhaustion. [Atlas entry](source/entry.md) · [Formulation record, (F1)–(F7)](source/scalar-eft-convex-hull-refinement-2026-10-22.md) · [Proposed disproof](https://github.com/TheorySwampland/scalar-eft-bootstrap/blob/79d253f57801382f00cafb432f64fbcdd1f82468/research/scalar-eft-moment-convex-hull/output/result.md)
 
 ## Main
 
@@ -13,5 +13,5 @@ Both Lean challenges use the same predicate for the admitted scalar EFT moment c
 ## Refutation
 
 * Claim: The conjunction in (CH-M-rem) is false. The proposed disproof supplies a raw feasible coefficient vector with mass-squared support $\{1,100\}$ and separates it from the closed hull of all scaled limiting maximizers. Its claimed failure is in exhaustion.
-* Reading order: [Challenge.lean](../../lean/ResearchAtlas/Atlas0102ScalarEftMomentConvexHull/Refutation/Challenge.lean) · [Definition.lean](../../lean/ResearchAtlas/Atlas0102ScalarEftMomentConvexHull/Definition.lean). The challenge negates the same `MomentHullConjecture` used by Main. The report gives the two-mass measure and argues exclusion even after coefficientwise closure. [Proposed disproof](https://github.com/ACACIA0047/scalar-eft-bootstrap/blob/79d253f57801382f00cafb432f64fbcdd1f82468/research/scalar-eft-moment-convex-hull/output/result.md)
+* Reading order: [Challenge.lean](../../lean/ResearchAtlas/Atlas0102ScalarEftMomentConvexHull/Refutation/Challenge.lean) · [Definition.lean](../../lean/ResearchAtlas/Atlas0102ScalarEftMomentConvexHull/Definition.lean). The challenge negates the same `MomentHullConjecture` used by Main. The report gives the two-mass measure and argues exclusion even after coefficientwise closure. [Proposed disproof](https://github.com/TheorySwampland/scalar-eft-bootstrap/blob/79d253f57801382f00cafb432f64fbcdd1f82468/research/scalar-eft-moment-convex-hull/output/result.md)
 * Deviation: The Atlas lists failure of either clause as a refutation. The Lean negation allows both routes. The specific two-mass representation belongs to the proposed argument.

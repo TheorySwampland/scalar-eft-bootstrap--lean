@@ -224,7 +224,7 @@ The most useful next work is to prove uniform bounds on finitely many coefficien
 
 ## 9. Admission update of 2026-10-23
 
-The [second admission audit](https://github.com/yuriever/theoretical-physics-research-atlas/blob/c239c9dc470205da00724fa3d3b5600855714993/research/records/broad-expansion-second-admission-audit-2026-10-23.md) admits [#102](entry.md) at A / Pass / Status uncertain, with physics and mathematics both Tier 2 lower. The dossier includes independently checked local deductions from the fixed moment equations:
+The [second admission audit](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/c239c9dc470205da00724fa3d3b5600855714993/research/records/broad-expansion-second-admission-audit-2026-10-23.md) admits [#102](entry.md) at A / Pass / Status uncertain, with physics and mathematics both Tier 2 lower. The dossier includes independently checked local deductions from the fixed moment equations:
 
 - Degree-four crossing bounds `E[(j(j+1)/y)^2] ≤ 64`; higher-order coercive crossing polynomials bound all coefficient coordinates. Consequently `C` is compact, `K_mu` is compact and every `E_mu` is nonempty.
 - The scalar-subtracted DBI spectral data give `beta_mu ≥ 4/(3π²) > 0` for every `1 < mu ≤ 3`.

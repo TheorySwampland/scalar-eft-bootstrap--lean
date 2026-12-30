@@ -2,7 +2,7 @@
 
 Date and literature cutoff: 2026-10-22. Unnumbered formulation record; not an atlas admission. This record uses the atlas's current evaluation criteria and preserves the stronger amplitude interpretation as a separate B-grade target.
 
-**Admission follow-up, 2026-10-23:** the remaining moment-space proposition is now [main-table problem #102](https://github.com/yuriever/theoretical-physics-research-atlas/blob/c239c9dc470205da00724fa3d3b5600855714993/research/problems/102-scalar-eft-moment-convex-hull.md). Its audit derives compactness of the coefficient body, existence of every limiting optimizer set, and positive threshold weight for \(1<\mu\le3\). Sections 1–8 below preserve the October 22 reasoning and then-unresolved tasks; the update in Section 9 supersedes those auxiliary open clauses without changing definitions (F1)–(F7).
+**Admission follow-up, 2026-10-23:** the remaining moment-space proposition is now [main-table problem #102](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/c239c9dc470205da00724fa3d3b5600855714993/research/problems/102-scalar-eft-moment-convex-hull.md). Its audit derives compactness of the coefficient body, existence of every limiting optimizer set, and positive threshold weight for \(1<\mu\le3\). Sections 1–8 below preserve the October 22 reasoning and then-unresolved tasks; the update in Section 9 supersedes those auxiliary open clauses without changing definitions (F1)–(F7).
 
 **Outcome.** The statement below is **A: statement fixed**, with a **pass for well-posedness** and **open status uncertain for this exact newly chosen version**. The published conjecture remains supported as open in its source. Neither the source's numerical evidence nor its continued conjectural status proves that this particular moment-space completion is open. The distinction matters because we change the domain and do not assume a unique extremal curve.
 
@@ -224,7 +224,7 @@ The most useful next work is to prove uniform bounds on finitely many coefficien
 
 ## 9. Admission update of 2026-10-23
 
-The [second admission audit](https://github.com/yuriever/theoretical-physics-research-atlas/blob/c239c9dc470205da00724fa3d3b5600855714993/research/records/broad-expansion-second-admission-audit-2026-10-23.md) admits [#102](https://github.com/yuriever/theoretical-physics-research-atlas/blob/c239c9dc470205da00724fa3d3b5600855714993/research/problems/102-scalar-eft-moment-convex-hull.md) at A / Pass / Status uncertain, with physics and mathematics both Tier 2 lower. The dossier includes independently checked local deductions from the fixed moment equations:
+The [second admission audit](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/c239c9dc470205da00724fa3d3b5600855714993/research/records/broad-expansion-second-admission-audit-2026-10-23.md) admits [#102](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/c239c9dc470205da00724fa3d3b5600855714993/research/problems/102-scalar-eft-moment-convex-hull.md) at A / Pass / Status uncertain, with physics and mathematics both Tier 2 lower. The dossier includes independently checked local deductions from the fixed moment equations:
 
 - Degree-four crossing bounds `E[(j(j+1)/y)^2] ≤ 64`; higher-order coercive crossing polynomials bound all coefficient coordinates. Consequently `C` is compact, `K_mu` is compact and every `E_mu` is nonempty.
 - The scalar-subtracted DBI spectral data give `beta_mu ≥ 4/(3π²) > 0` for every `1 < mu ≤ 3`.

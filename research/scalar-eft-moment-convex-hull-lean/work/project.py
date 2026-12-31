@@ -16,7 +16,7 @@ REF = UNIT / "input/comparator/lean"
 ATLAS = Path("ResearchAtlas/Atlas0102ScalarEftMomentConvexHull")
 THEOREM = "ResearchAtlas.Atlas0102ScalarEftMomentConvexHull.Refutation.not_scalar_moment_hull_exhaustion"
 EXPECTED = {
-    ATLAS / "Definition.lean": "f5a51a60035b200a59b70624403d868db3377b95215371cbbd618de34f94ce37",
+    ATLAS / "Definition.lean": "8e2ab22a0f974b5e5721bcbbd0e3656eb9d30b260a13144a193b484db20ebc95",
     ATLAS / "Refutation/Challenge.lean": "48e0c824dadee2534f29b630a5059498f562b000e599e79bcf5990ff80ae49ef",
 }
 

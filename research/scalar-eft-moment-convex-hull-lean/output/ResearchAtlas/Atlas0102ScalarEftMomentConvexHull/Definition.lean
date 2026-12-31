@@ -10,7 +10,7 @@ public import Mathlib.MeasureTheory.Measure.Dirac.Basic
 # Scalarless twice-subtracted dispersion data in four dimensions
 
 Equations (F1)–(F7) of the
-[Atlas formulation record](https://github.com/yuriever/theoretical-physics-research-atlas/blob/c239c9dc470205da00724fa3d3b5600855714993/research/records/scalar-eft-convex-hull-refinement-2026-10-22.md)
+[Atlas formulation record](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/c239c9dc470205da00724fa3d3b5600855714993/research/records/scalar-eft-convex-hull-refinement-2026-10-22.md)
 specify formal coefficients and positive measures.
 -/
 
